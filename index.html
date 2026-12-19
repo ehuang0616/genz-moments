@@ -10,10 +10,10 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,500;0,9..40,700;0,9..40,800;1,9..40,500&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet" />
 <style>
   :root {
-    --bg-outer: #EFE6D5;
-    --paper: #FAF3E3;
-    --card: #FFFDF8;
-    --card-soft: #F5ECDA;
+    --bg-outer: #F6F0E4;
+    --paper: #FFFBF2;
+    --card: #FFFFFF;
+    --card-soft: #F9F2E4;
     --ink: #1E1814;
     --ink-2: #4A3F37;
     --ink-3: #7A6D62;
@@ -73,7 +73,7 @@
     position: sticky;
     top: 0;
     z-index: 50;
-    background: rgba(250, 243, 227, 0.92);
+    background: rgba(255, 251, 242, 0.94);
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
     border-bottom: 1px solid var(--line);
@@ -146,52 +146,44 @@
     border-color: var(--ink);
   }
 
-  /* HERO / COVER */
+  /* HERO / COVER — Bright Sunlit Editorial Magazine */
   .hero {
     position: relative;
-    overflow: hidden;
-    padding: 20px 18px 26px;
+    padding: 16px 18px 22px;
   }
 
   .cover-frame {
     position: relative;
     border-radius: 26px;
     overflow: hidden;
-    background: #1C1612;
+    background: #FFFFFF;
+    border: 1px solid var(--line);
     box-shadow: var(--shadow-md);
-    min-height: 460px;
     display: flex;
     flex-direction: column;
-    justify-content: flex-end;
+  }
+
+  .cover-kv-slot {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background: #FFF6E3;
+    overflow: hidden;
   }
 
   .cover-bg {
-    position: absolute;
-    inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
-    opacity: 0.88;
-  }
-
-  .cover-scrim {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-      180deg,
-      rgba(22, 16, 12, 0.22) 0%,
-      rgba(22, 16, 12, 0.35) 38%,
-      rgba(22, 16, 12, 0.88) 82%,
-      rgba(22, 16, 12, 0.96) 100%
-    );
+    display: block;
   }
 
   .cover-top-badge {
     position: absolute;
-    top: 18px;
-    left: 18px;
-    right: 18px;
+    top: 14px;
+    left: 14px;
+    right: 14px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -204,61 +196,68 @@
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 0.08em;
-    color: #FAF3E3;
-    background: rgba(20, 15, 11, 0.62);
+    color: var(--ink);
+    background: rgba(255, 255, 255, 0.92);
     backdrop-filter: blur(8px);
     padding: 6px 12px;
     border-radius: var(--radius-pill);
-    border: 1px solid rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(30, 24, 20, 0.10);
+    box-shadow: 0 3px 10px rgba(30, 24, 20, 0.08);
+  }
+
+  .cover-tag.issue {
+    background: var(--ink);
+    color: #FFFFFF;
+    border-color: var(--ink);
   }
 
   .cover-content {
     position: relative;
-    z-index: 2;
-    padding: 24px 22px 24px;
-    color: #FFFDF8;
+    padding: 20px 20px 22px;
+    color: var(--ink);
+    background: #FFFFFF;
   }
 
   .cover-kicker {
     display: inline-block;
     font-size: 14px;
     font-weight: 800;
-    letter-spacing: 0.12em;
-    color: #F4CE78;
+    letter-spacing: 0.08em;
+    color: var(--accent);
     margin-bottom: 6px;
   }
 
   .cover-title {
     margin: 0;
     font-family: 'DM Sans', sans-serif;
-    font-size: 42px;
+    font-size: 38px;
     font-weight: 800;
-    line-height: 1.02;
+    line-height: 1.05;
     letter-spacing: -0.03em;
-    color: #FFFFFF;
+    color: var(--ink);
   }
 
   .cover-sub {
     margin: 10px 0 0;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 500;
-    color: rgba(255, 253, 248, 0.90);
-    line-height: 1.55;
+    color: var(--ink-2);
+    line-height: 1.6;
   }
 
   .cover-actions {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    margin-top: 20px;
+    margin-top: 18px;
   }
 
   .btn-primary-audio {
     appearance: none;
     border: none;
     width: 100%;
-    background: #F4CE78;
-    color: #1E1814;
+    background: var(--ink);
+    color: #FFFDF8;
     font-family: inherit;
     font-size: 16px;
     font-weight: 800;
@@ -269,7 +268,7 @@
     justify-content: center;
     gap: 9px;
     cursor: pointer;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 6px 16px rgba(30, 24, 20, 0.16);
     transition: transform 0.15s ease;
   }
   .btn-primary-audio:active { transform: scale(0.98); }
@@ -277,11 +276,11 @@
   .btn-ghost-light {
     text-decoration: none;
     width: 100%;
-    background: rgba(255, 255, 255, 0.14);
-    border: 1px solid rgba(255, 255, 255, 0.26);
-    color: #FFFDF8;
+    background: var(--paper);
+    border: 1px solid var(--line-strong);
+    color: var(--ink);
     font-size: 15px;
-    font-weight: 700;
+    font-weight: 800;
     padding: 12px 18px;
     border-radius: var(--radius-pill);
     display: flex;
@@ -601,8 +600,9 @@
 
   /* Big Metric Hero (Blanket / GTA) */
   .metric-hero {
-    background: linear-gradient(135deg, #231C17 0%, #3A2C23 100%);
-    color: #FFFDF8;
+    background: linear-gradient(135deg, #FFF7E4 0%, #FDEFD1 100%);
+    color: var(--ink);
+    border: 1px solid rgba(200, 155, 60, 0.35);
     border-radius: 20px;
     padding: 22px 20px;
     margin-bottom: 18px;
@@ -613,7 +613,7 @@
     font-size: 13px;
     font-weight: 800;
     letter-spacing: 0.1em;
-    color: #F4CE78;
+    color: var(--saddle);
     margin-bottom: 6px;
   }
 
@@ -623,35 +623,37 @@
     font-weight: 800;
     line-height: 1.05;
     margin: 0;
+    color: var(--accent);
     letter-spacing: -0.02em;
   }
 
   .metric-sub {
     font-size: 16px;
-    color: rgba(255, 253, 248, 0.85);
+    color: var(--ink-2);
     margin-top: 8px;
     line-height: 1.55;
   }
 
   .official-quote {
     margin-top: 14px;
-    background: rgba(255, 255, 255, 0.10);
-    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: #FFFFFF;
+    border: 1px solid var(--line);
     border-radius: 14px;
     padding: 14px 16px;
+    box-shadow: var(--shadow-sm);
   }
 
   .official-quote-by {
     font-size: 13px;
     font-weight: 800;
-    color: #F4CE78;
+    color: var(--cobalt);
     margin-bottom: 4px;
   }
 
   .official-quote-text {
     font-size: 20px;
     font-weight: 900;
-    color: #FFFFFF;
+    color: var(--ink);
   }
 
   /* Real Game Screenshot Cards (Slide 03) */
@@ -788,9 +790,9 @@
   }
 
   .info-card.highlight-coach {
-    background: linear-gradient(135deg, #251B14 0%, #3F2C1E 100%);
-    color: #FFFDF8;
-    border-color: rgba(244, 206, 120, 0.35);
+    background: linear-gradient(135deg, #FFF5E2 0%, #FCEAD0 100%);
+    color: var(--ink);
+    border: 1.5px solid rgba(139, 90, 43, 0.32);
   }
 
   .info-kicker {
@@ -801,7 +803,7 @@
     color: var(--saddle);
     margin-bottom: 4px;
   }
-  .info-card.highlight-coach .info-kicker { color: #F4CE78; }
+  .info-card.highlight-coach .info-kicker { color: var(--accent); }
 
   .info-title {
     margin: 0 0 6px;
@@ -816,7 +818,7 @@
     color: var(--ink-2);
     line-height: 1.6;
   }
-  .info-card.highlight-coach .info-body { color: rgba(255, 253, 248, 0.9); }
+  .info-card.highlight-coach .info-body { color: var(--ink-2); }
 
   /* Concert Schedule Rows */
   .concert-group-title {
@@ -974,8 +976,9 @@
   }
 
   .closing-card {
-    background: #1E1814;
-    color: #FFFDF8;
+    background: linear-gradient(135deg, #FFFFFF 0%, #FFF5DF 100%);
+    color: var(--ink);
+    border: 1px solid rgba(200, 155, 60, 0.35);
     border-radius: 26px;
     padding: 30px 24px;
     text-align: center;
@@ -987,7 +990,7 @@
     font-size: 13px;
     font-weight: 800;
     letter-spacing: 0.14em;
-    color: #F4CE78;
+    color: var(--accent);
     margin-bottom: 12px;
   }
 
@@ -997,12 +1000,13 @@
     font-size: 25px;
     font-weight: 900;
     line-height: 1.5;
+    color: var(--ink);
   }
 
   .closing-sub {
     margin: 0 0 20px;
     font-size: 16px;
-    color: rgba(255, 253, 248, 0.8);
+    color: var(--ink-2);
   }
 
   .closing-btn-row {
@@ -1016,8 +1020,8 @@
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    background: rgba(255, 255, 255, 0.12);
-    border: 1px solid rgba(255, 255, 255, 0.22);
+    background: var(--ink);
+    border: 1px solid var(--ink);
     color: #FFFDF8;
     text-decoration: none;
     font-size: 15px;
@@ -1201,16 +1205,17 @@
   <!-- COVER / HERO -->
   <section class="hero">
     <div class="cover-frame">
-      <!-- Tomorrow: swap cover_bg.png with Elvin's new GPT-generated cover -->
-      <img class="cover-bg" src="cover_bg.png" alt="Gen Z Moments 海巡脆話題 2026.DEC 封面" />
-      <div class="cover-scrim"></div>
-      <div class="cover-top-badge">
-        <span class="cover-tag">COACH TW RT&amp;D</span>
-        <span class="cover-tag">2026.DEC</span>
+      <!-- 主視覺展示區（100% 原圖亮度不壓暗；明天直接替換 cover_bg.png 即可） -->
+      <div class="cover-kv-slot">
+        <img class="cover-bg" src="cover_bg.png" alt="Gen Z Moments 海巡脆話題 2026.DEC 主視覺" />
+        <div class="cover-top-badge">
+          <span class="cover-tag">COACH TW RT&amp;D</span>
+          <span class="cover-tag issue">2026.DEC</span>
+        </div>
       </div>
       <div class="cover-content">
         <span class="cover-kicker">海巡脆話題 · 8 大焦點一次看</span>
-        <h1 class="cover-title">Gen Z<br/>Moments</h1>
+        <h1 class="cover-title">Gen Z Moments</h1>
         <p class="cover-sub">免下載、手機滑著看，也能一鍵聽語音、直接點開話題原串與小遊戲，輕鬆掌握年輕人正在聊什麼！</p>
         <div class="cover-actions">
           <button class="btn-primary-audio" id="playAllBtn" type="button">
