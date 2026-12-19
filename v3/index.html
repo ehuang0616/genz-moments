@@ -1,0 +1,2417 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Gen Z Moments｜海巡脆話題 · 2026.DEC · 3.0</title>
+<meta name="description" content="Coach Taiwan 內部文化共鳴月刊 — 快速掌握年輕人在聊什麼，點開即看、可聽語音、直連話題原串與小遊戲。" />
+<link rel="icon" href="data:," />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ivory: #F7F3EC;
+    --ivory-2: #FBF8F3;
+    --paper: #EFE9DF;
+    --ink: #171513;
+    --ink-2: #3E3832;
+    --ink-3: #6B625A;
+    --line: rgba(23,21,19,0.14);
+    --line-strong: rgba(23,21,19,0.32);
+    --dark: #161412;
+    --dark-2: #1F1C19;
+    --d-ink: #F5F0E6;
+    --d-ink-2: #CFC6B8;
+    --d-ink-3: #A69C8E;
+    --d-line: rgba(245,240,230,0.16);
+    --caramel: #C89B65;
+    --caramel-deep: #8A6236;
+    --pop-pink: #E0357F;
+    --pop-marigold: #E9B12A;
+    --serif: 'Cormorant Garamond', 'Noto Serif TC', Georgia, serif;
+    --sans: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+    --serif-tc: 'Noto Serif TC', 'Cormorant Garamond', serif;
+    --topbar-h: 54px;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; font-size: 16px; background: #0F0E0D; scroll-padding-top: calc(var(--topbar-h) + 8px); }
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    color: var(--ink);
+    background: #0F0E0D;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+  img { max-width: 100%; }
+  .shell {
+    max-width: 480px;
+    margin: 0 auto;
+    min-height: 100vh;
+    background: var(--ivory);
+    position: relative;
+    padding-bottom: 112px;
+    overflow-x: clip;
+  }
+
+  /* ---------- Topbar (single line, frosted) ---------- */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    height: var(--topbar-h);
+    background: rgba(247,243,236,0.78);
+    backdrop-filter: blur(18px) saturate(1.2);
+    -webkit-backdrop-filter: blur(18px) saturate(1.2);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar-row {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 0 18px;
+    white-space: nowrap;
+  }
+  .brand-mark {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--ink);
+    white-space: nowrap;
+    min-width: 0;
+  }
+  .brand-en {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 22px;
+    letter-spacing: 0.005em;
+    line-height: 1;
+  }
+  .brand-zh { font-size: 13px; font-weight: 500; color: var(--ink-3); letter-spacing: 0.04em; }
+  .rtd-stamp { display: none; }
+  .topbar-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; white-space: nowrap; }
+  .issue-pill { display: none; }
+  .issue-pill-x {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    color: var(--ink-3);
+    font-variant-numeric: tabular-nums;
+  }
+  .lang-switch {
+    display: inline-flex;
+    border: 1px solid var(--line-strong);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .lang-btn {
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--ink);
+    padding: 4px 8px;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+  .lang-btn.active { background: var(--ink); color: var(--ivory); }
+  .index-btn {
+    width: 34px; height: 34px;
+    border: 1px solid var(--line-strong);
+    background: transparent;
+    border-radius: 2px;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    cursor: pointer;
+    padding: 0;
+  }
+  .index-btn span { display: block; width: 15px; height: 1.5px; background: var(--ink); transition: transform .3s var(--ease); }
+  .index-btn[aria-expanded="true"] span:first-child { transform: translateY(2.75px) rotate(45deg); }
+  .index-btn[aria-expanded="true"] span:last-child { transform: translateY(-2.75px) rotate(-45deg); }
+
+  /* quick-nav becomes the index drawer */
+  .quick-nav {
+    position: fixed;
+    top: var(--topbar-h);
+    left: 50%;
+    width: min(480px, 100vw);
+    transform: translate(-50%, -12px);
+    background: rgba(247,243,236,0.97);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--line-strong);
+    padding: 6px 20px 14px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 18px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity .35s var(--ease), transform .35s var(--ease), visibility 0s linear .35s;
+    z-index: 55;
+    max-height: calc(100vh - var(--topbar-h) - 20px);
+    overflow-y: auto;
+  }
+  .quick-nav.open {
+    opacity: 1; visibility: visible; pointer-events: auto;
+    transform: translate(-50%, 0);
+    transition: opacity .35s var(--ease), transform .35s var(--ease);
+  }
+  .qchip {
+    text-decoration: none;
+    color: var(--ink);
+    font-size: 15px;
+    font-weight: 500;
+    padding: 11px 0;
+    border-bottom: 1px solid var(--line);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-variant-numeric: tabular-nums;
+  }
+  .qchip.active { color: var(--caramel-deep); }
+  .drawer-scrim {
+    position: fixed; inset: 0; background: rgba(15,14,13,0.35);
+    opacity: 0; visibility: hidden; transition: opacity .3s ease; z-index: 50;
+  }
+  .drawer-scrim.open { opacity: 1; visibility: visible; }
+
+  /* ---------- Hero: luxury magazine cover ---------- */
+  .hero { position: relative; margin-top: calc(-1 * var(--topbar-h)); background: #EFE6D8; }
+  .cover-frame { position: relative; }
+  .cover-kv-slot {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+  }
+  .cover-bg {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    object-position: center bottom;
+    display: block;
+  }
+  .kv-meta {
+    position: absolute;
+    top: calc(var(--topbar-h) + 14px);
+    left: 146px; right: auto;
+    display: flex; flex-direction: column; align-items: flex-start; gap: 3px;
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .kv-meta-side {
+    position: absolute;
+    right: 14px;
+    top: 40%;
+    writing-mode: vertical-rl;
+    font-family: 'Inter', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.32em;
+    color: var(--ink-2);
+    text-transform: uppercase;
+  }
+  .kv-meta span + span { color: var(--ink-2); }
+  .kv-meta span:last-child { color: var(--ink-3); }
+  .kv-meta { letter-spacing: 0.18em; }
+  .cover-overlay-text {
+    position: absolute;
+    top: calc(var(--topbar-h) + 58px);
+    left: 146px; right: 40px;
+    color: var(--ink);
+  }
+  .cover-overlay-kicker {
+    display: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    color: var(--caramel-deep);
+    margin-bottom: 6px;
+  }
+  .cover-overlay-title {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 44px;
+    line-height: 0.92;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .cover-title-line { display: block; white-space: nowrap; }
+  .cover-title-line + .cover-title-line { font-style: italic; font-weight: 500; padding-left: 14px; }
+  .cover-title-mark { font-style: italic; }
+  .cover-overlay-zh {
+    position: static;
+    margin: 0 0 7px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--line);
+    font-family: var(--serif-tc);
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--ink);
+    display: flex; align-items: center; gap: 10px;
+  }
+  .cover-overlay-zh .dot { color: var(--caramel-deep); font-size: 12px; }
+  html[lang="en"] .cover-overlay-zh { font-family: var(--serif); font-style: italic; font-size: 24px; letter-spacing: 0.01em; font-weight: 500; }
+
+  .cover-content {
+    position: absolute;
+    left: 12px; right: 12px; bottom: 12px;
+    padding: 12px 16px 12px !important;
+    background: rgba(247,243,236,0.74);
+    backdrop-filter: blur(16px) saturate(1.15);
+    -webkit-backdrop-filter: blur(16px) saturate(1.15);
+    border: 1px solid rgba(255,255,255,0.55);
+    border-radius: 3px;
+  }
+  .cover-sub {
+    margin: 0 0 10px !important;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--ink);
+    font-weight: 500;
+  }
+  html[lang="en"] .cover-sub { font-size: 15px; line-height: 1.42; }
+  .cover-actions { display: flex; flex-direction: column; align-items: stretch; gap: 8px; }
+  .btn-ghost-light { align-self: center; }
+  .btn-primary-audio {
+    flex: 1 1 auto;
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    background: var(--ink);
+    color: var(--ivory);
+    border: 1px solid var(--ink);
+    border-radius: 2px;
+    padding: 11px 14px;
+    font-family: var(--sans);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  html[lang="en"] .btn-primary-audio { font-size: 15px; }
+  .btn-ghost-light {
+    flex: 0 0 auto;
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: 2px;
+    white-space: nowrap;
+  }
+
+  /* ---------- TOC : editorial index ---------- */
+  .toc-card { padding: 44px 20px 20px; background: var(--ivory); }
+  .toc-head {
+    display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--ink);
+  }
+  .toc-title {
+    margin: 0;
+    font-family: var(--serif-tc);
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 1.2;
+    letter-spacing: 0.01em;
+  }
+  html[lang="en"] .toc-title { font-family: var(--serif); font-size: 36px; font-weight: 500; }
+  .toc-meta {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 600; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--ink-3); white-space: nowrap;
+  }
+  .toc-grid { display: flex; flex-direction: column; }
+  .toc-item {
+    display: grid;
+    grid-template-columns: 52px 1fr 22px;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .toc-num {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 34px;
+    line-height: 1;
+    color: var(--caramel-deep);
+    font-variant-numeric: tabular-nums;
+  }
+  .toc-name { font-size: 17px; font-weight: 500; line-height: 1.45; }
+  .toc-arrow { text-align: right; color: var(--ink-3); font-size: 16px; }
+
+  /* ---------- Topic chapters ---------- */
+  .topic { background: var(--ivory); padding: 0; border-top: 1px solid var(--line); }
+  .topic-card { padding: 40px 20px 48px; position: relative; }
+  .chapter-head {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 16px;
+    align-items: end;
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid var(--ink);
+  }
+  .chapter-num {
+    position: relative;
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 76px;
+    line-height: 0.78;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+  .topic-top {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    min-width: 0;
+    padding-bottom: 2px;
+  }
+  .topic-badge {
+    display: block;
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--caramel-deep);
+    background: none !important;
+    border: 0 !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  html[lang="en"] .topic-badge { font-size: 11px; letter-spacing: 0.14em; }
+  .audio-btn {
+    display: inline-flex; align-items: center; gap: 7px;
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid var(--line-strong);
+    border-radius: 2px;
+    padding: 6px 12px;
+    font-family: var(--sans);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+    line-height: 1.3;
+  }
+  .audio-btn.playing { background: var(--ink); color: var(--ivory); border-color: var(--ink); }
+  .chapter-num::after {
+    content: "";
+    position: absolute;
+    right: -7px; top: -2px;
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--pop-pink);
+  }
+  #t3 .chapter-num::after, #t7 .chapter-num::after, #t10 .chapter-num::after { background: var(--pop-marigold); }
+  .toc-head { position: relative; }
+  .toc-head::before {
+    content: "";
+    position: absolute;
+    left: 0; bottom: -3.5px;
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--pop-pink);
+  }
+  .toc-title::after-off, .cover-overlay-kicker::before {
+    content: "";
+    display: inline-block;
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--pop-pink);
+    margin-left: 8px;
+    vertical-align: 0.35em;
+  }
+  .cover-overlay-kicker::before { margin: 0 7px 0 0; vertical-align: 0.1em; width: 6px; height: 6px; }
+  .topic-title {
+    margin: 0 0 12px;
+    font-family: var(--serif-tc);
+    font-weight: 700;
+    font-size: 34px;
+    line-height: 1.28;
+    letter-spacing: 0.005em;
+    color: var(--ink);
+  }
+  html[lang="en"] .topic-title { font-family: var(--serif); font-weight: 500; font-size: 42px; line-height: 1.04; letter-spacing: -0.01em; }
+  .topic-lead {
+    margin: 0 0 24px;
+    font-size: 17px;
+    line-height: 1.75;
+    color: var(--ink-2);
+  }
+
+  /* photos */
+  .photo-card { margin: 0 0 22px; }
+  .photo-card img {
+    display: block; width: 100%; height: auto;
+    border-radius: 3px;
+  }
+  .photo-cap {
+    margin-top: 8px;
+    padding-top: 7px;
+    border-top: 1px solid var(--line);
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--ink-3);
+  }
+
+  /* threads mock -> editorial quote block */
+  .threads-mock {
+    margin: 0 0 22px;
+    padding: 18px 0 16px;
+    border-top: 1px solid var(--line-strong);
+    border-bottom: 1px solid var(--line-strong);
+  }
+  .threads-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+  .threads-avatar {
+    width: 38px; height: 38px; border-radius: 50%;
+    border: 1px solid var(--line-strong);
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--serif-tc); font-weight: 700; font-size: 17px;
+    flex-shrink: 0;
+  }
+  .threads-user { font-size: 16px; font-weight: 700; line-height: 1.35; }
+  .threads-meta { font-size: 14px; color: var(--ink-3); line-height: 1.4; }
+  .threads-body {
+    margin: 0 0 10px;
+    font-family: var(--serif-tc);
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1.55;
+  }
+  .zhuyin-pill {
+    display: inline-block;
+    padding: 0 6px;
+    border-bottom: 2px solid var(--caramel);
+    font-weight: 700;
+  }
+  .threads-stats {
+    display: flex; gap: 18px; flex-wrap: wrap;
+    font-size: 14px; color: var(--ink-3);
+    font-variant-numeric: tabular-nums;
+  }
+  .reveal-box { margin: 0 0 24px; }
+  .threads-mock .reveal-box { margin: 16px 0 0; }
+  .reveal-label {
+    font-size: 13px; font-weight: 600; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--caramel-deep);
+    margin-bottom: 6px;
+  }
+  .answer-grid, .reveal-box { }
+  .answer-grid { display: flex; flex-direction: column; }
+  .reveal-box:not(:has(.answer-grid)) { display: flex; flex-direction: column; }
+  .answer-chip {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+    padding: 11px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .answer-chip span:first-child { font-size: 19px; font-weight: 700; }
+  .answer-chip span:last-child { font-size: 15px; color: var(--ink-3); text-align: right; }
+
+  /* steps */
+  .step-list { margin: 0 0 24px; border-top: 1px solid var(--line); }
+  .step-item {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .step-num {
+    font-family: var(--serif);
+    font-size: 38px;
+    font-weight: 300;
+    line-height: 1;
+    color: var(--caramel-deep);
+  }
+  .step-title { font-size: 18px; font-weight: 700; line-height: 1.45; margin-bottom: 2px; }
+  .step-desc { font-size: 16px; line-height: 1.65; color: var(--ink-2); }
+
+  /* links */
+  .link-stack { display: flex; flex-direction: column; margin: 6px 0 26px; border-top: 1px solid var(--line-strong); }
+  .ext-link {
+    display: flex; justify-content: space-between; align-items: center; gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+    text-decoration: none;
+    color: var(--ink);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+  .ext-link > div { min-width: 0; }
+  .ext-link-sub {
+    display: block;
+    margin-top: 3px;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--ink-3);
+    line-height: 1.45;
+  }
+  .ext-arrow { flex-shrink: 0; font-size: 18px; color: var(--caramel-deep); }
+
+  /* icebreaker */
+  .resonance-box {
+    margin-top: 8px;
+    padding: 18px 0 4px 18px;
+    border-left: 2px solid var(--caramel);
+  }
+  .resonance-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    margin-bottom: 8px;
+  }
+  .resonance-label {
+    font-size: 13px; font-weight: 600; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--caramel-deep);
+    white-space: nowrap;
+  }
+  html[lang="en"] .resonance-label { font-size: 12px; letter-spacing: 0.1em; }
+  .copy-btn {
+    flex-shrink: 0;
+    background: transparent;
+    border: 1px solid var(--line-strong);
+    border-radius: 2px;
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 5px 11px;
+    cursor: pointer;
+    white-space: nowrap;
+    line-height: 1.3;
+  }
+  .resonance-quote {
+    margin: 0;
+    font-family: var(--serif-tc);
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.55;
+    color: var(--ink);
+  }
+  html[lang="en"] .resonance-quote { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: 27px; line-height: 1.25; }
+
+  /* metric hero (topic 02) */
+  .metric-hero {
+    margin: 0 0 22px;
+    padding: 22px 0 6px;
+    border-top: 1px solid var(--ink);
+    border-bottom: 1px solid var(--line);
+  }
+  .metric-kicker {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px; font-weight: 600; letter-spacing: 0.2em;
+    color: var(--caramel-deep);
+    font-variant-numeric: tabular-nums;
+  }
+  .metric-big {
+    margin: 4px 0 6px;
+    font-family: var(--serif-tc);
+    font-weight: 600;
+    font-size: 68px;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+  .metric-sub { font-size: 16px; line-height: 1.7; color: var(--ink-2); margin-bottom: 14px; }
+  .official-quote { padding: 0 0 14px !important; }
+  .official-quote-by {
+    font-size: 14px; font-weight: 600; color: var(--ink-2);
+  }
+  .official-quote a { border-radius: 3px !important; border-color: var(--line) !important; }
+
+  .tag-row { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 22px; }
+  .soft-tag {
+    font-size: 15px; font-weight: 500; color: var(--ink-2);
+    padding-bottom: 2px;
+    border-bottom: 1px solid var(--line-strong);
+  }
+
+  /* games */
+  .game-stack { display: flex; flex-direction: column; margin-bottom: 22px; }
+  .game-card {
+    display: grid;
+    grid-template-columns: 118px 1fr;
+    gap: 14px;
+    padding: 16px 0;
+    border-top: 1px solid var(--line);
+  }
+  .game-card:last-child { border-bottom: 1px solid var(--line); }
+  .game-shot-wrap { position: relative; }
+  .game-shot { display: block; width: 100%; height: auto; border-radius: 3px; }
+  .game-hot-tag {
+    display: block;
+    font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
+    color: var(--caramel-deep);
+    margin-bottom: 6px;
+    line-height: 1.35;
+  }
+  .game-info { min-width: 0; }
+  .game-name { margin: 0 0 4px; font-size: 19px; font-weight: 700; line-height: 1.35; }
+  .game-desc { margin: 0 0 10px; font-size: 15px; line-height: 1.6; color: var(--ink-2); }
+  .play-btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    text-decoration: none;
+    color: var(--ivory);
+    background: var(--ink);
+    border-radius: 2px;
+    padding: 8px 12px;
+    font-size: 14px; font-weight: 600;
+    white-space: nowrap;
+  }
+
+  /* video */
+  .yt-wrap, .yt-short-wrap {
+    position: relative;
+    width: 100%;
+    border-radius: 3px;
+    overflow: hidden;
+    background: #000;
+  }
+  .yt-wrap { aspect-ratio: 16 / 9; }
+  .yt-short-wrap { aspect-ratio: 9 / 16; max-width: 300px; margin: 0 auto; }
+  .yt-wrap iframe, .yt-short-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .yt-caption {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 10px;
+    margin: 8px 0 22px;
+    padding-top: 7px;
+    border-top: 1px solid var(--line);
+    font-size: 14px; line-height: 1.5;
+    color: var(--ink-3);
+  }
+  .yt-caption a { color: inherit; font-weight: 600; white-space: nowrap; text-decoration: none; border-bottom: 1px solid currentColor; }
+
+  /* data grid */
+  .fact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-top: 1px solid var(--line-strong);
+    margin: 0 0 24px;
+  }
+  .fact-box { padding: 14px 12px 14px 0; border-bottom: 1px solid var(--line); }
+  .fact-box:nth-child(even) { padding-left: 14px; border-left: 1px solid var(--line); }
+  .fact-label { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; color: var(--ink-3); margin-bottom: 4px; }
+  .fact-val { font-family: var(--serif-tc); font-size: 25px; font-weight: 600; line-height: 1.25; }
+  html[lang="en"] .fact-val { font-family: var(--serif); font-size: 28px; font-weight: 500; }
+
+  /* info cards -> editorial list entries */
+  .item-stack { display: flex; flex-direction: column; margin: 0 0 22px; }
+  .info-card {
+    padding: 18px 0 18px;
+    border-top: 1px solid var(--line);
+  }
+  .item-stack > .info-card:last-child { border-bottom: 1px solid var(--line); }
+  .info-kicker {
+    font-size: 13px; font-weight: 600; letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--caramel-deep);
+    margin-bottom: 6px;
+  }
+  .info-title { margin: 0 0 6px; font-size: 21px; font-weight: 700; line-height: 1.4; }
+  html[lang="en"] .info-title { font-family: var(--serif); font-weight: 600; font-size: 26px; line-height: 1.15; }
+  .info-body { margin: 0; font-size: 16px; line-height: 1.7; color: var(--ink-2); }
+  .info-card .photo-card { margin-top: 12px !important; }
+  .info-card.highlight-coach {
+    margin-top: 10px;
+    padding: 20px 18px 20px;
+    border: 1px solid var(--caramel);
+    border-radius: 3px;
+  }
+  .ig-mini-link {
+    display: inline-block;
+    margin: 2px 0 12px;
+    font-size: 15px; font-weight: 600;
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+  }
+
+  /* concerts */
+  .concert-group-title {
+    font-size: 13px; font-weight: 600; letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--caramel-deep);
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--ink);
+  }
+  .concert-row {
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: baseline;
+  }
+  .concert-date {
+    font-family: var(--serif);
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .concert-artist { font-size: 18px; font-weight: 700; line-height: 1.4; }
+  .concert-venue { font-size: 15px; line-height: 1.55; color: var(--ink-3); margin-top: 2px; }
+  .poster-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0 0 24px; }
+  .poster-card img { display: block; width: 100%; height: auto; border-radius: 3px; }
+  .poster-cap { margin-top: 7px; font-size: 14px; line-height: 1.45; color: var(--ink-2); font-weight: 600; }
+
+  /* ---------- Dark editorial spreads ---------- */
+  .topic.dark, .closing {
+    background: var(--dark);
+    color: var(--d-ink);
+    border-top-color: var(--dark);
+  }
+  .dark .chapter-head { border-bottom-color: var(--d-ink); }
+  .dark .chapter-num { color: var(--d-ink); }
+  .dark .topic-badge, .dark .info-kicker, .dark .resonance-label { color: var(--caramel); }
+  .dark .audio-btn { color: var(--d-ink); border-color: rgba(245,240,230,0.38); }
+  .dark .audio-btn.playing { background: var(--d-ink); color: var(--dark); border-color: var(--d-ink); }
+  .dark .topic-title { color: var(--d-ink); }
+  .dark .topic-lead { color: var(--d-ink-2); }
+  .dark .fact-grid { border-top-color: rgba(245,240,230,0.4); }
+  .dark .fact-box { border-bottom-color: var(--d-line); }
+  .dark .fact-box:nth-child(even) { border-left-color: var(--d-line); }
+  .dark .fact-label { color: var(--d-ink-3); }
+  .dark .fact-val { color: var(--d-ink); }
+  .dark .item-stack .info-card, .dark .info-card { border-top-color: var(--d-line); }
+  .dark .item-stack > .info-card:last-child { border-bottom-color: var(--d-line); }
+  .dark .info-title { color: var(--d-ink); }
+  .dark .info-body { color: var(--d-ink-2); }
+  .dark .yt-caption { border-top-color: var(--d-line); color: var(--d-ink-3); }
+  .dark .link-stack { border-top-color: rgba(245,240,230,0.4); }
+  .dark .ext-link { color: var(--d-ink); border-bottom-color: var(--d-line); }
+  .dark .ext-link-sub { color: var(--d-ink-3); }
+  .dark .ext-arrow { color: var(--caramel); }
+  .dark .photo-cap { border-top-color: var(--d-line); color: var(--d-ink-3); }
+  .dark .resonance-box { border-left-color: var(--caramel); }
+  .dark .resonance-quote { color: var(--d-ink); }
+  .dark .copy-btn { color: var(--d-ink); border-color: rgba(245,240,230,0.38); }
+  .dark .info-card.highlight-coach { border-color: var(--caramel); background: rgba(200,155,101,0.06); }
+  /* nested broken markup in topic 06: inner card keeps consistent rules */
+  .info-card .info-card { border-top: 0; padding-top: 8px; }
+
+  /* ---------- Closing manifesto ---------- */
+  .closing { padding: 0; position: relative; }
+  .closing-card {
+    padding: 64px 22px 40px;
+    text-align: left;
+  }
+  .closing-kicker {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px; font-weight: 600; letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--caramel);
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(245,240,230,0.4);
+    margin-bottom: 26px;
+  }
+  .closing-title {
+    margin: 0 0 22px;
+    font-family: var(--serif-tc);
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 1.38;
+    color: var(--d-ink);
+  }
+  html[lang="en"] .closing-title { font-family: var(--serif); font-weight: 500; font-size: 46px; line-height: 1.08; }
+  .closing-line { display: block; }
+  html[lang="en"] .closing-line + .closing-line { font-style: italic; color: var(--caramel); }
+  .closing-sub { margin: 0 0 28px; font-size: 16px; color: var(--d-ink-2); }
+  .closing-btn-row { display: flex; gap: 10px; flex-wrap: wrap; }
+  .closing-pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    text-decoration: none;
+    background: transparent;
+    color: var(--d-ink);
+    border: 1px solid rgba(245,240,230,0.45);
+    border-radius: 2px;
+    padding: 11px 16px;
+    font-family: var(--sans);
+    font-size: 15px; font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .closing-pill.playing { background: var(--d-ink); color: var(--dark); }
+  .site-footer {
+    background: var(--dark);
+    padding: 18px 22px 34px;
+    border-top: 1px solid var(--d-line);
+    display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 600; letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--d-ink-3);
+  }
+  .site-footer a { color: var(--d-ink-2); text-decoration: none; border-bottom: 1px solid rgba(245,240,230,0.3); letter-spacing: 0.14em; }
+
+  /* ---------- Mini audio dock ---------- */
+  .mini-player {
+    position: fixed;
+    left: 50%;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    transform: translate(-50%, 140%);
+    width: min(456px, calc(100vw - 24px));
+    background: rgba(22,20,18,0.86);
+    backdrop-filter: blur(18px) saturate(1.2);
+    -webkit-backdrop-filter: blur(18px) saturate(1.2);
+    color: var(--d-ink);
+    border: 1px solid rgba(245,240,230,0.16);
+    border-radius: 4px;
+    padding: 10px 12px;
+    z-index: 70;
+    transition: transform .45s var(--ease);
+  }
+  .mini-player.show { transform: translate(-50%, 0); }
+  .mp-row { display: flex; align-items: center; gap: 12px; }
+  .mp-toggle {
+    width: 40px; height: 40px; border-radius: 50%;
+    border: 1px solid var(--caramel);
+    background: transparent; color: var(--d-ink);
+    font-size: 14px; cursor: pointer; flex-shrink: 0;
+  }
+  .mp-info { flex: 1; min-width: 0; }
+  .mp-title { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 6px; }
+  .mp-progress-wrap { display: flex; align-items: center; gap: 10px; }
+  .mp-bar { flex: 1; height: 3px; background: rgba(245,240,230,0.2); cursor: pointer; position: relative; }
+  .mp-fill { height: 100%; width: 0; background: var(--caramel); }
+  .mp-time { font-size: 12px; color: var(--d-ink-3); font-variant-numeric: tabular-nums; }
+  .mp-close { background: transparent; border: 0; color: var(--d-ink-3); font-size: 16px; cursor: pointer; padding: 6px; }
+
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+    transform: translate(-50%, 12px);
+    background: var(--ink);
+    color: var(--ivory);
+    font-size: 14px; font-weight: 600;
+    padding: 9px 16px;
+    border-radius: 2px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .3s ease, transform .3s var(--ease);
+    z-index: 80;
+    white-space: nowrap;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  /* ---------- Motion ---------- */
+  .lr-mask { display: block; overflow: hidden; padding-bottom: 0.08em; }
+  .lr-inner { display: block; }
+  html.motion .lr-inner {
+    transform: translateY(108%);
+    transition: transform .6s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--d, 0ms);
+  }
+  html.motion .in .lr-inner, html.motion .lr-mask.in .lr-inner { transform: translateY(0); }
+  html.motion .trk {
+    opacity: 0;
+    letter-spacing: 0.42em;
+    transition: opacity .7s var(--ease), letter-spacing .8s var(--ease);
+  }
+  html.motion .trk.in { opacity: 1; letter-spacing: 0.18em; }
+  html.motion .topic-badge.trk.in { letter-spacing: 0.18em; }
+  html.motion .stg {
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity .6s var(--ease), transform .6s var(--ease);
+    transition-delay: var(--d, 0ms);
+  }
+  html.motion .stg.in { opacity: 1; transform: none; }
+  html.motion .kv-zoom { animation: kvzoom 7s var(--ease) both; }
+  @keyframes kvzoom { from { transform: scale(1.06); } to { transform: scale(1); } }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    html.motion .lr-inner, html.motion .trk, html.motion .stg { transition: none !important; transform: none !important; opacity: 1 !important; }
+    html.motion .trk { letter-spacing: 0.18em !important; }
+    html.motion .kv-zoom { animation: none !important; }
+  }
+
+  /* ==========================================================
+     3.0 — 1.0 warm NYC Pop-Zine soul × 2.0 clean editorial layout
+     ========================================================== */
+  :root {
+    --ivory: #FAF4E8;
+    --ivory-2: #F7F1E5;
+    --paper: #F3EAD8;
+    --ink: #1A1614;
+    --ink-2: #443A32;
+    --ink-3: #75685C;
+    --line: rgba(26,22,20,0.14);
+    --line-strong: rgba(26,22,20,0.34);
+    --dark: #1B1714;
+    --dark-2: #241E1A;
+    --d-ink: #FAF4E8;
+    --d-ink-2: #D9CDBB;
+    --d-ink-3: #AE9F8C;
+    --d-line: rgba(250,244,232,0.18);
+    --caramel: #B87D3B;
+    --caramel-deep: #8A5A26;
+    --terracotta: #C84B31;
+    --pop-pink: #E0357F;
+    --pop-marigold: #E9B12A;
+  }
+  html { background: #EFE6D6; }
+  body { background: #EFE6D6; }
+  .shell { background: var(--ivory); }
+
+  /* topbar: warm frosted cream, single line */
+  .topbar {
+    background: rgba(250,244,232,0.86);
+    backdrop-filter: blur(18px) saturate(1.15);
+    -webkit-backdrop-filter: blur(18px) saturate(1.15);
+    border-bottom: 1px solid var(--line);
+  }
+  .brand-mark { color: var(--ink); }
+  .brand-zh { color: var(--ink-3); }
+  .lang-switch { border-color: var(--line-strong); }
+  .lang-btn { color: var(--ink); }
+  .lang-btn.active { background: var(--ink); color: var(--ivory); }
+  .index-btn { border-color: var(--line-strong); }
+  .index-btn span { background: var(--ink); }
+  .quick-nav { background: rgba(250,244,232,0.98); border-bottom-color: var(--line-strong); }
+  .qchip { color: var(--ink); border-bottom-color: var(--line); }
+  .qchip.active { color: var(--terracotta); }
+
+  /* ---------- Hero: 1.0 cover_bg.png (16:9, no crop) + editorial framing ---------- */
+  .hero { position: relative; margin-top: 0; background: var(--ivory); padding: 0 0 34px; }
+  .cover-frame { position: relative; }
+  .hero-meta {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+    padding: 18px 20px 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 600; letter-spacing: 0.2em;
+    text-transform: uppercase; color: var(--ink-2);
+    font-variant-numeric: tabular-nums; white-space: nowrap;
+  }
+  .hero-meta span:last-child { color: var(--ink-3); }
+  .hero-meta .hm-rule { flex: 1; height: 1px; background: var(--line); align-self: center; }
+  .cover-kv-slot {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1672 / 941;
+    overflow: hidden;
+    background: #FBF3E4;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .cover-kv-slot .cover-bg {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+  }
+  .cover-overlay-text {
+    position: absolute;
+    inset: 6% 20% 6% 22%;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center;
+    color: var(--ink);
+    z-index: 2;
+    pointer-events: none;
+  }
+  .cover-overlay-kicker {
+    display: block;
+    font-family: 'Inter', sans-serif;
+    font-size: 10.5px; font-weight: 600; letter-spacing: 0.26em;
+    text-transform: uppercase; color: var(--ink-2);
+    margin-bottom: 8px;
+  }
+  .cover-overlay-kicker::before { display: none; }
+  .cover-overlay-title, html[lang="en"] .cover-overlay-title {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 50px;
+    line-height: 0.9;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    text-transform: none;
+  }
+  .cover-title-line { display: block; white-space: nowrap; }
+  .cover-title-line + .cover-title-line { font-style: italic; padding-left: 0; margin-top: 2px; }
+  .cover-title-mark { position: relative; display: inline-block; padding: 0 4px; z-index: 1; font-style: italic; }
+  .cover-title-mark::after {
+    content: "";
+    position: absolute; left: 0; right: 0; bottom: 0.06em;
+    height: 0.26em;
+    background: #FFD84D;
+    z-index: -1;
+  }
+  .cover-overlay-zh {
+    margin: 11px 0 0;
+    padding: 0; border: 0;
+    font-family: var(--serif-tc);
+    font-size: 14px; font-weight: 600; letter-spacing: 0.08em;
+    color: var(--ink);
+    display: flex; align-items: center; justify-content: center; gap: 7px;
+    white-space: nowrap;
+  }
+  .cover-overlay-zh .dot { color: var(--pop-pink); font-size: 10px; margin: 0; }
+  html[lang="en"] .cover-overlay-zh { font-family: var(--serif); font-style: italic; font-size: 17px; letter-spacing: 0.01em; font-weight: 500; }
+
+  .cover-content {
+    position: static;
+    padding: 22px 20px 0 !important;
+    background: none;
+    border: 0;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .cover-sub {
+    margin: 0 0 18px !important;
+    font-size: 17px; line-height: 1.7;
+    color: var(--ink-2); font-weight: 400;
+  }
+  html[lang="en"] .cover-sub { font-size: 16px; line-height: 1.6; }
+  .cover-actions { display: flex; flex-direction: column; align-items: stretch; gap: 14px; }
+  .btn-primary-audio {
+    width: 100%;
+    background: #1A1614;
+    color: #FAF4E8;
+    border: 1px solid #1A1614;
+    border-radius: 0;
+    padding: 15px 16px;
+    font-size: 17px; font-weight: 600;
+  }
+  html[lang="en"] .btn-primary-audio { font-size: 16px; }
+  .btn-ghost-light {
+    align-self: center;
+    color: var(--ink);
+    border-bottom: 1px solid var(--ink);
+    font-size: 15px;
+  }
+
+  /* ---------- TOC ---------- */
+  .toc-card { background: var(--ivory); }
+  .toc-head::before { background: var(--pop-pink); }
+  .toc-num { color: var(--ink); }
+
+  /* ---------- accents (restrained warm pops from 1.0) ---------- */
+  .chapter-num::after { background: var(--pop-pink); }
+  #t3 .chapter-num::after, #t7 .chapter-num::after, #t10 .chapter-num::after { background: var(--pop-marigold); }
+  #t2 .chapter-num::after, #t8 .chapter-num::after { background: var(--terracotta); }
+  .topic-badge, .info-kicker, .resonance-label, .reveal-label, .concert-group-title, .metric-kicker, .game-hot-tag { color: var(--caramel-deep); }
+  .step-num { color: var(--terracotta); }
+  .resonance-box { border-left: 2px solid var(--terracotta); }
+  .play-btn { background: var(--ink); color: var(--ivory); border-radius: 0; }
+
+  /* ---------- warm deep-espresso contrast spreads ---------- */
+  .topic.dark, .closing, .site-footer { background: var(--dark); color: var(--d-ink); }
+  .dark .topic-badge, .dark .info-kicker, .dark .resonance-label { color: #E2B86A; }
+  .dark .resonance-box { border-left-color: var(--pop-marigold); }
+  .dark .info-card.highlight-coach { border-color: rgba(233,177,42,0.6); background: rgba(233,177,42,0.05); }
+  .dark .ext-arrow { color: #E2B86A; }
+  .closing-kicker { color: #E2B86A; }
+  html[lang="en"] .closing-line + .closing-line { color: #E2B86A; }
+
+  /* footer version switcher */
+  .site-footer { align-items: center; }
+  .site-footer .ver-switch { display: flex; gap: 14px; align-items: baseline; }
+  .site-footer .ver-switch a, .site-footer .ver-switch span { letter-spacing: 0.14em; }
+  .site-footer .ver-switch .cur { color: var(--d-ink); border-bottom: 1px solid #E2B86A; padding-bottom: 1px; }
+
+  .mp-fill { background: var(--pop-marigold); }
+  .mp-toggle { border-color: rgba(250,244,232,0.55); }
+  .mini-player { background: rgba(27,23,20,0.9); }
+
+  @media (max-width: 360px) {
+    .cover-overlay-title, html[lang="en"] .cover-overlay-title { font-size: 44px; }
+    .cover-overlay-zh { font-size: 13px; }
+    .topic-title { font-size: 30px; }
+    .chapter-num { font-size: 66px; }
+  }
+
+  /* ---------- 3.0 visual topics 07–10 ---------- */
+  .v3-hero-photo { margin: 0 0 26px; }
+  .v3-hero-photo img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 40%; }
+  .v3-hero-photo figcaption, .v3-cap {
+    margin-top: 8px; padding-top: 7px; border-top: 1px solid var(--line);
+    font-size: 14px; line-height: 1.55; color: var(--ink-3);
+  }
+  .city-stack { display: flex; flex-direction: column; margin: 0 0 24px; border-top: 1px solid var(--ink); }
+  .city-card {
+    display: grid; grid-template-columns: 124px 1fr; gap: 16px;
+    padding: 18px 0; border-bottom: 1px solid var(--line);
+    align-items: start;
+  }
+  .city-thumb { position: relative; }
+  .city-thumb img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+  .city-thumb.wide { grid-column: 1 / -1; }
+  .city-pill {
+    display: inline-block; padding: 3px 9px 4px;
+    background: var(--ink); color: var(--ivory);
+    font-size: 13px; font-weight: 700; letter-spacing: 0.06em; line-height: 1.3;
+    margin-bottom: 8px;
+  }
+  .city-pill.pink { background: var(--pop-pink); }
+  .city-pill.terra { background: var(--terracotta); }
+  .city-pill.marigold { background: var(--pop-marigold); color: var(--ink); }
+  .city-card .info-title { font-size: 20px; }
+  .city-card .info-body { font-size: 15.5px; }
+  .city-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+  .city-duo figure { margin: 0; }
+  .city-duo img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+  .city-duo figcaption { margin-top: 5px; font-size: 13px; line-height: 1.4; color: var(--ink-3); font-weight: 600; }
+  .city-card.stack { grid-template-columns: 1fr; }
+
+  .feature-split {
+    display: grid; grid-template-columns: 132px 1fr; gap: 16px;
+    padding: 16px 0 18px; border-bottom: 1px solid var(--line);
+    margin: 0 0 22px; align-items: start;
+  }
+  .feature-split img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 30% center; }
+  .feature-split .concert-date { font-size: 26px; margin: 6px 0 4px; }
+  .date-badge {
+    display: inline-block; padding: 3px 8px 4px;
+    background: var(--pop-marigold); color: var(--ink);
+    font-family: 'Inter', sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 0.06em;
+    line-height: 1.3;
+  }
+  .date-badge.pink { background: var(--pop-pink); color: #fff; }
+  .poster-grid.four { gap: 18px 12px; }
+  .poster-frame { position: relative; }
+  .poster-frame img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+  .poster-frame .date-badge { position: absolute; left: 0; bottom: 0; }
+  .poster-grid.four .poster-cap { font-size: 15px; }
+
+  .lookbook { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 12px; margin: 0 0 26px; }
+  .lookbook figure { margin: 0; }
+  .lookbook .poster-frame img { aspect-ratio: 4 / 5; }
+  .lookbook .lb-title { margin-top: 8px; font-size: 16px; font-weight: 700; line-height: 1.4; }
+  .lookbook .lb-sub { margin-top: 2px; font-size: 13.5px; line-height: 1.45; color: var(--ink-3); }
+  .look-notes { margin: 0 0 22px; border-top: 1px solid var(--ink); }
+  .look-notes .info-card { padding: 14px 0; }
+  .look-notes .info-title { font-size: 19px; }
+  @media (max-width: 360px) {
+    .city-card { grid-template-columns: 104px 1fr; gap: 12px; }
+    .feature-split { grid-template-columns: 112px 1fr; }
+  }
+
+  .cover-content .cover-overlay-zh { justify-content: flex-start; margin: 0 0 8px; font-size: 18px; }
+  html[lang="en"] .cover-content .cover-overlay-zh { font-size: 22px; }
+  .lb-pill { display: inline-block; margin-bottom: 7px; max-width: 100%; }
+  .poster-frame img.pos-left { object-position: left center; }
+  .poster-frame img.pos-right { object-position: 80% center; }
+
+  .poster-frame.fit { aspect-ratio: auto; }
+  .poster-frame.fit img { aspect-ratio: auto; height: auto; object-fit: contain; }
+  .lb-pill { font-size: 12.5px; padding: 3px 7px 4px; }
+</style>
+</head>
+<body>
+
+<div class="shell" id="top">
+
+  <!-- Sticky single-line frosted topbar -->
+  <header class="topbar">
+    <div class="topbar-row">
+      <a class="brand-mark" href="#top">
+        <span class="brand-en">Gen Z Moments</span><span class="brand-zh">海巡脆話題</span>
+      </a>
+      <div class="topbar-right">
+        <span class="issue-pill">2026.DEC</span>
+        <div class="lang-switch" role="group" aria-label="語言切換">
+          <a class="lang-btn active" href="/v3/" hreflang="zh-Hant">中</a><a class="lang-btn" href="/v3/en/" hreflang="en">EN</a>
+        </div>
+        <button class="index-btn" id="indexBtn" type="button" aria-label="目錄" aria-expanded="false" aria-controls="quickNav"><span></span><span></span></button>
+      </div>
+    </div>
+    <nav class="quick-nav" id="quickNav" aria-label="話題快速跳轉">
+      <a class="qchip active" href="#t1">01 注音禮物</a>
+      <a class="qchip" href="#t2">02 小被被</a>
+      <a class="qchip" href="#t3">03 網頁小遊戲</a>
+      <a class="qchip" href="#t4">04 崔傘緞帶</a>
+      <a class="qchip" href="#t5">05 PS5 遊戲 GTA 6</a>
+      <a class="qchip" href="#t6">06 年底強檔電影</a>
+      <a class="qchip" href="#t7">07 年末約會</a>
+      <a class="qchip" href="#t8">08 跨年卡司</a>
+      <a class="qchip" href="#t9">09 華語開唱</a>
+      <a class="qchip" href="#t10">10 韓團場次</a>
+    </nav>
+  </header>
+  <div class="drawer-scrim" id="drawerScrim"></div>
+
+  <!-- COVER / HERO 3.0 : 1.0 NYC Pop-Zine key visual + editorial framing -->
+  <section class="hero">
+    <div class="cover-frame">
+      <div class="hero-meta"><span>ISSUE 01 · 2026.12</span><span class="hm-rule" aria-hidden="true"></span><span>COACH TW RT&amp;D</span></div>
+      <div class="cover-kv-slot">
+        <img class="cover-bg kv-zoom" src="../cover_bg.png" alt="Gen Z Moments 海巡脆話題 2026.DEC 主視覺" width="1672" height="941" />
+        <div class="cover-overlay-text">
+          <span class="cover-overlay-kicker">COACH TW RT&amp;D</span>
+          <h1 class="cover-overlay-title">
+            <span class="cover-title-line">Gen Z</span>
+            <span class="cover-title-line"><span class="cover-title-mark">Moments</span></span>
+          </h1>
+        </div>
+      </div>
+      <div class="cover-content">
+        <p class="cover-overlay-zh">海巡脆話題<span class="dot">✦</span>打造文化共鳴力</p>
+        <p class="cover-sub">免下載、手機滑著看，一鍵聽語音、直接點開話題原串與小遊戲，輕鬆掌握 Z 世代最新話題！</p>
+        <div class="cover-actions">
+          <button class="btn-primary-audio" id="playAllBtn" type="button">
+            <span>▶</span> 連續收聽全本語音（5 分鐘）
+          </button>
+          <a class="btn-ghost-light" href="#toc">往下滑開始看 10 大話題 ↓</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="toc"></div>
+  <!-- TABLE OF CONTENTS -->
+  <section class="toc-card" aria-label="本期目錄">
+    <div class="toc-head">
+      <h2 class="toc-title">本期海巡目錄</h2>
+      <span class="toc-meta">點一下直接跳轉</span>
+    </div>
+    <div class="toc-grid">
+      <a class="toc-item" href="#t1"><span class="toc-num">01</span><span class="toc-name">注音提示交換禮物</span><span class="toc-arrow">→</span></a>
+      <a class="toc-item" href="#t2"><span class="toc-num">02</span><span class="toc-name">台灣小被被 1000 天</span><span class="toc-arrow">→</span></a>
+      <a class="toc-item" href="#t3"><span class="toc-num">03</span><span class="toc-name">脆上台灣網頁小遊戲（可直接試玩）</span><span class="toc-arrow">→</span></a>
+      <a class="toc-item" href="#t4"><span class="toc-num">04</span><span class="toc-name">崔傘咬緞帶挑戰</span><span class="toc-arrow">→</span></a>
+      <a class="toc-item" href="#t5"><span class="toc-num">05</span><span class="toc-name">PS5 遊戲《GTA 6》上市橫掃遊戲界奧斯卡</span><span class="toc-arrow">→</span></a>
+      <a class="toc-item" href="#t6"><span class="toc-num">06</span><span class="toc-name">年底強檔電影接力上映 × Coach 彩蛋</span><span class="toc-arrow">→</span></a>
+      <a class="toc-item" href="#t7"><span class="toc-num">07</span><span class="toc-name">年末約會必逛</span><span class="toc-arrow">→</span></a>
+      <a class="toc-item" href="#t8"><span class="toc-num">08</span><span class="toc-name">2027 台灣跨年卡司大比拚</span><span class="toc-arrow">→</span></a>
+      <a class="toc-item" href="#t9"><span class="toc-num">09</span><span class="toc-name">華語歌手開唱焦點</span><span class="toc-arrow">→</span></a>
+      <a class="toc-item" href="#t10"><span class="toc-num">10</span><span class="toc-name">韓團來台必追場次</span><span class="toc-arrow">→</span></a>
+    </div>
+  </section>
+
+  <!-- TOPIC 01 -->
+  <section class="topic" id="t1">
+    <article class="topic-card">
+      <div class="chapter-head">
+        <span class="chapter-num" aria-hidden="true">01</span>
+      <div class="topic-top">
+        <span class="topic-badge">01 / 10 · 聖誕話題</span>
+        <button class="audio-btn" type="button" data-audio="../audio/slide_02.mp3" data-title="01 注音提示交換禮物">
+          <span>▶</span> 語音導讀
+        </button>
+      </div>
+      </div>
+      <h2 class="topic-title">注音提示交換禮物</h2>
+      <p class="topic-lead">今年聖誕節，Threads 上最紅的交換禮物玩法不是比誰買得貴，而是朋友先抽一組注音＋預算，全網一起腦洞大開解謎！</p>
+
+      <figure class="photo-card">
+        <img src="../img/t1_zhuyin_now.jpg" alt="Threads 爆紅手寫注音交換禮物提示紙條原圖" loading="lazy" />
+        <figcaption class="photo-cap">Threads 爆紅原圖｜手寫注音提示紙條，光看聲母就能笑瘋（圖／NOWnews）</figcaption>
+      </figure>
+
+      <div class="threads-mock">
+        <div class="threads-head">
+          <div class="threads-avatar">脆</div>
+          <div>
+            <div class="threads-user">Threads 熱門求助貼文範例</div>
+            <div class="threads-meta">聖誕交換禮物大型猜謎現場</div>
+          </div>
+        </div>
+        <p class="threads-body">今年交換禮物｜注音：<span class="zhuyin-pill">ㄒㄕ</span>｜預算 $500｜各位脆友求解！</p>
+        <div class="threads-stats">
+          <span>♡ 2.4K</span>
+          <span>💬 865 則腦洞提案</span>
+          <span>↻ 312</span>
+        </div>
+      </div>
+
+      <div class="reveal-box">
+        <div class="reveal-label">抽到「ㄒㄕ」網友怎麼解？</div>
+        <div class="answer-grid">
+          <div class="answer-chip"><span>💐 香水</span><span>質感派首選</span></div>
+          <div class="answer-chip"><span>😴 想睡</span><span>實用派必備</span></div>
+          <div class="answer-chip"><span>🐭 笑鼠</span><span>惡搞派最愛</span></div>
+        </div>
+      </div>
+
+      <div class="step-list">
+        <div class="step-item">
+          <div class="step-num">1</div>
+          <div>
+            <div class="step-title">先抽一組注音＋指定預算</div>
+            <div class="step-desc">每人抽一組注音（如 ㄒㄕ），再約好 $400–$500 預算。</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">2</div>
+          <div>
+            <div class="step-title">照注音想禮物，越有梗越加分</div>
+            <div class="step-desc">除了注音，今年也很流行「歌手代表作」或「諧音」主題。</div>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">3</div>
+          <div>
+            <div class="step-title">卡關就截圖發脆請全網解謎</div>
+            <div class="step-desc">留言區瞬間變成大型集思廣益現場，互動感超強。</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="link-stack">
+        <a class="ext-link" href="https://www.gvm.com.tw/article/135400" target="_blank" rel="noopener">
+          <div>
+            看遠見完整整理：Threads 2026 聖誕禮物話題王
+            <span class="ext-link-sub">gvm.com.tw · 含注音玩法與熱門禮物案例</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
+        <a class="ext-link" href="https://www.nownews.com/news/6901505" target="_blank" rel="noopener">
+          <div>
+            看 NOWnews：24 字注音神人解謎爆笑現場
+            <span class="ext-link-sub">nownews.com · 脆友集體猜題真實案例</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
+      </div>
+
+      <div class="resonance-box">
+        <div class="resonance-head">
+          <span class="resonance-label">💬 文化共鳴一句話</span>
+          <button class="copy-btn" type="button" data-copy="你們今年交換禮物，有沒有玩那個用注音提示的？">複製話術</button>
+        </div>
+        <p class="resonance-quote">「你們今年交換禮物，有沒有玩那個用注音提示的？」</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- TOPIC 02 -->
+  <section class="topic" id="t2">
+    <article class="topic-card">
+      <div class="chapter-head">
+        <span class="chapter-num" aria-hidden="true">02</span>
+      <div class="topic-top">
+        <span class="topic-badge badge-cobalt">02 / 10 · 全台奇蹟</span>
+        <button class="audio-btn" type="button" data-audio="../audio/slide_03.mp3" data-title="02 台灣小被被 1000 天">
+          <span>▶</span> 語音導讀
+        </button>
+      </div>
+      </div>
+      <h2 class="topic-title">台灣小被被 1000 天</h2>
+      <p class="topic-lead">一條掛在鄰居遮雨棚邊緣的白色棉被，被網友從 2024 年 3 月天天拍照連載，撐過多次颱風與地震，終於在 12/12 正式滿 1,000 天！</p>
+
+      <figure class="photo-card">
+        <a href="https://www.threads.com/@fangyi_0923" target="_blank" rel="noopener" style="display:block;"><img src="../img/t2_blanket_mnews.jpg" alt="台灣小被被 Day 1 與 Day 1000 Threads 對比截圖" loading="lazy" /></a>
+        <figcaption class="photo-cap">Threads 爆紅原圖｜Day 1（2024-03-18）到 Day 1000 破 30 萬讚對比截圖（圖／鏡新聞）</figcaption>
+      </figure>
+
+      <div class="metric-hero">
+        <div class="metric-kicker">2024.03.18 → 2026.12.12</div>
+        <p class="metric-big">1,000 天</p>
+        <div class="metric-sub">千日紀念貼文衝破 300 萬次瀏覽、30 萬人按讚，網友戲稱「1000 天 = 一被子」。</div>
+        <div class="official-quote" style="padding: 12px 12px 10px;">
+          <div class="official-quote-by" style="margin-bottom: 8px;">@threads 官方帳號罕見以中文親自留言實況截圖 ✓</div>
+          <a href="https://www.threads.com/@threads/post/Dg1YXRIpZMT" target="_blank" rel="noopener" style="display:block; border-radius:12px; overflow:hidden; border:1px solid rgba(255,255,255,0.18); background:#fff;">
+            <img src="../img/t2_threads_official.png" alt="@threads 官方帳號以中文留言「你做到了，小被被！」實況截圖" style="display:block; width:100%; height:auto;" loading="lazy" />
+          </a>
+        </div>
+      </div>
+
+
+      <div class="link-stack">
+        <a class="ext-link" href="https://www.threads.com/@fangyi_0923" target="_blank" rel="noopener">
+          <div>
+            前往小被被官方 Threads 帳號（@fangyi_0923）
+            <span class="ext-link-sub">threads.com/@fangyi_0923 · 追蹤從 Day 1 到千日的每日實況連載</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
+        <a class="ext-link" href="https://news.tvbs.com.tw/life/4064685" target="_blank" rel="noopener">
+          <div>
+            看 TVBS 新聞：小被被撐過 1000 天，Threads 官方中文祝賀
+            <span class="ext-link-sub">news.tvbs.com.tw · 看現場照片與官方留言截圖</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
+        <a class="ext-link" href="https://www.nownews.com/news/6900342" target="_blank" rel="noopener">
+          <div>
+            看 NOWnews 完整回顧：熬過地震颱風成社群奇蹟
+            <span class="ext-link-sub">nownews.com · 連 Threads 負責人都曾發文關心</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
+      </div>
+
+      <div class="resonance-box">
+        <div class="resonance-head">
+          <span class="resonance-label">💬 文化共鳴一句話</span>
+          <button class="copy-btn" type="button" data-copy="你也有追到小被被滿一千天嗎？">複製話術</button>
+        </div>
+        <p class="resonance-quote">「你也有追到小被被滿一千天嗎？」</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- TOPIC 03 -->
+  <section class="topic" id="t3">
+    <article class="topic-card">
+      <div class="chapter-head">
+        <span class="chapter-num" aria-hidden="true">03</span>
+      <div class="topic-top">
+        <span class="topic-badge badge-sage">03 / 10 · 點開就能玩</span>
+        <button class="audio-btn" type="button" data-audio="../audio/slide_04.mp3" data-title="03 脆上台灣網頁小遊戲">
+          <span>▶</span> 語音導讀
+        </button>
+      </div>
+      </div>
+      <h2 class="topic-title">脆上台灣網頁小遊戲</h2>
+      <p class="topic-lead">不用下載 App，手機瀏覽器點開就能玩！台灣獨立開發者把飯糰攤、豆花攤、手搖飲店做成超真實懷舊小遊戲，點下方按鈕就能直接試玩：</p>
+
+      <div class="game-stack">
+        <div class="game-card featured">
+          <div class="game-shot-wrap">
+            <span class="game-hot-tag">🔥 12 月脆友爆推 #1</span>
+            <img class="game-shot" src="../game_55man.png" alt="55男 一人手搖飲生存模擬器 畫面" loading="lazy" />
+          </div>
+          <div class="game-info">
+            <h3 class="game-name">55男 一人手搖飲生存模擬器</h3>
+            <p class="game-desc">開局 33 位客人排隊，你一個人接單調甜度冰塊、手搖封膜，身後同事「阿哲」卻只顧滑手機出一張嘴，共 9 種爆笑結局！</p>
+            <a class="play-btn" href="https://www.samaote.com/zh/game/55man/" target="_blank" rel="noopener">
+              ▶ 立即試玩《55男》 ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="game-card">
+          <div class="game-shot-wrap">
+            <img class="game-shot" src="../game_riceball.png" alt="台式飯糰 網頁小遊戲畫面" loading="lazy" />
+          </div>
+          <div class="game-info">
+            <h3 class="game-name">台式飯糰</h3>
+            <p class="game-desc">從炸油條、蒸紫米飯開始，依客人需求加入肉鬆、菜脯、花生粉客製包飯糰，超療癒！</p>
+            <a class="play-btn" href="https://sherrygamestudio.com/pnguan/?lang=zh" target="_blank" rel="noopener">
+              ▶ 立即試玩《台式飯糰》 ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="game-card">
+          <div class="game-shot-wrap">
+            <img class="game-shot" src="../game_douhua.png" alt="老樣子豆花攤 網頁小遊戲畫面" loading="lazy" />
+          </div>
+          <div class="game-info">
+            <h3 class="game-name">老樣子豆花攤</h3>
+            <p class="game-desc">在木桶片出漂亮豆花、加花生芋圓淋糖水，還要靠記憶力背出熟客阿土伯的「老樣子」口味！</p>
+            <a class="play-btn" href="https://world.lelunevale.com/backyard/games/douhua-stall/" target="_blank" rel="noopener">
+              ▶ 立即試玩《老樣子豆花攤》 ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="resonance-box">
+        <div class="resonance-head">
+          <span class="resonance-label">💬 文化共鳴一句話</span>
+          <button class="copy-btn" type="button" data-copy="你玩過手搖飲店員那個小遊戲嗎？">複製話術</button>
+        </div>
+        <p class="resonance-quote">「你玩過手搖飲店員那個小遊戲嗎？」</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- TOPIC 04 -->
+  <section class="topic" id="t4">
+    <article class="topic-card">
+      <div class="chapter-head">
+        <span class="chapter-num" aria-hidden="true">04</span>
+      <div class="topic-top">
+        <span class="topic-badge">04 / 10 · 短影音洗版</span>
+        <button class="audio-btn" type="button" data-audio="../audio/slide_05.mp3" data-title="04 崔傘咬緞帶挑戰">
+          <span>▶</span> 語音導讀
+        </button>
+      </div>
+      </div>
+      <h2 class="topic-title">崔傘咬緞帶挑戰</h2>
+      <p class="topic-lead">韓國人氣男團 ATEEZ 成員崔傘（San）上綜藝《Radio Star》，穿白襯衫做單槓引體向上、同時用嘴咬開單槓上的紅色蝴蝶結，一戰封神！</p>
+
+      <div class="yt-short-wrap">
+        <iframe src="https://www.youtube-nocookie.com/embed/ZOPKbBy3fRY" title="ATEEZ 崔傘白襯衫咬緞帶 20 秒直式精華 Shorts" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="yt-caption">
+        <span>🎬 20 秒直式精華 Shorts（68 萬觀看）</span>
+        <a href="https://www.youtube.com/shorts/lXxGSJSSMmE" target="_blank" rel="noopener">看 14 秒爆紅版 ↗</a>
+      </div>
+
+      <div class="info-card" style="margin-bottom: 14px;">
+        <div class="info-kicker">PULL-UP × RED RIBBON</div>
+        <h3 class="info-title">8 天聲量破 1,500 筆，全網瘋狂改編</h3>
+        <p class="info-body">網友笑稱「1 分鐘的影片看了 2 小時」，從健身房硬核模仿版、搞笑翻車版到各國網紅接力，在 Threads 與 Reels 全面洗版。</p>
+      </div>
+
+
+      <div class="link-stack">
+        <a class="ext-link" href="https://www.instagram.com/reel/DhF0p_Iidry/" target="_blank" rel="noopener">
+          <div>
+            看台灣網友 IG Reels 爆紅翻拍挑戰
+            <span class="ext-link-sub">instagram.com · 直式短影音實拍，打開 IG 就能看</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
+        <a class="ext-link" href="https://www.youtube.com/watch?v=hlI-l9T77ZU" target="_blank" rel="noopener">
+          <div>
+            看《噓！星聞》1 分鐘繁中字幕解說版
+            <span class="ext-link-sub">youtube.com · 快速掌握這波咬緞帶挑戰怎麼紅的</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
+        <a class="ext-link" href="https://www.threads.com/@aaa29022/post/Dgt26NQk1fI" target="_blank" rel="noopener">
+          <div>
+            直連 Threads 熱門討論原串
+            <span class="ext-link-sub">threads.com · 看年輕網友怎麼聊這波挑戰</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
+      </div>
+
+      <div class="resonance-box">
+        <div class="resonance-head">
+          <span class="resonance-label">💬 文化共鳴一句話</span>
+          <button class="copy-btn" type="button" data-copy="你有看到咬緞帶那個挑戰嗎？">複製話術</button>
+        </div>
+        <p class="resonance-quote">「你有看到咬緞帶那個挑戰嗎？」</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- TOPIC 05 -->
+  <section class="topic dark" id="t5">
+    <article class="topic-card">
+      <div class="chapter-head">
+        <span class="chapter-num" aria-hidden="true">05</span>
+      <div class="topic-top">
+        <span class="topic-badge badge-gold">05 / 10 · 遊戲界盛事</span>
+        <button class="audio-btn" type="button" data-audio="../audio/slide_06.mp3" data-title="05 GTA 6">
+          <span>▶</span> 語音導讀
+        </button>
+      </div>
+      </div>
+      <h2 class="topic-title">PS5 遊戲《GTA 6》震撼上市</h2>
+      <p class="topic-lead">《俠盜獵車手》是全球最知名的開放世界動作遊戲系列，玩家能在擬真城市裡自由飆車、換裝、探索解任務——等了 13 年，全球玩家終於等到它！</p>
+
+      <div class="yt-wrap">
+        <iframe src="https://www.youtube-nocookie.com/embed/rz1B4B2yBZY" title="GTA 6 Rockstar Games 官方上市預告" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="yt-caption">
+        <span>🎬 Rockstar Games 官方預告（9,110 萬觀看）</span>
+        <a href="https://www.youtube.com/watch?v=rz1B4B2yBZY" target="_blank" rel="noopener">YouTube 開啟 ↗</a>
+      </div>
+
+      <div class="fact-grid">
+        <div class="fact-box">
+          <div class="fact-label">玩家等了多久</div>
+          <div class="fact-val">睽違 13 年</div>
+        </div>
+        <div class="fact-box">
+          <div class="fact-label">正式上市日期</div>
+          <div class="fact-val">2026.11.19</div>
+        </div>
+        <div class="fact-box">
+          <div class="fact-label">全球預售成績</div>
+          <div class="fact-val">3,250 萬套</div>
+        </div>
+        <div class="fact-box">
+          <div class="fact-label">TGA 2026 橫掃 8 獎</div>
+          <div class="fact-val">年度最佳遊戲 🏆</div>
+        </div>
+      </div>
+
+      <div class="item-stack" style="margin-top: 14px;">
+        <div class="info-card">
+          <div class="info-kicker">🤣 上市爆笑趣事 · 01</div>
+          <h3 class="info-title">Discord 直接放全公司「GTA 假」</h3>
+          <p class="info-body">11/19 上市剛好是禮拜四，全球上班族集體「神秘生病」請病假，連 Discord 老闆都乾脆公告：「這週太多人請病假了，全公司直接放假一天，罪惡城見！」</p>
+        </div>
+        <div class="info-card">
+          <div class="info-kicker">💍 上市爆笑趣事 · 02</div>
+          <h3 class="info-title">情侶「10 天免打擾合約」＆住飯店破關</h3>
+          <p class="info-body">社群瘋傳情侶簽免打擾合約（不能擋螢幕、連抱抱都要等任務打完），還有人特地訂飯店住一週專心玩，差點被老婆懷疑外遇。</p>
+        </div>
+        <div class="info-card">
+          <div class="info-kicker">🪦 上市爆笑趣事 · 03</div>
+          <h3 class="info-title">「連 ＿＿ 都比 GTA 6 早出」十年老梗退休</h3>
+          <p class="info-body">過去 13 年網友只要看到離譜新聞就會刷這句迷因，上市當天正式走入歷史，遊戲裡甚至還自嘲埋了這個彩蛋。</p>
+        </div>
+      </div>
+
+      <div class="link-stack">
+        <a class="ext-link" href="https://www.4gamers.com.tw/news/detail/83870/list-of-winners-of-the-2026-the-game-awards" target="_blank" rel="noopener">
+          <div>
+            看 4Gamers 中文整理：TGA 2026 得獎名單
+            <span class="ext-link-sub">4gamers.com.tw · GTA 6 橫掃年度最佳遊戲等 8 項大獎</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
+      </div>
+
+      <div class="resonance-box">
+        <div class="resonance-head">
+          <span class="resonance-label">💬 文化共鳴一句話</span>
+          <button class="copy-btn" type="button" data-copy="你最近也在玩 GTA 6 嗎？還是另一半已經被它抓走了？">複製話術</button>
+        </div>
+        <p class="resonance-quote">「你最近也在玩 GTA 6 嗎？還是另一半已經被它抓走了？」</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- TOPIC 06 -->
+  <section class="topic dark" id="t6">
+    <article class="topic-card">
+      <div class="chapter-head">
+        <span class="chapter-num" aria-hidden="true">06</span>
+      <div class="topic-top">
+        <span class="topic-badge">06 / 10 · 強檔電影 × COACH</span>
+        <button class="audio-btn" type="button" data-audio="../audio/slide_07.mp3" data-title="06 年底強檔電影接力上映">
+          <span>▶</span> 語音導讀
+        </button>
+      </div>
+      </div>
+      <h2 class="topic-title">年底強檔電影接力上映</h2>
+      <p class="topic-lead">兩大影壇巨作在一週內輪番登場，北美 12/18 同天對決被影迷稱為「Dunesday」，台灣影迷更搶先全球一步看到！</p>
+
+      <div class="yt-wrap">
+        <iframe src="https://www.youtube-nocookie.com/embed/irVNGjRFZGk" title="復仇者聯盟：末日崛起 Marvel 官方預告" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="yt-caption">
+        <span>🎬 《復仇者聯盟：末日崛起》官方預告（9,530 萬觀看）</span>
+        <a href="https://www.youtube.com/watch?v=irVNGjRFZGk" target="_blank" rel="noopener">YouTube ↗</a>
+      </div>
+
+      <div class="yt-wrap">
+        <iframe src="https://www.youtube-nocookie.com/embed/uJqaGLmZpGo" title="沙丘：第三部 Warner Bros. 最終預告" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="yt-caption">
+        <span>🎬 《沙丘：第三部》官方最終預告（3,310 萬觀看）</span>
+        <a href="https://www.youtube.com/watch?v=uJqaGLmZpGo" target="_blank" rel="noopener">YouTube ↗</a>
+      </div>
+
+      <div class="item-stack">
+        <div class="info-card">
+          <div class="info-kicker">MARVEL · AVENGERS</div>
+
+        <h3 class="info-title">《復仇者聯盟：末日崛起》｜台灣 12/16 上映</h3>
+          <p class="info-body">「鋼鐵人」小勞勃道尼震撼轉型，以漫威經典反派「末日博士」身分重磅回歸！</p>
+        </div>
+      <div class="info-card">
+          <div class="info-kicker">SCI-FI · FINAL CHAPTER</div>
+          <h3 class="info-title">《沙丘：第三部》｜台灣 12/15 搶先場</h3>
+          <p class="info-body">丹尼維勒納夫史詩科幻三部曲最終章，提摩西夏勒梅、千黛亞、安雅泰勒喬伊全數回歸。</p>
+        </div>
+
+        <div class="info-card highlight-coach">
+          <div class="info-kicker">✦ COACH 必聊彩蛋</div>
+          <figure class="photo-card" style="margin:12px 0 10px;">
+            <img src="../img/t6_anya_coach_rcfa.jpg" alt="安雅泰勒喬伊穿著 Coach 客製粉金漸層亮片禮服紐約實拍" loading="lazy" />
+            <figcaption class="photo-cap">紐約宣傳實拍｜Anya Taylor-Joy 身穿 Coach 客製沙漠漸層亮片細肩帶洋裝</figcaption>
+          </figure>
+          <a class="ig-mini-link" href="https://www.instagram.com/p/DhEOFcZD37x/?img_index=1" target="_blank" rel="noopener">📸 看 Instagram 原文完整組圖 ↗</a>
+          <h3 class="info-title">安雅泰勒喬伊穿 Coach 訂製禮服跑宣傳</h3>
+          <p class="info-body">《沙丘》主演 Anya Taylor-Joy 在紐約宣傳時，身穿 Stuart Vevers 設計、Coach 紐約工坊手工染製的沙漠漸層亮片細肩帶洋裝，把 Arrakis 沙漠光影穿上身！</p>
+        </div>
+      </div>
+
+      <div class="link-stack">
+        <a class="ext-link" href="https://www.juksy.com/article/158732" target="_blank" rel="noopener">
+          <div>
+            看 JUKSY 報導：Dunesday 預售破億美元紀錄
+            <span class="ext-link-sub">juksy.com · 兩大強片同檔期話題解析</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
+      </div>
+
+      <div class="resonance-box">
+        <div class="resonance-head">
+          <span class="resonance-label">💬 文化共鳴一句話</span>
+          <button class="copy-btn" type="button" data-copy="這兩部你先看了哪一部？">複製話術</button>
+        </div>
+        <p class="resonance-quote">「這兩部你先看了哪一部？」</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- TOPIC 07 -->
+  <section class="topic" id="t7">
+    <article class="topic-card">
+      <div class="chapter-head">
+        <span class="chapter-num" aria-hidden="true">07</span>
+      <div class="topic-top">
+        <span class="topic-badge badge-gold">07 / 10 · 年末約會</span>
+        <button class="audio-btn" type="button" data-audio="../audio/slide_12_year_end_dates.mp3" data-title="07 年末約會必逛">
+          <span>▶</span> 語音導讀
+        </button>
+      </div>
+      </div>
+      <h2 class="topic-title">年末約會必逛</h2>
+      <p class="topic-lead">聖誕一路玩到元旦連假！北中南剛開幕就洗版的熱門快閃店、沉浸大展與夜間點燈，幫你一次收齊最容易接話的約會景點。</p>
+
+
+      <div class="lookbook">
+        <figure>
+          <span class="city-pill pink lb-pill">台北華山＆松菸 · 12/18 起</span><div class="poster-frame"><img src="../img/t10_chiikawa_clinic.jpg" alt="吉伊卡哇診所快閃店 台北華山" loading="lazy" /></div>
+          <div class="lb-title">吉伊卡哇診所快閃店＋動漫大展接力</div>
+          <div class="lb-sub">台北華山中 2 館｜吉伊卡哇診所快閃店官方主視覺（12/18–1/10 免費入場）</div>
+        </figure>
+        <figure>
+          <span class="city-pill terra lb-pill">台北信義 · 12/15–1/10</span><div class="poster-frame"><img src="../img/t10_zhenhuan_xinyi.jpg" alt="新光三越信義 A8 甄嬛傳快閃店" loading="lazy" /></div>
+          <div class="lb-title">全台首場《甄嬛傳》快閃店＋信義 80 處耶誕燈飾</div>
+          <div class="lb-sub">台北信義 A8 3F｜全台首場《甄嬛傳》「熹妃回宮」快閃店實景</div>
+        </figure>
+        <figure>
+          <span class="city-pill  lb-pill">台中＆台南 · 12/14 起</span><div class="poster-frame"><img src="../img/t10_taichung_xmas.jpg" alt="2026 台中耶誕嘉年華舊火車站主燈" loading="lazy" /></div>
+          <div class="lb-title">台中綠川柳川耶誕嘉年華＆台南龍崎空山祭</div>
+          <div class="lb-sub">台中舊火車站｜2026 耶誕嘉年華 17 公尺白兔主燈實景</div>
+        </figure>
+        <figure>
+          <span class="city-pill marigold lb-pill">高雄 · 12/18 起</span><div class="poster-frame"><img src="../img/t10_pixar_kh.jpg" alt="高雄 MUNDO PIXAR 皮克斯世界巡迴展" loading="lazy" /></div>
+          <div class="lb-title">皮克斯世界巡迴展＋高雄聖誕黃金週免費開唱</div>
+          <div class="lb-sub">高雄展覽館站旁｜《MUNDO PIXAR 皮克斯世界巡迴展》官方主視覺</div>
+        </figure>
+      </div>
+
+      <div class="look-notes">
+        <div class="info-card">
+          <div class="info-kicker">📍 台北華山＆松菸 · 12/18 起</div>
+          <h3 class="info-title">吉伊卡哇診所快閃店＋動漫大展接力</h3>
+          <p class="info-body">吉伊卡哇診所（12/18–1/10，華山中 2 館免費入場）換上醫師白袍與藥袋周邊超洗版；同區還有《藥師少女的獨語》沉浸展（12/19 起）、《膽大黨》展（12/25 起）與松菸《排球少年！！》10 週年展（12/25 起）。</p>
+        </div>
+        <div class="info-card">
+          <div class="info-kicker">📍 台北信義 · 12/15–1/10</div>
+          <h3 class="info-title">全台首場《甄嬛傳》快閃店＋信義 80 處耶誕燈飾</h3>
+          <p class="info-body">新光三越信義 A8 3F 推出《甄嬛傳》「熹妃回宮」快閃店，搭上台灣人年末必刷甄嬛梗；逛完剛好順路拍信義空橋與 17 大百貨耶誕樹（點燈至 1/3）。</p>
+        </div>
+        <div class="info-card">
+          <div class="info-kicker">📍 台中＆台南 · 12/14 起</div>
+          <h3 class="info-title">台中綠川柳川耶誕嘉年華＆台南龍崎空山祭</h3>
+          <p class="info-body">台中舊火車站、綠川與柳川每晚點燈＋水舞秀至 1/3（中友百貨還有寶可夢 30 週年快閃店）；台南虎形山公園《龍崎空山祭》（12/19–2/14）則是南台灣最浪漫的夜間光影散步約會。</p>
+        </div>
+        <div class="info-card">
+          <div class="info-kicker">📍 高雄 · 12/18 起</div>
+          <h3 class="info-title">皮克斯世界巡迴展＋高雄聖誕黃金週免費開唱</h3>
+          <p class="info-body">皮克斯世界巡迴展 12/18 起在高雄展覽館站旁登場；高雄中央公園 12/19–12/27 連續 9 天舉辦聖誕黃金週，集結美秀集團、滅火器、宇宙人、Gummy B 等 32 組音樂人免費聽。</p>
+        </div>
+      </div>
+
+      <div class="link-stack">
+        <a class="ext-link" href="https://supertaste.tvbs.com.tw/travel/363015" target="_blank" rel="noopener">
+          <div>
+            看 2026–2027 全台展覽與快閃店 26 選懶人包
+            <span class="ext-link-sub">食尚玩家 · 華山、松菸、百貨快閃一次整理</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
+      </div>
+
+      <div class="resonance-box">
+        <div class="resonance-head">
+          <span class="resonance-label">💬 文化共鳴一句話</span>
+          <button class="copy-btn" type="button" data-copy="最近跟朋友或另一半，有沒有排去逛吉伊卡哇、皮克斯展或看聖誕燈飾？">複製話術</button>
+        </div>
+        <p class="resonance-quote">「最近跟朋友或另一半，有沒有排去逛吉伊卡哇、皮克斯展或看聖誕燈飾？」</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- TOPIC 08 -->
+  <section class="topic" id="t8">
+    <article class="topic-card">
+      <div class="chapter-head">
+        <span class="chapter-num" aria-hidden="true">08</span>
+      <div class="topic-top">
+        <span class="topic-badge badge-cobalt">08 / 10 · 2027 跨年</span>
+        <button class="audio-btn" type="button" data-audio="../audio/slide_08.mp3" data-title="08 2027 台灣跨年卡司大比拚">
+          <span>▶</span> 語音導讀
+        </button>
+      </div>
+      </div>
+      <h2 class="topic-title">2027 台灣跨年卡司大比拚</h2>
+      <p class="topic-lead">元旦連假 3 天準備去哪倒數？今年脆上討論最熱的「全台獨家卡司」與不熬夜煙火攻略，一次幫你整理好！</p>
+
+      <figure class="v3-hero-photo">
+        <img src="./img/nye_taipei101.jpg" alt="台北 101 跨年煙火" loading="lazy" />
+        <figcaption>台北 101 跨年煙火實景（圖／今周刊）</figcaption>
+      </figure>
+
+      <div class="city-stack">
+        <div class="city-card">
+          <div class="city-thumb"><img src="./img/nye_taipei101.jpg" alt="台北 101 跨年煙火" loading="lazy" /></div>
+          <div>
+            <span class="city-pill ">台北 · 獨家專場級陣容</span>
+            <h3 class="info-title">A-Lin 唯一跨年＋盧廣仲唱滿 50 分鐘</h3>
+            <p class="info-body">A-Lin 把今年唯一一場跨年留在台北並擔任 101 煙火音樂總顧問；倒數後盧廣仲獨家唱滿 50 分鐘、孫盛希 × Gummy B 跨界合體、5566 睽違 10 年回歸，101 年度影片更由蔡康永接棒小 S 獻聲旁白。</p>
+          </div>
+        </div>
+        <div class="city-card">
+          <div class="city-thumb"><img src="./img/nye_taitung_kv.jpg" alt="2027 台東跨年晚會「東漂去旅行」官方主視覺" loading="lazy" /></div>
+          <div>
+            <span class="city-pill pink">台東 · 脆上公認最強免費音樂節</span>
+            <h3 class="info-title">Full Band 40 分鐘起＋告五人 50 分鐘＋SJ 圭賢</h3>
+            <p class="info-body">不走拼盤趕場路線！徐佳瑩、蔡健雅、彭佳慧、韋禮安全員完整樂團編制唱滿 40 分鐘以上，告五人獨家唱滿 50 分鐘，再由 SUPER JUNIOR 圭賢壓軸，在脆上被網友狂推陣容最頂。</p>
+          </div>
+        </div>
+        <div class="city-card stack">
+          <div>
+            <span class="city-pill marigold">中南部 · 限定合體超吸睛</span>
+            <h3 class="info-title">台中周湯豪×美秀<br>高雄 FLOW×TRASH 合體</h3>
+            <p class="info-body">台中水湳由理想混蛋開場、周湯豪倒數前壓軸、美秀集團倒數後接棒；台南由 MAMAMOO 頌樂領軍 14 組開唱；高雄夢時代更端出日本樂團 FLOW 與 TRASH 限定合作舞台。</p>
+            <div class="city-duo">
+              <figure><img src="./img/nye_taichung_nickthereal.jpg" alt="周湯豪，台中 2027 跨年壓軸" loading="lazy" /><figcaption>台中 · 周湯豪</figcaption></figure>
+              <figure><img src="./img/nye_kaohsiung_flow.jpg" alt="FLOW × TRASH，高雄 2027 跨年" loading="lazy" /><figcaption>高雄 · FLOW × TRASH</figcaption></figure>
+            </div>
+          </div>
+        </div>
+        <div class="city-card stack">
+          <div>
+            <span class="city-pill terra">新北淡水 · 20:27 不熬夜首選</span>
+            <figure class="photo-card" style="margin:4px 0 10px;">
+              <img src="../img/t7_nye_ebc.jpg" alt="閃耀新北 1314 跨河煙火實景照片" loading="lazy" />
+              <figcaption class="photo-cap">閃耀新北 1314 跨河煙火實景（圖／東森新聞）</figcaption>
+            </figure>
+            <h3 class="info-title">淡江大橋通車後首場 1314 跨河煙火</h3>
+            <p class="info-body">晚上 8 點 27 分全台最早開炸、長達 13 分 14 秒、橫跨超過 2 公里，不用吹風熬到半夜，看完還能從容吃宵夜或回家休息。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="link-stack">
+        <a class="ext-link" href="https://yololab.net/archives/taiwan-new-year-eve-2027-countdown-guide" target="_blank" rel="noopener">
+          <div>
+            看 2027 全台跨年卡司、煙火時間與直播總覽
+            <span class="ext-link-sub">yololab.net · 北中南東各縣市卡司一次查</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
+        <a class="ext-link" href="https://www.cool-style.com.tw/wd2/archives/1371214-2027-%E5%85%A8%E5%8F%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E6%9C%83%E6%87%B6%E4%BA%BA%E5%8C%85%EF%BC%81%E5%8F%B0%E5%8C%97%E9%9B%86%E7%B5%90-a-lin%E3%80%81yena%E3%80%81%E5%AD%AB%E7%9B%9B%E5%B8%8C" target="_blank" rel="noopener">
+          <div>
+            看 2027 全台跨年完整卡司與直播總整理
+            <span class="ext-link-sub">COOL-STYLE · 台北、台中、台南、高雄、台東一次看</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
+      </div>
+
+      <div class="resonance-box">
+        <div class="resonance-head">
+          <span class="resonance-label">💬 文化共鳴一句話</span>
+          <button class="copy-btn" type="button" data-copy="今年跨年你打算去哪裡？聽說台東陣容超強、台北還有盧廣仲唱 50 分鐘！">複製話術</button>
+        </div>
+        <p class="resonance-quote">「今年跨年你打算去哪裡？聽說台東陣容超強、台北還有盧廣仲唱 50 分鐘！」</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- TOPIC 09 -->
+  <section class="topic" id="t9">
+    <article class="topic-card">
+      <div class="chapter-head">
+        <span class="chapter-num" aria-hidden="true">09</span>
+      <div class="topic-top">
+        <span class="topic-badge badge-plum">09 / 10 · 華語演唱會</span>
+        <button class="audio-btn" type="button" data-audio="../audio/slide_09b.mp3" data-title="09 華語歌手開唱焦點">
+          <span>▶</span> 語音導讀
+        </button>
+      </div>
+      </div>
+      <h2 class="topic-title">華語歌手開唱焦點</h2>
+      <p class="topic-lead">華語天后與人氣樂團接力攻蛋！蔡依林大巨蛋 6 場剛開賣就引爆全網哀嚎搶票潮，不分年齡層的客人都超有共鳴。</p>
+
+      <div class="concert-group-title">🔥 2027 年 1 月巨蛋超級焦點</div>
+      <div class="feature-split">
+        <img src="../img/t9_jolin_mc.jpg" alt="蔡依林 JOLIN PLEASURE 世界巡迴演唱會臺北大巨蛋主視覺" loading="lazy" />
+        <div>
+          <div class="concert-date">1/22–24<br/>1/29–31</div>
+          <div class="concert-artist">蔡依林 JOLIN《PLEASURE》</div>
+          <div class="concert-venue">📍 臺北大巨蛋 · 連唱 6 場（12/14 已開賣、全場實名制、24 萬人搶票）</div>
+        </div>
+      </div>
+      <p class="v3-cap" style="margin:-16px 0 24px;">蔡依林 JOLIN《PLEASURE》世界巡迴演唱會｜2027/1 月臺北大巨蛋連唱 6 場（圖／凌時差音樂）</p>
+
+      <div class="concert-group-title">🎤 2026 年 12 月熱唱中＆壓軸專場</div>
+      <div class="poster-grid four">
+        <div class="poster-card">
+          <div class="poster-frame fit"><img src="./img/mando_hebe.jpg" class="pos-left" alt="田馥甄《要去什麼地方》台北小巨蛋演唱會主視覺" loading="lazy" /><span class="date-badge">12/12–20</span></div>
+          <div class="poster-cap">田馥甄 Hebe《要去什麼地方》</div>
+        </div>
+        <div class="poster-card">
+          <div class="poster-frame"><img src="./img/mando_gboystwag.jpg" alt="鼓鼓 呂思緯 台北流行音樂中心演唱會主視覺" loading="lazy" /><span class="date-badge pink">12/26</span></div>
+          <div class="poster-cap">鼓鼓 呂思緯</div>
+        </div>
+      </div>
+      <div class="concert-row">
+        <div class="concert-date">12/12–20</div>
+        <div>
+          <div class="concert-artist">田馥甄 Hebe《要去什麼地方》</div>
+          <div class="concert-venue">📍 臺北小巨蛋 · 連唱 6 場</div>
+        </div>
+      </div>
+      <div class="concert-row">
+        <div class="concert-date">12/26</div>
+        <div>
+          <div class="concert-artist">鼓鼓 呂思緯</div>
+          <div class="concert-venue">📍 臺北流行音樂中心</div>
+        </div>
+      </div>
+      <div class="concert-row" style="margin-bottom: 18px;">
+        <div class="concert-date">12/19–26</div>
+        <div>
+          <div class="concert-artist">美秀集團・南西肯恩・甜約翰</div>
+          <div class="concert-venue">📍 Legacy TERA / Legacy Taipei（獨立樂團聖誕專場）</div>
+        </div>
+      </div>
+
+      <div class="link-stack">
+        <a class="ext-link" href="https://www.marieclaire.com.tw/entertainment/music/97190" target="_blank" rel="noopener">
+          <div>
+            看蔡依林大巨蛋 6 場完整懶人包（場次、實名制與票價）
+            <span class="ext-link-sub">marieclaire.com.tw · 農曆年前最火熱的全民搶票話題</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
+        <a class="ext-link" href="https://www.nownews.com/news/6898869" target="_blank" rel="noopener">
+          <div>
+            看 2026 年 12 月台灣演唱會總整理（田馥甄、鼓鼓、獨立樂團）
+            <span class="ext-link-sub">nownews.com · 一次掌握本月底華語開唱場次</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
+      </div>
+
+      <div class="resonance-box">
+        <div class="resonance-head">
+          <span class="resonance-label">💬 文化共鳴一句話</span>
+          <button class="copy-btn" type="button" data-copy="你有搶到蔡依林大巨蛋的票嗎？">複製話術</button>
+        </div>
+        <p class="resonance-quote">「你有搶到蔡依林大巨蛋的票嗎？」</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- TOPIC 10 -->
+  <section class="topic" id="t10">
+    <article class="topic-card">
+      <div class="chapter-head">
+        <span class="chapter-num" aria-hidden="true">10</span>
+      <div class="topic-top">
+        <span class="topic-badge badge-plum">10 / 10 · 韓團演唱會</span>
+        <button class="audio-btn" type="button" data-audio="../audio/slide_09.mp3" data-title="10 韓團來台必追場次">
+          <span>▶</span> 語音導讀
+        </button>
+      </div>
+      </div>
+      <h2 class="topic-title">韓團來台必追場次</h2>
+      <p class="topic-lead">追星族的行事曆，就是最容易拉近距離的聊天題材！看到客人包包上掛著偶像娃娃、小卡或應援吊飾，瞄一眼就知道能聊哪一場。</p>
+
+      <div class="poster-grid four">
+        <div class="poster-card">
+          <div class="poster-frame"><img src="../img/t8_kpop_yam.jpg" alt="NCT 127 台北小巨蛋演唱會官方海報" loading="lazy" /><span class="date-badge ">1/2</span></div>
+          <div class="poster-cap">NCT 127｜1/2 台北小巨蛋</div>
+        </div>
+        <div class="poster-card">
+          <div class="poster-frame"><img src="../img/t8_kpop_bnd.jpg" alt="BOYNEXTDOOR 台北演唱會官方主視覺" loading="lazy" /><span class="date-badge pink">1/8–1/10</span></div>
+          <div class="poster-cap">BOYNEXTDOOR｜1/23 台北場</div>
+        </div>
+        <div class="poster-card">
+          <div class="poster-frame fit"><img src="./img/kpop_jxj_dreaming.jpg" class="pos-right" alt="SEVENTEEN 淨漢 × JOSHUA《Journey into Dreaming》台北演唱會主視覺" loading="lazy" /><span class="date-badge pink">1/9–1/10</span></div>
+          <div class="poster-cap">SEVENTEEN 淨漢 × JOSHUA｜1/9–1/10 台北小巨蛋</div>
+        </div>
+        <div class="poster-card">
+          <div class="poster-frame"><img src="./img/kpop_nctwish.jpg" alt="NCT WISH 演唱會形象照" loading="lazy" /><span class="date-badge ">1/23</span></div>
+          <div class="poster-cap">NCT WISH｜1/23 高雄巨蛋</div>
+        </div>
+      </div>
+
+      <div class="concert-group-title">🎆 12/31 跨年夜韓星陪倒數</div>
+      <div class="concert-row">
+        <div class="concert-date">12/31</div>
+        <div>
+          <div class="concert-artist">YENA</div>
+          <div class="concert-venue">📍 台北市府前市民廣場</div>
+        </div>
+      </div>
+      <div class="concert-row">
+        <div class="concert-date">12/31</div>
+        <div>
+          <div class="concert-artist">圭賢（SUPER JUNIOR）</div>
+          <div class="concert-venue">📍 台東市國際地標</div>
+        </div>
+      </div>
+      <div class="concert-row" style="margin-bottom: 18px;">
+        <div class="concert-date">12/31</div>
+        <div>
+          <div class="concert-artist">頌樂（MAMAMOO）</div>
+          <div class="concert-venue">📍 台南永華市政中心</div>
+        </div>
+      </div>
+
+      <div class="concert-group-title">🎤 2027 年 1 月必看場次</div>
+      <div class="concert-row">
+        <div class="concert-date">1/2</div>
+        <div>
+          <div class="concert-artist">NCT 127</div>
+          <div class="concert-venue">📍 台北小巨蛋</div>
+        </div>
+      </div>
+      <div class="concert-row">
+        <div class="concert-date">1/8–1/10</div>
+        <div>
+          <div class="concert-artist">BOYNEXTDOOR</div>
+          <div class="concert-venue">📍 林口體育館</div>
+        </div>
+      </div>
+      <div class="concert-row">
+        <div class="concert-date">1/9–1/10</div>
+        <div>
+          <div class="concert-artist">SEVENTEEN 淨漢 × JOSHUA</div>
+          <div class="concert-venue">📍 台北小巨蛋</div>
+        </div>
+      </div>
+      <div class="concert-row" style="margin-bottom: 18px;">
+        <div class="concert-date">1/23</div>
+        <div>
+          <div class="concert-artist">NCT WISH</div>
+          <div class="concert-venue">📍 高雄巨蛋</div>
+        </div>
+      </div>
+
+      <div class="link-stack">
+        <a class="ext-link" href="https://yololab.net/archives/kpop-concerts-taiwan-2027" target="_blank" rel="noopener">
+          <div>
+            看 2027 韓星來台演唱會總表（含售票與場館）
+            <span class="ext-link-sub">yololab.net · 預先掌握 2–4 月 IU、BIGBANG、太妍檔期</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
+      </div>
+
+      <div class="resonance-box">
+        <div class="resonance-head">
+          <span class="resonance-label">💬 文化共鳴一句話</span>
+          <button class="copy-btn" type="button" data-copy="你最近要去看哪一場演唱會？">複製話術</button>
+        </div>
+        <p class="resonance-quote">「你最近要去看哪一場演唱會？」</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="closing">
+    <div class="closing-card">
+      <div class="closing-kicker">COACH TW RT&amp;D · ELX CULTURAL FLUENCY</div>
+      <h2 class="closing-title"><span class="closing-line">聽懂年輕人在聊什麼、關注什麼，</span><span class="closing-line">就是最好的文化共鳴力！</span></h2>
+      <p class="closing-sub">Gen Z Moments｜海巡脆話題 · 2027.JAN 下個月見 👋</p>
+      <div class="closing-btn-row">
+        <button class="closing-pill" type="button" data-audio="../audio/slide_10.mp3" data-title="結語 · 下個月見">▶ 聽本期結語</button>
+        <a class="closing-pill" href="#top">↑ 回到封面</a>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="site-footer"><span>GEN Z MOMENTS · 3.0</span><span class="ver-switch"><a href="/">v1.0</a><a href="/v2/">v2.0</a><span class="cur" aria-current="page">v3.0</span></span></footer>
+</div>
+
+<!-- Floating Mini Audio Player -->
+<div class="mini-player" id="miniPlayer" role="region" aria-label="語音導讀播放器">
+  <div class="mp-row">
+    <button class="mp-toggle" id="mpToggle" type="button" aria-label="播放或暫停">❚❚</button>
+    <div class="mp-info">
+      <div class="mp-title" id="mpTitle">語音導讀</div>
+      <div class="mp-progress-wrap">
+        <div class="mp-bar" id="mpBar"><div class="mp-fill" id="mpFill"></div></div>
+        <span class="mp-time" id="mpTime">0:00</span>
+      </div>
+    </div>
+    <button class="mp-close" id="mpClose" type="button" aria-label="關閉播放器">✕</button>
+  </div>
+</div>
+
+<audio id="voiceAudio" preload="none"></audio>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  const audio = document.getElementById('voiceAudio');
+  const miniPlayer = document.getElementById('miniPlayer');
+  const mpToggle = document.getElementById('mpToggle');
+  const mpTitle = document.getElementById('mpTitle');
+  const mpBar = document.getElementById('mpBar');
+  const mpFill = document.getElementById('mpFill');
+  const mpTime = document.getElementById('mpTime');
+  const mpClose = document.getElementById('mpClose');
+  const playAllBtn = document.getElementById('playAllBtn');
+  const toast = document.getElementById('toast');
+
+  const playlist = [
+    { src: '../audio/slide_01.mp3', title: '開場 · Gen Z Moments 2026.DEC', target: '#top' },
+    { src: '../audio/slide_02.mp3', title: '01 注音提示交換禮物', target: '#t1' },
+    { src: '../audio/slide_03.mp3', title: '02 台灣小被被 1000 天', target: '#t2' },
+    { src: '../audio/slide_04.mp3', title: '03 脆上台灣網頁小遊戲', target: '#t3' },
+    { src: '../audio/slide_05.mp3', title: '04 崔傘咬緞帶挑戰', target: '#t4' },
+    { src: '../audio/slide_06.mp3', title: '05 GTA 6', target: '#t5' },
+    { src: '../audio/slide_07.mp3', title: '06 年底強檔電影接力上映', target: '#t6' },
+    { src: '../audio/slide_12_year_end_dates.mp3', title: '07 年末約會必逛', target: '#t7' },
+    { src: '../audio/slide_08.mp3', title: '08 2027 台灣跨年卡司大比拚', target: '#t8' },
+    { src: '../audio/slide_09b.mp3', title: '09 華語歌手開唱焦點', target: '#t9' },
+    { src: '../audio/slide_09.mp3', title: '10 韓團來台必追場次', target: '#t10' },
+    { src: '../audio/slide_10.mp3', title: '結語 · 2027.JAN 下個月見', target: null }
+  ];
+  const L = { playing: '<span>❚❚</span> 播放中', resume: '<span>▶</span> 繼續播放', copied: '已複製 ✓', copyFail: '長按即可複製', toastOk: '已複製破冰話術 ✓' };
+
+  let activeBtn = null;
+  let continuousMode = false;
+  let playlistIndex = -1;
+  const originalHTML = new WeakMap();
+  document.querySelectorAll('[data-audio]').forEach(b => originalHTML.set(b, b.innerHTML));
+
+  const fmt = (s) => {
+    if (!isFinite(s)) return '0:00';
+    const m = Math.floor(s / 60);
+    const sec = Math.floor(s % 60);
+    return `${m}:${sec < 10 ? '0' : ''}${sec}`;
+  };
+
+  const resetButtons = () => {
+    document.querySelectorAll('[data-audio]').forEach(b => {
+      b.classList.remove('playing');
+      if (originalHTML.has(b)) b.innerHTML = originalHTML.get(b);
+    });
+  };
+
+  const playTrack = (src, title, btn = null) => {
+    const sameSrc = audio.getAttribute('data-src') === src;
+    if (sameSrc && !audio.paused) { audio.pause(); return; }
+    resetButtons();
+    activeBtn = btn;
+    if (btn && btn.classList.contains('audio-btn')) {
+      btn.classList.add('playing');
+      btn.innerHTML = L.playing;
+    }
+    if (!sameSrc) {
+      audio.src = src;
+      audio.setAttribute('data-src', src);
+    }
+    mpTitle.textContent = title;
+    miniPlayer.classList.add('show');
+    audio.play().catch(() => {});
+  };
+
+  document.querySelectorAll('[data-audio]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      continuousMode = false;
+      playTrack(btn.dataset.audio, btn.dataset.title, btn);
+    });
+  });
+
+  playAllBtn.addEventListener('click', () => {
+    continuousMode = true;
+    playlistIndex = 0;
+    const item = playlist[0];
+    playTrack(item.src, item.title);
+  });
+
+  mpToggle.addEventListener('click', () => {
+    if (audio.paused) audio.play().catch(() => {});
+    else audio.pause();
+  });
+
+  mpClose.addEventListener('click', () => {
+    continuousMode = false;
+    audio.pause();
+    audio.currentTime = 0;
+    resetButtons();
+    miniPlayer.classList.remove('show');
+  });
+
+  mpBar.addEventListener('click', (e) => {
+    if (!isFinite(audio.duration)) return;
+    const rect = mpBar.getBoundingClientRect();
+    const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+    audio.currentTime = ratio * audio.duration;
+  });
+
+  audio.addEventListener('play', () => {
+    mpToggle.textContent = '❚❚';
+    if (activeBtn && activeBtn.classList.contains('audio-btn')) {
+      activeBtn.classList.add('playing');
+      activeBtn.innerHTML = L.playing;
+    }
+  });
+
+  audio.addEventListener('pause', () => {
+    mpToggle.textContent = '▶';
+    if (activeBtn && activeBtn.classList.contains('audio-btn')) {
+      activeBtn.classList.remove('playing');
+      activeBtn.innerHTML = L.resume;
+    }
+  });
+
+  audio.addEventListener('timeupdate', () => {
+    if (isFinite(audio.duration) && audio.duration > 0) {
+      mpFill.style.width = `${(audio.currentTime / audio.duration) * 100}%`;
+      mpTime.textContent = fmt(audio.currentTime);
+    }
+  });
+
+  audio.addEventListener('ended', () => {
+    if (continuousMode && playlistIndex + 1 < playlist.length) {
+      playlistIndex += 1;
+      const next = playlist[playlistIndex];
+      const matchBtn = document.querySelector(`[data-audio="${next.src}"]`);
+      playTrack(next.src, next.title, matchBtn);
+    } else {
+      continuousMode = false;
+      resetButtons();
+      mpToggle.textContent = '▶';
+    }
+  });
+
+  // Copy icebreaker buttons + toast
+  let toastTimer = null;
+  const showToast = (msg) => {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 1800);
+  };
+  const fallbackCopy = (text) => {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (_) {}
+    document.body.removeChild(ta);
+    return ok;
+  };
+  document.querySelectorAll('.copy-btn').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const text = btn.dataset.copy;
+      let ok = false;
+      try { await navigator.clipboard.writeText(text); ok = true; } catch (_) { ok = fallbackCopy(text); }
+      const orig = btn.textContent;
+      btn.textContent = ok ? L.copied : L.copyFail;
+      showToast(ok ? L.toastOk : L.copyFail);
+      setTimeout(() => { btn.textContent = orig; }, 1600);
+    });
+  });
+
+  // Index drawer
+  const indexBtn = document.getElementById('indexBtn');
+  const quickNav = document.getElementById('quickNav');
+  const scrim = document.getElementById('drawerScrim');
+  const setDrawer = (open) => {
+    quickNav.classList.toggle('open', open);
+    scrim.classList.toggle('open', open);
+    indexBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  };
+  indexBtn.addEventListener('click', () => setDrawer(!quickNav.classList.contains('open')));
+  scrim.addEventListener('click', () => setDrawer(false));
+  quickNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setDrawer(false)));
+
+  // Highlight active index item while scrolling
+  const chips = Array.from(document.querySelectorAll('.qchip'));
+  const sections = chips.map(c => document.querySelector(c.getAttribute('href'))).filter(Boolean);
+  const navObs = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = '#' + entry.target.id;
+        chips.forEach(c => c.classList.toggle('active', c.getAttribute('href') === id));
+      }
+    });
+  }, { rootMargin: '-120px 0px -65% 0px', threshold: 0.05 });
+  sections.forEach(s => navObs.observe(s));
+
+  // Restrained editorial motion: Line Reveal / Tracking In / Stagger In
+  (() => {
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || !('IntersectionObserver' in window)) return;
+    const root = document.documentElement;
+    // Line Reveal on chapter titles & closing title
+    document.querySelectorAll('.topic-title, .closing-title, .toc-title, .cover-overlay-title').forEach(el => {
+      const lines = el.querySelectorAll('.closing-line, .cover-title-line');
+      const targets = lines.length ? Array.from(lines) : [el];
+      targets.forEach((t, i) => {
+        const mask = document.createElement('span');
+        mask.className = 'lr-mask';
+        const inner = document.createElement('span');
+        inner.className = 'lr-inner';
+        inner.style.setProperty('--d', (i * 90) + 'ms');
+        while (t.firstChild) inner.appendChild(t.firstChild);
+        mask.appendChild(inner);
+        t.appendChild(mask);
+      });
+      el.classList.add('lr-host');
+    });
+    document.querySelectorAll('.topic-badge, .closing-kicker, .cover-overlay-kicker, .kv-meta').forEach(el => el.classList.add('trk'));
+    const groups = '.fact-grid, .answer-grid, .reveal-box, .step-list, .item-stack, .game-stack, .tag-row, .toc-grid, .poster-grid';
+    document.querySelectorAll(groups).forEach(g => {
+      Array.from(g.children).forEach((c, i) => {
+        c.classList.add('stg');
+        c.style.setProperty('--d', (Math.min(i, 6) * 65) + 'ms');
+      });
+    });
+    root.classList.add('motion');
+    const reveal = (el) => {
+      el.classList.add('in');
+      el.querySelectorAll('.lr-mask').forEach(m => m.classList.add('in'));
+    };
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { reveal(e.target); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+    document.querySelectorAll('.lr-host, .trk, .stg').forEach(el => io.observe(el));
+    // hero animates on load
+    requestAnimationFrame(() => document.querySelectorAll('.hero .lr-host, .hero .trk').forEach(reveal));
+    // safety net: nothing stays invisible
+    setTimeout(() => document.querySelectorAll('.lr-host, .trk, .stg').forEach(reveal), 6000);
+  })();
+
+})();
+
+  // keep hero subtitle line just above the frosted strip
+  (() => {
+    const kv = document.querySelector('.cover-kv-slot');
+    const strip = document.querySelector('.cover-content');
+    if (!kv || !strip) return;
+    const sync = () => kv.style.setProperty('--strip-h', (strip.offsetHeight + 24) + 'px');
+    sync();
+    if (window.ResizeObserver) new ResizeObserver(sync).observe(strip);
+    window.addEventListener('resize', sync);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(sync);
+  })();
+
+</script>
+</body>
+</html>
