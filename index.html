@@ -1234,6 +1234,99 @@
       border-top: 1px solid var(--border);
     }
 
+  
+    /* Magazine cover typography centered directly on bright Key Visual (no dark scrim!) */
+    .cover-kv-slot {
+      position: relative;
+      aspect-ratio: 4 / 3.8;
+      min-height: 350px;
+      overflow: hidden;
+      background: #FBF4E6;
+    }
+    .cover-kv-slot .cover-bg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .cover-overlay-text {
+      position: absolute;
+      inset: 52px 24px 26px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      z-index: 2;
+      pointer-events: none;
+    }
+    .cover-overlay-kicker {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #B8522A;
+      background: rgba(255, 251, 242, 0.86);
+      padding: 5px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(184, 82, 42, 0.28);
+      margin-bottom: 10px;
+      box-shadow: 0 2px 10px rgba(45, 34, 24, 0.06);
+    }
+    .cover-overlay-title {
+      margin: 0;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 40px;
+      line-height: 1.05;
+      font-weight: 900;
+      color: #1E1814;
+      letter-spacing: -0.02em;
+      text-shadow: 0 2px 12px rgba(255, 251, 242, 0.95);
+    }
+    .cover-overlay-zh {
+      margin: 8px 0 0;
+      font-size: 17px;
+      font-weight: 800;
+      color: #3D3128;
+      letter-spacing: 0.08em;
+      text-shadow: 0 1px 10px rgba(255, 251, 242, 0.95);
+    }
+    .ig-mini-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #FFF7EE;
+      border: 1px solid rgba(184, 82, 42, 0.35);
+      color: #A8441F;
+      font-size: 14px;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    /* 9:16 Vertical Shorts Player */
+    .yt-short-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 310px;
+      aspect-ratio: 9 / 16;
+      margin: 0 auto 10px;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #111;
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 26px rgba(45, 34, 24, 0.12);
+    }
+    .yt-short-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
   </style>
 </head>
 <body>
@@ -1264,18 +1357,21 @@
   <!-- COVER / HERO -->
   <section class="hero">
     <div class="cover-frame">
-      <!-- 主視覺展示區（100% 原圖亮度不壓暗；明天直接替換 cover_bg.png 即可） -->
+      <!-- 主視覺雜誌封面（標題直接壓在主視覺上，保持畫面明亮通透） -->
       <div class="cover-kv-slot">
         <img class="cover-bg" src="cover_bg.png" alt="Gen Z Moments 海巡脆話題 2026.DEC 主視覺" />
         <div class="cover-top-badge">
           <span class="cover-tag">COACH TW RT&amp;D</span>
           <span class="cover-tag issue">2026.DEC</span>
         </div>
+        <div class="cover-overlay-text">
+          <span class="cover-overlay-kicker">8 大脆話題 · 互動月刊</span>
+          <h1 class="cover-overlay-title">Gen Z Moments</h1>
+          <p class="cover-overlay-zh">海巡脆話題｜年輕人正在聊什麼</p>
+        </div>
       </div>
-      <div class="cover-content">
-        <span class="cover-kicker">海巡脆話題 · 8 大焦點一次看</span>
-        <h1 class="cover-title">Gen Z Moments</h1>
-        <p class="cover-sub">免下載、手機滑著看，也能一鍵聽語音、直接點開話題原串與小遊戲，輕鬆掌握年輕人正在聊什麼！</p>
+      <div class="cover-content" style="padding-top: 18px;">
+        <p class="cover-sub" style="margin-top: 0;">免下載、手機滑著看，一鍵聽語音、直接點開話題原串與小遊戲，輕鬆掌握 Z 世代最新話題！</p>
         <div class="cover-actions">
           <button class="btn-primary-audio" id="playAllBtn" type="button">
             <span>▶</span> 連續收聽全本語音（5 分鐘）
@@ -1533,12 +1629,12 @@
       <h2 class="topic-title">崔傘咬緞帶挑戰</h2>
       <p class="topic-lead">韓國人氣男團 ATEEZ 成員崔傘（San）上綜藝《Radio Star》，穿白襯衫做單槓引體向上、同時用嘴咬開單槓上的紅色蝴蝶結，一戰封神！</p>
 
-      <div class="yt-wrap">
-        <iframe src="https://www.youtube-nocookie.com/embed/6hdU3fVJafg" title="ATEEZ 崔傘咬緞帶挑戰 MBC Radio Star 官方原片" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <div class="yt-short-wrap">
+        <iframe src="https://www.youtube-nocookie.com/embed/ZOPKbBy3fRY" title="ATEEZ 崔傘白襯衫咬緞帶 20 秒直式精華 Shorts" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
       </div>
       <div class="yt-caption">
-        <span>🎬 MBC Radio Star 官方原片（110 萬觀看）</span>
-        <a href="https://www.youtube.com/watch?v=fEyhNzmRfrg" target="_blank" rel="noopener">看無剪輯直拍 ↗</a>
+        <span>🎬 20 秒直式精華 Shorts（68 萬觀看）</span>
+        <a href="https://www.youtube.com/shorts/lXxGSJSSMmE" target="_blank" rel="noopener">看 14 秒爆紅版 ↗</a>
       </div>
 
       <div class="info-card" style="margin-bottom: 14px;">
@@ -1554,6 +1650,20 @@
       </div>
 
       <div class="link-stack">
+        <a class="ext-link" href="https://www.instagram.com/reel/DhF0p_Iidry/" target="_blank" rel="noopener">
+          <div>
+            看台灣網友 IG Reels 爆紅翻拍挑戰
+            <span class="ext-link-sub">instagram.com · 直式短影音實拍，打開 IG 就能看</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
+        <a class="ext-link" href="https://www.youtube.com/watch?v=hlI-l9T77ZU" target="_blank" rel="noopener">
+          <div>
+            看《噓！星聞》1 分鐘繁中字幕解說版
+            <span class="ext-link-sub">youtube.com · 快速掌握這波咬緞帶挑戰怎麼紅的</span>
+          </div>
+          <span class="ext-arrow">↗</span>
+        </a>
         <a class="ext-link" href="https://dailyview.tw/popular/detail/34313" target="_blank" rel="noopener">
           <div>
             看 DailyView 整理：崔傘咬緞帶 7 種爆紅模仿版本
@@ -1682,10 +1792,11 @@
 
         <div class="info-card highlight-coach">
           <div class="info-kicker">✦ COACH 必聊彩蛋</div>
-          <figure class="photo-card portrait" style="margin:12px 0;">
+          <figure class="photo-card" style="margin:12px 0 10px;">
             <img src="img/t6_anya_coach_rcfa.jpg" alt="安雅泰勒喬伊穿著 Coach 客製粉金漸層亮片禮服紐約實拍" loading="lazy" />
-            <figcaption class="photo-cap">紐約宣傳實拍｜安雅穿著 Coach 客製粉金漸層亮片禮服</figcaption>
+            <figcaption class="photo-cap">紐約宣傳實拍｜Anya Taylor-Joy 身穿 Coach 客製沙漠漸層亮片細肩帶洋裝</figcaption>
           </figure>
+          <a class="ig-mini-link" href="https://www.instagram.com/p/DhEOFcZD37x/?img_index=1" target="_blank" rel="noopener">📸 看 Instagram 原文完整組圖 ↗</a>
           <h3 class="info-title">安雅泰勒喬伊穿 Coach 訂製禮服跑宣傳</h3>
           <p class="info-body">《沙丘》主演 Anya Taylor-Joy 在紐約宣傳時，身穿 Stuart Vevers 設計、Coach 紐約工坊手工染製的沙漠漸層亮片細肩帶洋裝，把 Arrakis 沙漠光影穿上身！</p>
         </div>
