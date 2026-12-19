@@ -1396,6 +1396,42 @@
       line-height: 1.65;
       margin: 0 0 14px;
     }
+
+    /* Topbar right group + Language Switcher */
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(31, 30, 29, 0.08);
+      border: 1px solid rgba(31, 30, 29, 0.12);
+      border-radius: 999px;
+      padding: 2px;
+      gap: 2px;
+    }
+    .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      padding: 4px 8px;
+      border-radius: 999px;
+      color: var(--muted);
+      text-decoration: none;
+      line-height: 1;
+      transition: all 0.18s ease;
+    }
+    .lang-btn.active {
+      background: var(--ink);
+      color: #fff;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.16);
+    }
   </style>
 </head>
 <body>
@@ -1409,7 +1445,13 @@
         <span class="rtd-stamp">COACH TW RT&amp;D</span>
         <span style="display:flex;align-items:baseline;gap:6px;"><span class="brand-en">Gen Z Moments</span><span class="brand-zh">海巡脆話題</span></span>
       </a>
-      <span class="issue-pill">2026.DEC</span>
+      <div class="topbar-right">
+        <span class="issue-pill">2026.DEC</span>
+        <div class="lang-switch" role="group" aria-label="語言切換">
+          <a class="lang-btn active" href="/">中</a>
+          <a class="lang-btn" href="/en/">EN</a>
+        </div>
+      </div>
     </div>
     <nav class="quick-nav" aria-label="話題快速跳轉">
       <a class="qchip active" href="#t1">01 注音禮物</a>
