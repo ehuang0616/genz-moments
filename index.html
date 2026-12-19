@@ -1175,7 +1175,66 @@
     line-height: 1.1;
     margin-bottom: 2px;
   }
-</style>
+
+    /* Editorial real photo cards */
+    .photo-card {
+      margin: 0 0 18px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #fff;
+      box-shadow: 0 6px 18px rgba(45, 34, 24, 0.06);
+    }
+    .photo-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+    .photo-card.portrait img {
+      max-height: 480px;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .photo-cap {
+      padding: 10px 13px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      background: #FBF8F3;
+      border-top: 1px solid var(--border);
+      line-height: 1.45;
+    }
+    .poster-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 0 0 18px;
+    }
+    .poster-card {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #fff;
+      box-shadow: 0 5px 14px rgba(45, 34, 24, 0.05);
+    }
+    .poster-card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+    }
+    .poster-cap {
+      padding: 8px 9px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink);
+      text-align: center;
+      background: #FBF8F3;
+      border-top: 1px solid var(--border);
+    }
+
+  </style>
 </head>
 <body>
 
@@ -1256,6 +1315,11 @@
       </div>
       <h2 class="topic-title">注音提示交換禮物</h2>
       <p class="topic-lead">今年聖誕節，Threads 上最紅的交換禮物玩法不是比誰買得貴，而是朋友先抽一組注音＋預算，全網一起腦洞大開解謎！</p>
+
+      <figure class="photo-card">
+        <img src="img/t1_zhuyin_now.jpg" alt="Threads 爆紅手寫注音交換禮物提示紙條原圖" loading="lazy" />
+        <figcaption class="photo-cap">Threads 爆紅原圖｜手寫注音提示紙條，光看聲母就能笑瘋（圖／NOWnews）</figcaption>
+      </figure>
 
       <div class="threads-mock">
         <div class="threads-head">
@@ -1345,6 +1409,11 @@
       <h2 class="topic-title">台灣小被被 1000 天</h2>
       <p class="topic-lead">一條掛在鄰居遮雨棚邊緣的白色棉被，被網友從 2024 年 3 月天天拍照連載，撐過多次颱風與地震，終於在 12/12 正式滿 1,000 天！</p>
 
+      <figure class="photo-card">
+        <img src="img/t2_blanket_mnews.jpg" alt="台灣小被被 Day 1 與 Day 1000 Threads 對比截圖" loading="lazy" />
+        <figcaption class="photo-cap">Threads 爆紅原圖｜Day 1（2024-03-18）到 Day 1000 破 30 萬讚對比截圖（圖／鏡新聞）</figcaption>
+      </figure>
+
       <div class="metric-hero">
         <div class="metric-kicker">2024.03.18 → 2026.12.12</div>
         <p class="metric-big">1,000 天</p>
@@ -1401,6 +1470,20 @@
       <p class="topic-lead">不用下載 App，手機瀏覽器點開就能玩！台灣獨立開發者把飯糰攤、豆花攤、手搖飲店做成超真實懷舊小遊戲，點下方按鈕就能直接試玩：</p>
 
       <div class="game-stack">
+        <div class="game-card featured">
+          <div class="game-shot-wrap">
+            <span class="game-hot-tag">🔥 12 月脆友爆推 #1</span>
+            <img class="game-shot" src="game_55man.png" alt="55男 一人手搖飲生存模擬器 畫面" loading="lazy" />
+          </div>
+          <div class="game-info">
+            <h3 class="game-name">55男 一人手搖飲生存模擬器</h3>
+            <p class="game-desc">開局 33 位客人排隊，你一個人接單調甜度冰塊、手搖封膜，身後同事「阿哲」卻只顧滑手機出一張嘴，共 9 種爆笑結局！</p>
+            <a class="play-btn" href="https://www.samaote.com/zh/game/55man/" target="_blank" rel="noopener">
+              ▶ 點我立即試玩《55男》 ↗
+            </a>
+          </div>
+        </div>
+
         <div class="game-card">
           <div class="game-shot-wrap">
             <img class="game-shot" src="game_riceball.png" alt="台式飯糰 網頁小遊戲畫面" loading="lazy" />
@@ -1423,20 +1506,6 @@
             <p class="game-desc">在木桶片出漂亮豆花、加花生芋圓淋糖水，還要靠記憶力背出熟客阿土伯的「老樣子」口味！</p>
             <a class="play-btn" href="https://world.lelunevale.com/backyard/games/douhua-stall/" target="_blank" rel="noopener">
               ▶ 點我立即試玩《老樣子豆花攤》 ↗
-            </a>
-          </div>
-        </div>
-
-        <div class="game-card featured">
-          <div class="game-shot-wrap">
-            <span class="game-hot-tag">🔥 12 月脆友爆推</span>
-            <img class="game-shot" src="game_55man.png" alt="55男 一人手搖飲生存模擬器 畫面" loading="lazy" />
-          </div>
-          <div class="game-info">
-            <h3 class="game-name">55男 一人手搖飲生存模擬器</h3>
-            <p class="game-desc">開局 33 位客人排隊，你一個人接單調甜度冰塊、手搖封膜，身後同事「阿哲」卻只顧滑手機出一張嘴，共 9 種爆笑結局！</p>
-            <a class="play-btn" href="https://www.samaote.com/zh/game/55man/" target="_blank" rel="noopener">
-              ▶ 點我立即試玩《55男》 ↗
             </a>
           </div>
         </div>
@@ -1613,6 +1682,10 @@
 
         <div class="info-card highlight-coach">
           <div class="info-kicker">✦ COACH 必聊彩蛋</div>
+          <figure class="photo-card portrait" style="margin:12px 0;">
+            <img src="img/t6_anya_coach_rcfa.jpg" alt="安雅泰勒喬伊穿著 Coach 客製粉金漸層亮片禮服紐約實拍" loading="lazy" />
+            <figcaption class="photo-cap">紐約宣傳實拍｜安雅穿著 Coach 客製粉金漸層亮片禮服</figcaption>
+          </figure>
           <h3 class="info-title">安雅泰勒喬伊穿 Coach 訂製禮服跑宣傳</h3>
           <p class="info-body">《沙丘》主演 Anya Taylor-Joy 在紐約宣傳時，身穿 Stuart Vevers 設計、Coach 紐約工坊手工染製的沙漠漸層亮片細肩帶洋裝，把 Arrakis 沙漠光影穿上身！</p>
         </div>
@@ -1656,6 +1729,11 @@
       </div>
       <h2 class="topic-title">2027 台灣跨年活動</h2>
       <p class="topic-lead">元旦連假 3 天準備好去哪倒數了嗎？北中南四大跨年煙火與卡司亮點，一眼幫你收齊！</p>
+
+      <figure class="photo-card">
+        <img src="img/t7_nye_ebc.jpg" alt="閃耀新北 1314 跨河煙火實景照片" loading="lazy" />
+        <figcaption class="photo-cap">閃耀新北 1314 跨河煙火實景（圖／東森新聞）</figcaption>
+      </figure>
 
       <div class="item-stack">
         <div class="info-card">
@@ -1714,6 +1792,17 @@
       </div>
       <h2 class="topic-title">近期韓團來台開唱速報</h2>
       <p class="topic-lead">追星族的行事曆，就是最容易拉近距離的聊天題材！客人背著小廢包或應援吊飾進店，瞄一眼就知道要聊哪一場。</p>
+
+      <div class="poster-grid">
+        <div class="poster-card">
+          <img src="img/t8_kpop_yam.jpg" alt="NCT 127 台北小巨蛋演唱會官方海報" loading="lazy" />
+          <div class="poster-cap">NCT 127｜1/2 台北小巨蛋</div>
+        </div>
+        <div class="poster-card">
+          <img src="img/t8_kpop_bnd.jpg" alt="BOYNEXTDOOR 台北演唱會官方主視覺" loading="lazy" />
+          <div class="poster-cap">BOYNEXTDOOR｜1/23 台北場</div>
+        </div>
+      </div>
 
       <div class="concert-group-title">🎆 12/31 跨年夜韓星陪倒數</div>
       <div class="concert-row">
