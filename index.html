@@ -1235,23 +1235,25 @@
     }
 
   
-    /* Magazine cover typography centered directly on bright Key Visual (no dark scrim!) */
+    /* Exact 16:9 zero-crop Key Visual + centered safe-zone typography */
     .cover-kv-slot {
       position: relative;
-      aspect-ratio: 4 / 3.8;
-      min-height: 350px;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      min-height: 0 !important;
+      height: auto !important;
       overflow: hidden;
-      background: #FBF4E6;
+      background: #FDF5E6;
     }
     .cover-kv-slot .cover-bg {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
       display: block;
     }
     .cover-overlay-text {
       position: absolute;
-      inset: 52px 24px 26px;
+      inset: 8% 19%;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -1259,38 +1261,38 @@
       text-align: center;
       z-index: 2;
       pointer-events: none;
+      gap: 4px;
     }
     .cover-overlay-kicker {
       display: inline-block;
-      font-size: 13px;
+      font-size: clamp(10px, 2.7vw, 12px);
       font-weight: 800;
       letter-spacing: 0.08em;
-      color: #B8522A;
-      background: rgba(255, 251, 242, 0.86);
-      padding: 5px 14px;
+      color: #FFFFFF;
+      background: #1E1814;
+      padding: 3px 10px;
       border-radius: 999px;
-      border: 1px solid rgba(184, 82, 42, 0.28);
-      margin-bottom: 10px;
-      box-shadow: 0 2px 10px rgba(45, 34, 24, 0.06);
+      margin-bottom: 2px;
     }
     .cover-overlay-title {
       margin: 0;
       font-family: "Playfair Display", Georgia, serif;
-      font-size: 40px;
+      font-size: clamp(22px, 6.4vw, 34px);
       line-height: 1.05;
       font-weight: 900;
       color: #1E1814;
       letter-spacing: -0.02em;
-      text-shadow: 0 2px 12px rgba(255, 251, 242, 0.95);
+      white-space: nowrap;
     }
     .cover-overlay-zh {
-      margin: 8px 0 0;
-      font-size: 17px;
+      margin: 2px 0 0;
+      font-size: clamp(11.5px, 3.2vw, 15px);
       font-weight: 800;
-      color: #3D3128;
-      letter-spacing: 0.08em;
-      text-shadow: 0 1px 10px rgba(255, 251, 242, 0.95);
+      color: #B8522A;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
     }
+
     .ig-mini-link {
       display: inline-flex;
       align-items: center;
@@ -1360,14 +1362,10 @@
       <!-- 主視覺雜誌封面（標題直接壓在主視覺上，保持畫面明亮通透） -->
       <div class="cover-kv-slot">
         <img class="cover-bg" src="cover_bg.png" alt="Gen Z Moments 海巡脆話題 2026.DEC 主視覺" />
-        <div class="cover-top-badge">
-          <span class="cover-tag">COACH TW RT&amp;D</span>
-          <span class="cover-tag issue">2026.DEC</span>
-        </div>
         <div class="cover-overlay-text">
-          <span class="cover-overlay-kicker">海巡脆話題 · 8 大焦點</span>
+          <span class="cover-overlay-kicker">COACH TW RT&amp;D · 2026.DEC</span>
           <h1 class="cover-overlay-title">Gen Z Moments</h1>
-          <p class="cover-overlay-zh">打造你的文化共鳴力</p>
+          <p class="cover-overlay-zh">海巡脆話題｜打造你的文化共鳴力</p>
         </div>
       </div>
       <div class="cover-content" style="padding-top: 18px;">
