@@ -981,7 +981,7 @@
     color: var(--ink);
     border: 1px solid rgba(200, 155, 60, 0.35);
     border-radius: 26px;
-    padding: 30px 24px;
+    padding: 28px 16px;
     text-align: center;
     box-shadow: var(--shadow-md);
   }
@@ -998,10 +998,14 @@
   .closing-title {
     margin: 0 0 14px;
     font-family: 'Noto Serif TC', serif;
-    font-size: 25px;
+    font-size: clamp(18px, 4.9vw, 24px);
     font-weight: 900;
-    line-height: 1.5;
+    line-height: 1.55;
     color: var(--ink);
+  }
+  .closing-line {
+    display: block;
+    white-space: nowrap;
   }
 
   .closing-sub {
@@ -2096,7 +2100,7 @@
   <section class="closing">
     <div class="closing-card">
       <div class="closing-kicker">COACH TW RT&amp;D · ELX CULTURAL RESONANCE</div>
-      <h2 class="closing-title">聽懂年輕人在聊什麼、關注什麼，<br/>就是最好的文化共鳴力！</h2>
+      <h2 class="closing-title"><span class="closing-line">聽懂年輕人在聊什麼、關注什麼，</span><span class="closing-line">就是最好的文化共鳴力！</span></h2>
       <p class="closing-sub">Gen Z Moments｜海巡脆話題 · 2027.JAN 下個月見 👋</p>
       <div class="closing-btn-row">
         <button class="closing-pill" type="button" data-audio="audio/slide_10.mp3" data-title="結語 · 下個月見">▶ 聽本期結語</button>
