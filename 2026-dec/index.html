@@ -965,18 +965,6 @@
     letter-spacing: 0.04em;
   }
 
-  .copy-btn {
-    appearance: none;
-    border: 1px solid var(--color-black);
-    background: var(--color-black);
-    color: var(--color-black);
-    font-family: inherit;
-    font-size: 13px;
-    font-weight: 800;
-    padding: 4px 10px;
-    border-radius: var(--radius-pill);
-    cursor: pointer;
-  }
 
   .resonance-quote {
     margin: 0;
@@ -1715,7 +1703,6 @@
   /* Cultural Fluency quote */
   .resonance-box { background: var(--color-yellow); border: 1px solid var(--color-black); color: var(--color-black); }
   .resonance-label, .resonance-quote { color: var(--color-black); }
-  .copy-btn { background: var(--color-black); color: var(--color-white); border: 1px solid var(--color-black); }
 
   /* Bottom audio player */
   .mini-player { background: var(--color-black); color: var(--color-white); box-shadow: 0 12px 32px var(--color-shadow); }
@@ -1815,6 +1802,13 @@
 @keyframes gz-beat{0%,40%,100%{transform:scale(1)}15%{transform:scale(1.1)}28%{transform:scale(1.03)}}
 @keyframes gz-twinkle{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.65) rotate(20deg);opacity:.55}}
 @media (prefers-reduced-motion:reduce){#gz-cover #headphones,#gz-cover #phone,#gz-cover #heart,#gz-cover .gz-s{animation:none}}
+
+  /* === Dedup & photo update (T08 two-photo stacks, T09 Jolin full-width visual, poster sub lines) === */
+  .city-thumb.duo-stack { display: flex; flex-direction: column; gap: 8px; overflow: visible; border-radius: 0; }
+  .city-thumb.duo-stack img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 13px; }
+  .feature-split.jolin-hero { grid-template-columns: 1fr; gap: 12px; }
+  .feature-split.jolin-hero img { width: 100%; height: auto; aspect-ratio: 1000 / 562; object-fit: cover; object-position: center; border-radius: 13px; }
+  .poster-grid.four .poster-sub { padding: 3px 2px 0; font-size: 14.5px; font-weight: 700; line-height: 1.42; color: var(--color-black); text-align: left; }
 </style>
 <defs>
 <pattern id="gz-dot" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="4.5" cy="4.5" r="2.6" fill="#111"/></pattern>
@@ -1977,7 +1971,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 文化共鳴一句話</span>
-          <button class="copy-btn" type="button" data-copy="你們今年交換禮物，有沒有玩那個用注音提示的？">複製話術</button>
         </div>
         <p class="resonance-quote">「你們今年交換禮物，有沒有玩那個用注音提示的？」</p>
       </div>
@@ -2034,7 +2027,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 文化共鳴一句話</span>
-          <button class="copy-btn" type="button" data-copy="你也有追到小被被滿一千天嗎？">複製話術</button>
         </div>
         <p class="resonance-quote">「你也有追到小被被滿一千天嗎？」</p>
       </div>
@@ -2098,7 +2090,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 文化共鳴一句話</span>
-          <button class="copy-btn" type="button" data-copy="你玩過手搖飲店員那個小遊戲嗎？">複製話術</button>
         </div>
         <p class="resonance-quote">「你玩過手搖飲店員那個小遊戲嗎？」</p>
       </div>
@@ -2159,7 +2150,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 文化共鳴一句話</span>
-          <button class="copy-btn" type="button" data-copy="你有看到咬緞帶那個挑戰嗎？">複製話術</button>
         </div>
         <p class="resonance-quote">「你有看到咬緞帶那個挑戰嗎？」</p>
       </div>
@@ -2236,7 +2226,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 文化共鳴一句話</span>
-          <button class="copy-btn" type="button" data-copy="你最近也在玩 GTA 6 嗎？還是另一半已經被它抓走了？">複製話術</button>
         </div>
         <p class="resonance-quote">「你最近也在玩 GTA 6 嗎？還是另一半已經被它抓走了？」</p>
       </div>
@@ -2309,7 +2298,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 文化共鳴一句話</span>
-          <button class="copy-btn" type="button" data-copy="這兩部你先看了哪一部？">複製話術</button>
         </div>
         <p class="resonance-quote">「這兩部你先看了哪一部？」</p>
       </div>
@@ -2367,7 +2355,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 文化共鳴一句話</span>
-          <button class="copy-btn" type="button" data-copy="最近跟朋友或另一半，有沒有排去逛吉伊卡哇、皮克斯展或看聖誕燈飾？">複製話術</button>
         </div>
         <p class="resonance-quote">「最近跟朋友或另一半，有沒有排去逛吉伊卡哇、皮克斯展或看聖誕燈飾？」</p>
       </div>
@@ -2394,7 +2381,7 @@
 
       <div class="city-stack">
         <div class="city-card">
-          <div class="city-thumb"><img src="img/nye_taipei_alin.jpg" alt="A-Lin，台北 2027 跨年獨家演出" loading="lazy" /></div>
+          <div class="city-thumb duo-stack"><img src="img/nye_taipei_alin.jpg" alt="A-Lin，台北 2027 跨年獨家演出" loading="lazy" /><img src="img/nye_taipei_crowdlu.jpg" alt="盧廣仲，台北 2027 跨年倒數後獨家唱滿 50 分鐘" loading="lazy" /></div>
           <div>
             <span class="city-pill ">台北 · 獨家專場級陣容</span>
             <h3 class="info-title">A-Lin 唯一跨年＋盧廣仲唱滿 50 分鐘</h3>
@@ -2402,7 +2389,7 @@
           </div>
         </div>
         <div class="city-card">
-          <div class="city-thumb"><img src="img/nye_taitung_lineup.jpg" alt="告五人，2027 台東跨年卡司" loading="lazy" /></div>
+          <div class="city-thumb duo-stack"><img src="img/nye_taitung_lineup.jpg" alt="告五人，2027 台東跨年卡司" loading="lazy" /><img src="img/nye_taitung_kyuhyun.jpg" alt="SUPER JUNIOR 圭賢，2027 台東跨年壓軸演出" loading="lazy" /></div>
           <div>
             <span class="city-pill pink">台東 · 脆上公認最強免費音樂節</span>
             <h3 class="info-title">Full Band 40 分鐘起＋告五人 50 分鐘＋SJ 圭賢</h3>
@@ -2446,7 +2433,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 文化共鳴一句話</span>
-          <button class="copy-btn" type="button" data-copy="今年跨年你打算去哪裡？聽說台東陣容超強、台北還有盧廣仲唱 50 分鐘！">複製話術</button>
         </div>
         <p class="resonance-quote">「今年跨年你打算去哪裡？聽說台東陣容超強、台北還有盧廣仲唱 50 分鐘！」</p>
       </div>
@@ -2467,7 +2453,7 @@
       <p class="topic-lead">華語天后與人氣樂團接力攻蛋！蔡依林大巨蛋 6 場剛開賣就引爆全網哀嚎搶票潮，不分年齡層的客人都超有共鳴。</p>
 
       <div class="concert-group-title">🔥 2027 年 1 月巨蛋超級焦點</div>
-      <div class="feature-split">
+      <div class="feature-split jolin-hero">
         <img src="img/t9_jolin_mc.jpg" alt="蔡依林 JOLIN PLEASURE 世界巡迴演唱會臺北大巨蛋主視覺" loading="lazy" />
         <div>
           <div class="concert-date">1/22–24<br/>1/29–31</div>
@@ -2475,31 +2461,18 @@
           <div class="concert-venue">📍 臺北大巨蛋 · 連唱 6 場（12/14 已開賣、全場實名制、24 萬人搶票）</div>
         </div>
       </div>
-      <p class="v3-cap" style="margin:-16px 0 24px;">蔡依林 JOLIN《PLEASURE》世界巡迴演唱會｜2027/1 月臺北大巨蛋連唱 6 場（圖／凌時差音樂）</p>
 
       <div class="concert-group-title">🎤 2026 年 12 月熱唱中＆壓軸專場</div>
       <div class="poster-grid four">
         <div class="poster-card">
           <div class="poster-frame"><img src="img/mando_hebe.jpg" alt="田馥甄《要去什麼地方》台北小巨蛋演唱會主視覺" loading="lazy" /><span class="date-badge">12/12–20</span></div>
           <div class="poster-cap">田馥甄 Hebe《要去什麼地方》</div>
+          <div class="poster-sub">📍 臺北小巨蛋 · 連唱 6 場</div>
         </div>
         <div class="poster-card">
           <div class="poster-frame"><img src="img/mando_gboystwag.jpg" alt="鼓鼓 呂思緯 台北流行音樂中心演唱會主視覺" loading="lazy" /><span class="date-badge pink">12/26</span></div>
           <div class="poster-cap">鼓鼓 呂思緯</div>
-        </div>
-      </div>
-      <div class="concert-row">
-        <div class="concert-date">12/12–20</div>
-        <div>
-          <div class="concert-artist">田馥甄 Hebe《要去什麼地方》</div>
-          <div class="concert-venue">📍 臺北小巨蛋 · 連唱 6 場</div>
-        </div>
-      </div>
-      <div class="concert-row">
-        <div class="concert-date">12/26</div>
-        <div>
-          <div class="concert-artist">鼓鼓 呂思緯</div>
-          <div class="concert-venue">📍 臺北流行音樂中心</div>
+          <div class="poster-sub">📍 臺北流行音樂中心</div>
         </div>
       </div>
       <div class="concert-row" style="margin-bottom: 18px;">
@@ -2523,7 +2496,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 文化共鳴一句話</span>
-          <button class="copy-btn" type="button" data-copy="你有搶到蔡依林大巨蛋的票嗎？">複製話術</button>
         </div>
         <p class="resonance-quote">「你有搶到蔡依林大巨蛋的票嗎？」</p>
       </div>
@@ -2585,35 +2557,6 @@
         </div>
       </div>
 
-      <div class="concert-group-title">🎤 2027 年 1 月必看場次</div>
-      <div class="concert-row">
-        <div class="concert-date">1/2</div>
-        <div>
-          <div class="concert-artist">NCT 127</div>
-          <div class="concert-venue">📍 台北小巨蛋</div>
-        </div>
-      </div>
-      <div class="concert-row">
-        <div class="concert-date">1/8–1/10</div>
-        <div>
-          <div class="concert-artist">BOYNEXTDOOR</div>
-          <div class="concert-venue">📍 林口體育館</div>
-        </div>
-      </div>
-      <div class="concert-row">
-        <div class="concert-date">1/9–1/10</div>
-        <div>
-          <div class="concert-artist">SEVENTEEN 淨漢 × JOSHUA</div>
-          <div class="concert-venue">📍 台北小巨蛋</div>
-        </div>
-      </div>
-      <div class="concert-row" style="margin-bottom: 18px;">
-        <div class="concert-date">1/23</div>
-        <div>
-          <div class="concert-artist">NCT WISH</div>
-          <div class="concert-venue">📍 高雄巨蛋</div>
-        </div>
-      </div>
 
       <div class="link-stack">
         <a class="ext-link" href="https://yololab.net/archives/kpop-concerts-taiwan-2027" target="_blank" rel="noopener">
@@ -2628,7 +2571,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 文化共鳴一句話</span>
-          <button class="copy-btn" type="button" data-copy="你最近要去看哪一場演唱會？">複製話術</button>
         </div>
         <p class="resonance-quote">「你最近要去看哪一場演唱會？」</p>
       </div>
@@ -2805,20 +2747,6 @@
     }
   });
 
-  // Copy resonance quote buttons
-  document.querySelectorAll('.copy-btn').forEach(btn => {
-    btn.addEventListener('click', async () => {
-      const text = btn.dataset.copy;
-      try {
-        await navigator.clipboard.writeText(text);
-        const orig = btn.textContent;
-        btn.textContent = '已複製 ✓';
-        setTimeout(() => { btn.textContent = orig; }, 1600);
-      } catch (_) {
-        btn.textContent = '長按即可複製';
-      }
-    });
-  });
 
   // Highlight active quick-nav chip while scrolling
   const chips = Array.from(document.querySelectorAll('.qchip'));

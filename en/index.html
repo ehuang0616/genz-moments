@@ -965,18 +965,6 @@
     letter-spacing: 0.04em;
   }
 
-  .copy-btn {
-    appearance: none;
-    border: 1px solid var(--color-black);
-    background: var(--color-black);
-    color: var(--color-black);
-    font-family: inherit;
-    font-size: 13px;
-    font-weight: 800;
-    padding: 4px 10px;
-    border-radius: var(--radius-pill);
-    cursor: pointer;
-  }
 
   .resonance-quote {
     margin: 0;
@@ -1482,10 +1470,6 @@
     font-size: 12px;
     padding: 6px 11px;
   }
-  .copy-btn {
-    white-space: nowrap;
-    flex-shrink: 0;
-  }
   .resonance-head {
     gap: 8px;
     align-items: center;
@@ -1782,7 +1766,6 @@
   /* Cultural Fluency quote */
   .resonance-box { background: var(--color-yellow); border: 1px solid var(--color-black); color: var(--color-black); }
   .resonance-label, .resonance-quote { color: var(--color-black); }
-  .copy-btn { background: var(--color-black); color: var(--color-white); border: 1px solid var(--color-black); }
 
   /* Bottom audio player */
   .mini-player { background: var(--color-black); color: var(--color-white); box-shadow: 0 12px 32px var(--color-shadow); }
@@ -1880,6 +1863,13 @@
 @keyframes gz-beat{0%,40%,100%{transform:scale(1)}15%{transform:scale(1.1)}28%{transform:scale(1.03)}}
 @keyframes gz-twinkle{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.65) rotate(20deg);opacity:.55}}
 @media (prefers-reduced-motion:reduce){#gz-cover #headphones,#gz-cover #phone,#gz-cover #heart,#gz-cover .gz-s{animation:none}}
+
+  /* === Dedup & photo update (T08 two-photo stacks, T09 Jolin full-width visual, poster sub lines) === */
+  .city-thumb.duo-stack { display: flex; flex-direction: column; gap: 8px; overflow: visible; border-radius: 0; }
+  .city-thumb.duo-stack img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 13px; }
+  .feature-split.jolin-hero { grid-template-columns: 1fr; gap: 12px; }
+  .feature-split.jolin-hero img { width: 100%; height: auto; aspect-ratio: 1000 / 562; object-fit: cover; object-position: center; border-radius: 13px; }
+  .poster-grid.four .poster-sub { padding: 3px 2px 0; font-size: 14.5px; font-weight: 700; line-height: 1.42; color: var(--color-black); text-align: left; }
 </style>
 <defs>
 <pattern id="gz-dot" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="4.5" cy="4.5" r="2.6" fill="#111"/></pattern>
@@ -2030,7 +2020,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 Cultural Fluency Icebreaker</span>
-          <button class="copy-btn" type="button" data-copy="Are you doing a Zhuyin Secret Santa gift exchange with friends this year?">Copy</button>
         </div>
         <p class="resonance-quote">“Are you doing a Zhuyin Secret Santa gift exchange with friends this year?”</p>
       </div>
@@ -2081,7 +2070,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 Cultural Fluency Icebreaker</span>
-          <button class="copy-btn" type="button" data-copy="Did you follow the viral Taiwanese balcony blanket hitting 1,000 days?">Copy</button>
         </div>
         <p class="resonance-quote">“Did you follow the viral Taiwanese balcony blanket hitting 1,000 days?”</p>
       </div>
@@ -2133,7 +2121,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 Cultural Fluency Icebreaker</span>
-          <button class="copy-btn" type="button" data-copy="Have you tried that viral solo boba-shop barista web game yet?">Copy</button>
         </div>
         <p class="resonance-quote">“Have you tried that viral solo boba-shop barista web game yet?”</p>
       </div>
@@ -2186,7 +2173,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 Cultural Fluency Icebreaker</span>
-          <button class="copy-btn" type="button" data-copy="Has ATEEZ San's pull-up ribbon challenge taken over your Reels feed too?">Copy</button>
         </div>
         <p class="resonance-quote">“Has ATEEZ San's pull-up ribbon challenge taken over your Reels feed too?”</p>
       </div>
@@ -2263,7 +2249,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 Cultural Fluency Icebreaker</span>
-          <button class="copy-btn" type="button" data-copy="Have you started playing GTA 6 yet, or has it already stolen your partner away?">Copy</button>
         </div>
         <p class="resonance-quote">“Have you started playing GTA 6 yet, or has it already stolen your partner away?”</p>
       </div>
@@ -2336,7 +2321,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 Cultural Fluency Icebreaker</span>
-          <button class="copy-btn" type="button" data-copy="Which one are you watching first, Avengers or Dune?">Copy</button>
         </div>
         <p class="resonance-quote">“Which one are you watching first, Avengers or Dune?”</p>
       </div>
@@ -2394,7 +2378,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 Cultural Fluency Icebreaker</span>
-          <button class="copy-btn" type="button" data-copy="Are you planning to check out the Chiikawa pop-up, Pixar exhibition, or any Christmas lights with friends?">Copy</button>
         </div>
         <p class="resonance-quote">“Are you planning to check out the Chiikawa pop-up, Pixar exhibition, or any Christmas lights with friends?”</p>
       </div>
@@ -2421,7 +2404,7 @@
 
       <div class="city-stack">
         <div class="city-card">
-          <div class="city-thumb"><img src="../img/nye_taipei_alin.jpg" alt="A-Lin, Taipei 2027 NYE headliner" loading="lazy" /></div>
+          <div class="city-thumb duo-stack"><img src="../img/nye_taipei_alin.jpg" alt="A-Lin, Taipei 2027 NYE headliner" loading="lazy" /><img src="../img/nye_taipei_crowdlu.jpg" alt="Crowd Lu, exclusive 50-minute post-countdown set at Taipei 2027 NYE" loading="lazy" /></div>
           <div>
             <span class="city-pill ">TAIPEI · EXCLUSIVE HEADLINERS</span>
             <h3 class="info-title">A-Lin's Only NYE Show + Crowd Lu's 50-Min Set</h3>
@@ -2429,7 +2412,7 @@
           </div>
         </div>
         <div class="city-card">
-          <div class="city-thumb"><img src="../img/nye_taitung_lineup.jpg" alt="Accusefive, 2027 Taitung NYE lineup" loading="lazy" /></div>
+          <div class="city-thumb duo-stack"><img src="../img/nye_taitung_lineup.jpg" alt="Accusefive, 2027 Taitung NYE lineup" loading="lazy" /><img src="../img/nye_taitung_kyuhyun.jpg" alt="SUPER JUNIOR Kyuhyun, closing headliner of Taitung 2027 NYE" loading="lazy" /></div>
           <div>
             <span class="city-pill pink">TAITUNG · THREADS' #1 FREE MUSIC FESTIVAL</span>
             <h3 class="info-title">Full-Band 40+ Min Sets + Accusefive + SJ Kyuhyun</h3>
@@ -2473,7 +2456,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 Cultural Fluency Icebreaker</span>
-          <button class="copy-btn" type="button" data-copy="Any plans for New Year's Eve? Everyone's talking about Taitung's lineup and Crowd Lu's 50-minute set in Taipei!">Copy</button>
         </div>
         <p class="resonance-quote">“Any plans for New Year's Eve? Everyone's talking about Taitung's lineup and Crowd Lu's 50-minute set in Taipei!”</p>
       </div>
@@ -2494,7 +2476,7 @@
       <p class="topic-lead">Mandopop queens and indie favorites are taking over Taipei's arenas—Jolin Tsai's 6-night Taipei Dome run triggered an island-wide ticketing frenzy that resonates across every age group.</p>
 
       <div class="concert-group-title">🔥 January 2027 Arena Headline</div>
-      <div class="feature-split">
+      <div class="feature-split jolin-hero">
         <img src="../img/t9_jolin_mc.jpg" alt="Jolin Tsai PLEASURE World Tour at Taipei Dome" loading="lazy" />
         <div>
           <div class="concert-date">1/22–24<br/>1/29–31</div>
@@ -2502,31 +2484,18 @@
           <div class="concert-venue">📍 Taipei Dome · 6 Nights (ID-verified ticketing, 240K+ fans queued)</div>
         </div>
       </div>
-      <p class="v3-cap" style="margin:-16px 0 24px;">Jolin Tsai 《PLEASURE》 World Tour｜6 nights at Taipei Dome in Jan 2027 (Photo: Eternal Music)</p>
 
       <div class="concert-group-title">🎤 December 2026 Live Shows</div>
       <div class="poster-grid four">
         <div class="poster-card">
           <div class="poster-frame"><img src="../img/mando_hebe.jpg" alt="Hebe Tien "Where to Go" Taipei Arena concert visual" loading="lazy" /><span class="date-badge">12/12–20</span></div>
           <div class="poster-cap">Hebe Tien (田馥甄)</div>
+          <div class="poster-sub">📍 Taipei Arena · 6 nights</div>
         </div>
         <div class="poster-card">
           <div class="poster-frame"><img src="../img/mando_gboystwag.jpg" alt="GBOYSWAG Taipei Music Center concert visual" loading="lazy" /><span class="date-badge pink">12/26</span></div>
           <div class="poster-cap">GBOYSWAG (鼓鼓 呂思緯)</div>
-        </div>
-      </div>
-      <div class="concert-row">
-        <div class="concert-date">12/12–20</div>
-        <div>
-          <div class="concert-artist">Hebe Tien (田馥甄)</div>
-          <div class="concert-venue">📍 Taipei Arena · 6 nights</div>
-        </div>
-      </div>
-      <div class="concert-row">
-        <div class="concert-date">12/26</div>
-        <div>
-          <div class="concert-artist">GBOYSWAG (鼓鼓 呂思緯)</div>
-          <div class="concert-venue">📍 Taipei Music Center</div>
+          <div class="poster-sub">📍 Taipei Music Center</div>
         </div>
       </div>
       <div class="concert-row" style="margin-bottom: 18px;">
@@ -2550,7 +2519,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 Cultural Fluency Icebreaker</span>
-          <button class="copy-btn" type="button" data-copy="Did you manage to score tickets for Jolin's Taipei Dome show?">Copy</button>
         </div>
         <p class="resonance-quote">“Did you manage to score tickets for Jolin's Taipei Dome show?”</p>
       </div>
@@ -2614,38 +2582,6 @@
         </div>
       </div>
 
-      <div class="item-stack">
-        <div class="concert-group-title">🎤 January 2027 Must-Watch Shows</div>
-        <div class="concert-row">
-          <span class="concert-date">1/2</span>
-          <div>
-            <div class="concert-artist">NCT 127</div>
-            <div class="concert-venue">📍 Taipei Arena</div>
-          </div>
-        </div>
-        <div class="concert-row">
-          <span class="concert-date">1/8–10</span>
-          <div>
-            <div class="concert-artist">BOYNEXTDOOR</div>
-            <div class="concert-venue">📍 NTSU Arena (Linkou)</div>
-          </div>
-        </div>
-        <div class="concert-row">
-          <span class="concert-date">1/9–10</span>
-          <div>
-            <div class="concert-artist">SEVENTEEN Jeonghan × Joshua</div>
-            <div class="concert-venue">📍 Taipei Arena</div>
-          </div>
-        </div>
-        <div class="concert-row">
-          <span class="concert-date">1/23</span>
-          <div>
-            <div class="concert-artist">NCT WISH</div>
-            <div class="concert-venue">📍 Kaohsiung Arena</div>
-          </div>
-        </div>
-      </div>
-
       <div class="link-stack">
         <a class="ext-link" href="https://yololab.net/archives/kpop-concerts-taiwan-2027" target="_blank" rel="noopener">
           <div>
@@ -2659,7 +2595,6 @@
       <div class="resonance-box">
         <div class="resonance-head">
           <span class="resonance-label">💬 Cultural Fluency Icebreaker</span>
-          <button class="copy-btn" type="button" data-copy="Which upcoming concert are you most excited to see?">Copy</button>
         </div>
         <p class="resonance-quote">“Which upcoming concert are you most excited to see?”</p>
       </div>
