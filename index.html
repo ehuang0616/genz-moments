@@ -1716,6 +1716,34 @@
   :focus-visible { outline: 3px solid var(--color-black); outline-offset: 2px; }
   .mini-player :focus-visible { outline-color: var(--color-yellow); }
   ::selection { background: var(--color-yellow); color: var(--color-black); }
+
+  /* Option A: static reading cards (#F5F5F5) vs clickable link cards (white + 1.5px black + hard shadow) */
+  :root {
+    --color-surface-soft: #F5F5F5;
+    --color-border-soft: #E5E5E5;
+  }
+  .info-card, .info-card.highlight-coach, .concert-row, .fact-box, .metric-hero,
+  .official-quote, .reveal-box, .answer-chip, .threads-mock, .city-card, .feature-split {
+    background: var(--color-surface-soft);
+    border: 1px solid var(--color-border-soft);
+    box-shadow: none;
+  }
+  .ext-link {
+    background: var(--color-white);
+    border: 1.5px solid var(--color-black);
+    box-shadow: 2px 3px 0 var(--color-black);
+    transition: transform .12s ease, box-shadow .12s ease;
+  }
+  .ext-link:active {
+    transform: translate(2px, 2px);
+    box-shadow: none;
+  }
+  .ig-mini-link {
+    background: var(--color-white);
+    border: 1.5px solid var(--color-black);
+    box-shadow: 2px 2px 0 var(--color-black);
+  }
+
 </style>
 <script>if(new URLSearchParams(location.search).get('lang')==='en'){var _p=new URLSearchParams(location.search);_p.delete('lang');var _q=_p.toString();location.replace('/en/'+(_q?'?'+_q:'')+location.hash);}</script>
 <meta property="og:type" content="website" />
@@ -2244,33 +2272,37 @@
       <h2 class="topic-title">年底強檔電影接力上映</h2>
       <p class="topic-lead">兩大影壇巨作在一週內輪番登場，北美 12/18 同天對決被影迷稱為「Dunesday」，台灣影迷更搶先全球一步看到！</p>
 
-      <div class="yt-wrap">
-        <iframe src="https://www.youtube-nocookie.com/embed/irVNGjRFZGk" title="復仇者聯盟：末日崛起 Marvel 官方預告" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-      </div>
-      <div class="yt-caption">
-        <span>🎬 《復仇者聯盟：末日崛起》官方預告（9,530 萬觀看）</span>
-        <a href="https://www.youtube.com/watch?v=irVNGjRFZGk" target="_blank" rel="noopener">YouTube ↗</a>
-      </div>
-
-      <div class="yt-wrap">
-        <iframe src="https://www.youtube-nocookie.com/embed/uJqaGLmZpGo" title="沙丘：第三部 Warner Bros. 最終預告" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-      </div>
-      <div class="yt-caption">
-        <span>🎬 《沙丘：第三部》官方最終預告（3,310 萬觀看）</span>
-        <a href="https://www.youtube.com/watch?v=uJqaGLmZpGo" target="_blank" rel="noopener">YouTube ↗</a>
-      </div>
-
       <div class="item-stack">
         <div class="info-card">
           <div class="info-kicker">MARVEL · AVENGERS</div>
-
-        <h3 class="info-title">《復仇者聯盟：末日崛起》｜台灣 12/16 上映</h3>
+          <h3 class="info-title">《復仇者聯盟：末日崛起》｜台灣 12/16 上映</h3>
           <p class="info-body">「鋼鐵人」小勞勃道尼震撼轉型，以漫威經典反派「末日博士」身分重磅回歸！</p>
         </div>
-      <div class="info-card">
+
+        <div>
+          <div class="yt-wrap" style="margin-top:0;">
+            <iframe src="https://www.youtube-nocookie.com/embed/irVNGjRFZGk" title="復仇者聯盟：末日崛起 Marvel 官方預告" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="yt-caption" style="margin-bottom:6px;">
+            <span>🎬 《復仇者聯盟：末日崛起》官方預告（9,530 萬觀看）</span>
+            <a href="https://www.youtube.com/watch?v=irVNGjRFZGk" target="_blank" rel="noopener">YouTube ↗</a>
+          </div>
+        </div>
+
+        <div class="info-card">
           <div class="info-kicker">SCI-FI · FINAL CHAPTER</div>
           <h3 class="info-title">《沙丘：第三部》｜台灣 12/15 搶先場</h3>
           <p class="info-body">丹尼維勒納夫史詩科幻三部曲最終章，提摩西夏勒梅、千黛亞、安雅泰勒喬伊全數回歸。</p>
+        </div>
+
+        <div>
+          <div class="yt-wrap" style="margin-top:0;">
+            <iframe src="https://www.youtube-nocookie.com/embed/uJqaGLmZpGo" title="沙丘：第三部 Warner Bros. 最終預告" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div class="yt-caption" style="margin-bottom:6px;">
+            <span>🎬 《沙丘：第三部》官方最終預告（3,310 萬觀看）</span>
+            <a href="https://www.youtube.com/watch?v=uJqaGLmZpGo" target="_blank" rel="noopener">YouTube ↗</a>
+          </div>
         </div>
 
         <div class="info-card highlight-coach">
