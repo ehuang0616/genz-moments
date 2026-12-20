@@ -697,6 +697,7 @@
 
   .game-hot-tag {
     display: block;
+    white-space: nowrap;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.04em;
@@ -1488,6 +1489,11 @@
   .poster-grid.four { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 12px; margin: 0 0 22px; }
   .poster-grid.four .poster-card { border-radius: 16px; overflow: visible; border: 0; background: transparent; box-shadow: none; }
   .poster-grid.four .poster-card img { aspect-ratio: auto; }
+  /* Uniform 1:1 frames for side-by-side poster grids (Topics 09 & 10) */
+  .poster-grid.four .poster-frame { aspect-ratio: 1 / 1; overflow: hidden; }
+  .poster-grid.four .poster-frame img,
+  .poster-grid.four .poster-frame.fit img { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: center top; }
+  .city-thumb img.pos-top { object-position: center top; }
   .poster-grid.four .poster-cap { padding: 8px 2px 0; font-size: 14.5px; font-weight: 700; text-align: left; background: transparent; color: var(--ink); line-height: 1.42; }
 
   /* ===== 1.0 upgrade: ambient object motion on default cover ===== */
@@ -1818,8 +1824,8 @@
 <meta property="og:url" content="https://genz-moments.vercel.app/2026-dec/" />
 <meta property="og:title" content="Gen Z Moments 2026.DEC｜海巡脆話題" />
 <meta property="og:description" content="10 個台灣年輕人正在聊的社群焦點｜Coach TW RT&D" />
-<meta property="og:image" content="https://genz-moments.vercel.app/img/og_cover_2026dec.jpg?v=2" />
-<meta property="og:image:secure_url" content="https://genz-moments.vercel.app/img/og_cover_2026dec.jpg?v=2" />
+<meta property="og:image" content="https://genz-moments.vercel.app/img/og_cover_2026dec.jpg?v=3" />
+<meta property="og:image:secure_url" content="https://genz-moments.vercel.app/img/og_cover_2026dec.jpg?v=3" />
 <meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -1827,7 +1833,7 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Gen Z Moments 2026.DEC｜海巡脆話題" />
 <meta name="twitter:description" content="10 個台灣年輕人正在聊的社群焦點｜Coach TW RT&D" />
-<meta name="twitter:image" content="https://genz-moments.vercel.app/img/og_cover_2026dec.jpg?v=2" />
+<meta name="twitter:image" content="https://genz-moments.vercel.app/img/og_cover_2026dec.jpg?v=3" />
 <script>(function(){try{var d=document.documentElement;var p=new URLSearchParams(location.search);var t=p.get('theme');if(t==='default'){d.removeAttribute('data-theme');}else if(t&&['butter-pop','matcha-peach','sky-candy','berry-latte','nyc-taxi','coach-butter','lemon-cobalt','honey-forest'].indexOf(t)>-1){d.setAttribute('data-theme',t);}var h=p.get('hero');if(h==='classic'){d.removeAttribute('data-hero');}else if(h==='sticker'){d.setAttribute('data-hero','sticker');}}catch(e){}})();</script>
 </head>
 <body>
@@ -1890,6 +1896,7 @@
 #gz-cover #heart{animation:gz-beat 2.2s ease-in-out infinite}
 #gz-cover .gz-s{fill:#FF4D94;animation:gz-twinkle 2.6s ease-in-out infinite}
 #gz-cover .gz-b{animation-delay:-.9s}#gz-cover .gz-c{animation-delay:-1.7s}
+#gz-cover #kicker text{font-family:"DM Sans","Outfit","Noto Sans TC",sans-serif;font-weight:800}
 #gz-cover text{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-weight:900}
 @keyframes gz-sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
 @keyframes gz-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
@@ -1920,10 +1927,11 @@
 <path fill="url(#gz-win)" d="M582 326H624V412H582ZM630 274H670V412H630ZM678 308H720V412H678Z"/><path fill="#ccc" d="M577 314h52v7h-52zM623 258h54v7h-54zM671 292h49v7h-49z"/></g>
 </g>
 <g id="crosswalk"><path fill="#111" d="M0 404H720V480H0Z"/><path fill="#fff" d="M-63 412h18L-670 480h-64zM-17 412h18L-552 480h-64zM29 412h18L-434 480h-64zM75 412h18L-316 480h-64zM121 412h18L-198 480h-64zM167 412h18L-80 480h-64zM213 412h18L38 480h-64zM259 412h18L156 480h-64zM305 412h18L274 480h-64zM351 412h18L392 480h-64zM397 412h18L510 480h-64zM443 412h18L628 480h-64zM489 412h18L746 480h-64zM535 412h18L864 480h-64zM581 412h18L982 480h-64zM627 412h18L1100 480h-64zM673 412h18L1218 480h-64zM719 412h18L1336 480h-64zM765 412h18L1454 480h-64z"/></g>
-<g id="title" fill="#111"><path d="M276 64H257Q257 60 254 57Q250 55 245 55Q238 55 234 59Q231 62 231 69V75Q231 82 234 86Q238 90 245 90Q250 90 254 88Q257 85 257 82H243V69H276V104H266L264 98Q255 105 241 105Q226 105 218 97Q210 89 210 72Q210 56 219 48Q228 40 244 40Q253 40 261 42Q268 45 272 50Q276 56 276 64ZM287 41H342V56H307V65H337V79H307V89H342V104H287ZM397 104 370 73V104H352V41H369L396 72V41H414V104ZM481 89H512V104H450V98L480 56H452V41H511V47Z"/><path d="M155 208V185Q155 181 155 176Q156 172 156 169Q156 166 156 165H156L144 208H129L117 165H116Q116 166 117 169Q117 172 118 176Q118 181 118 185V208H99V145H128L138 181H138L148 145H175V208ZM260 176Q260 192 251 201Q242 209 226 209Q210 209 201 201Q192 192 192 176Q192 160 201 152Q210 144 226 144Q242 144 251 152Q260 160 260 176ZM213 173V179Q213 186 216 190Q220 194 226 194Q232 194 236 190Q239 186 239 179V173Q239 167 236 163Q232 159 226 159Q220 159 216 163Q213 167 213 173ZM332 208V185Q332 181 333 176Q333 172 334 169Q334 166 334 165H334L322 208H306L294 165H294Q294 166 294 169Q295 172 295 176Q296 181 296 185V208H277V145H306L315 181H316L325 145H353V208ZM363 145H418V160H383V169H413V183H383V193H418V208H363ZM473 208 446 177V208H427V145H445L472 176V145H490V208ZM538 161V208H518V161H497V145H559V161ZM621 163V164H602V164Q602 161 600 159Q598 157 594 157Q590 157 588 159Q586 160 586 162Q586 164 588 165Q591 166 598 168Q606 169 610 171Q615 173 619 176Q623 180 623 187Q623 198 615 204Q608 209 595 209Q580 209 572 204Q564 199 564 187H583Q583 191 585 193Q588 195 593 195Q597 195 600 194Q602 193 602 190Q602 188 599 187Q596 186 590 184Q582 183 577 181Q572 179 568 175Q565 171 565 164Q565 153 573 148Q581 144 593 144Q605 144 613 148Q621 153 621 163Z"/></g>
-<g id="headphones"><path fill="none" stroke="#111" stroke-width="15" d="M185 176V151C185 115 267 115 267 151V176"/><path fill="none" stroke="#fff" stroke-width="10" d="M185 176V151C185 115 267 115 267 151V176"/><rect x="176" y="157" width="18" height="38" rx="9" fill="url(#gz-cup)" stroke="#111" stroke-width="2.5"/><rect x="185" y="164" width="5" height="24" rx="2.5" fill="#111"/><rect x="258" y="157" width="18" height="38" rx="9" fill="url(#gz-cup)" stroke="#111" stroke-width="2.5"/><rect x="262" y="164" width="5" height="24" rx="2.5" fill="#111"/></g>
-<g id="tagline"><rect x="189" y="221" width="342" height="38" rx="19" fill="#111"/><g fill="#fff" font-size="22"><text x="211" y="248" textLength="110">海巡脆話題</text><text x="355" y="248" textLength="154">打造文化共鳴力</text></g><path fill="#FF4D94" d="M338 229C339 238 340 239 349 240 340 241 339 242 338 251 337 242 336 241 327 240 336 239 337 238 338 229Z"/></g>
-<g id="phone"><g transform="translate(300 306) rotate(-7)"><rect x="-6" y="-6" width="150" height="290" rx="28" fill="#fff"/><rect width="138" height="278" rx="23" fill="#111"/><rect x="7" y="7" width="124" height="264" rx="17" fill="url(#gz-scr)"/><rect x="47" y="13" width="44" height="11" rx="5.5" fill="#111"/>
+<g id="kicker"><text x="360" y="40" text-anchor="middle" font-family="'DM Sans','Outfit','Noto Sans TC',sans-serif" font-size="17" font-weight="800" letter-spacing="0.18em" fill="#111111" style="font-weight:800">COACH TW RT&amp;D</text></g>
+<g id="title" transform="translate(21.600 22) scale(0.94)" fill="#111"><path d="M276 64H257Q257 60 254 57Q250 55 245 55Q238 55 234 59Q231 62 231 69V75Q231 82 234 86Q238 90 245 90Q250 90 254 88Q257 85 257 82H243V69H276V104H266L264 98Q255 105 241 105Q226 105 218 97Q210 89 210 72Q210 56 219 48Q228 40 244 40Q253 40 261 42Q268 45 272 50Q276 56 276 64ZM287 41H342V56H307V65H337V79H307V89H342V104H287ZM397 104 370 73V104H352V41H369L396 72V41H414V104ZM481 89H512V104H450V98L480 56H452V41H511V47Z"/><path d="M155 208V185Q155 181 155 176Q156 172 156 169Q156 166 156 165H156L144 208H129L117 165H116Q116 166 117 169Q117 172 118 176Q118 181 118 185V208H99V145H128L138 181H138L148 145H175V208ZM260 176Q260 192 251 201Q242 209 226 209Q210 209 201 201Q192 192 192 176Q192 160 201 152Q210 144 226 144Q242 144 251 152Q260 160 260 176ZM213 173V179Q213 186 216 190Q220 194 226 194Q232 194 236 190Q239 186 239 179V173Q239 167 236 163Q232 159 226 159Q220 159 216 163Q213 167 213 173ZM332 208V185Q332 181 333 176Q333 172 334 169Q334 166 334 165H334L322 208H306L294 165H294Q294 166 294 169Q295 172 295 176Q296 181 296 185V208H277V145H306L315 181H316L325 145H353V208ZM363 145H418V160H383V169H413V183H383V193H418V208H363ZM473 208 446 177V208H427V145H445L472 176V145H490V208ZM538 161V208H518V161H497V145H559V161ZM621 163V164H602V164Q602 161 600 159Q598 157 594 157Q590 157 588 159Q586 160 586 162Q586 164 588 165Q591 166 598 168Q606 169 610 171Q615 173 619 176Q623 180 623 187Q623 198 615 204Q608 209 595 209Q580 209 572 204Q564 199 564 187H583Q583 191 585 193Q588 195 593 195Q597 195 600 194Q602 193 602 190Q602 188 599 187Q596 186 590 184Q582 183 577 181Q572 179 568 175Q565 171 565 164Q565 153 573 148Q581 144 593 144Q605 144 613 148Q621 153 621 163Z"/></g>
+<g id="headphones" transform="translate(21.600 22) scale(0.94)"><path fill="none" stroke="#111" stroke-width="15" d="M185 176V151C185 115 267 115 267 151V176"/><path fill="none" stroke="#fff" stroke-width="10" d="M185 176V151C185 115 267 115 267 151V176"/><rect x="176" y="157" width="18" height="38" rx="9" fill="url(#gz-cup)" stroke="#111" stroke-width="2.5"/><rect x="185" y="164" width="5" height="24" rx="2.5" fill="#111"/><rect x="258" y="157" width="18" height="38" rx="9" fill="url(#gz-cup)" stroke="#111" stroke-width="2.5"/><rect x="262" y="164" width="5" height="24" rx="2.5" fill="#111"/></g>
+<g id="tagline" transform="translate(0 10)"><rect x="189" y="221" width="342" height="38" rx="19" fill="#111"/><g fill="#fff" font-size="22"><text x="211" y="248" textLength="110">海巡脆話題</text><text x="355" y="248" textLength="154">打造文化共鳴力</text></g><path fill="#FF4D94" d="M338 229C339 238 340 239 349 240 340 241 339 242 338 251 337 242 336 241 327 240 336 239 337 238 338 229Z"/></g>
+<g id="phone"><g transform="translate(300 314) rotate(-7)"><rect x="-6" y="-6" width="150" height="290" rx="28" fill="#fff"/><rect width="138" height="278" rx="23" fill="#111"/><rect x="7" y="7" width="124" height="264" rx="17" fill="url(#gz-scr)"/><rect x="47" y="13" width="44" height="11" rx="5.5" fill="#111"/>
 <path fill="#fff" d="M26 34H88a10 10 0 0 1 10 10V66a10 10 0 0 1-10 10H40L27 87V76H26A10 10 0 0 1 16 66V44A10 10 0 0 1 26 34Z"/><path fill="#111" d="M48 94H114a10 10 0 0 1 10 10V126a10 10 0 0 1-10 10V147L101 136H48A10 10 0 0 1 38 126V104A10 10 0 0 1 48 94Z"/>
 <g font-size="26"><text x="23" y="64" fill="#111">ㄒㄕ？</text><text x="45" y="124" fill="#FFD200">香水！</text></g></g></g>
 <g id="heart"><g transform="translate(652 66) rotate(12)"><path fill="#FF4D94" stroke="#fff" stroke-width="14" stroke-linejoin="round" paint-order="stroke" d="M0 30C-40 2-44-30-21-37-9-40-2-32 0-25 2-32 9-40 21-37 44-30 40 2 0 30Z"/><path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" d="M-21-25q-8 7-3 17"/></g></g>
@@ -2102,13 +2110,6 @@
           </div>
           <span class="ext-arrow">↗</span>
         </a>
-        <a class="ext-link" href="https://news.tvbs.com.tw/life/4064685" target="_blank" rel="noopener">
-          <div>
-            看 TVBS 新聞：小被被撐過 1000 天，Threads 官方中文祝賀
-            <span class="ext-link-sub">news.tvbs.com.tw · 看現場照片與官方留言截圖</span>
-          </div>
-          <span class="ext-arrow">↗</span>
-        </a>
         <a class="ext-link" href="https://www.nownews.com/news/6900342" target="_blank" rel="noopener">
           <div>
             看 NOWnews 完整回顧：熬過地震颱風成社群奇蹟
@@ -2143,10 +2144,10 @@
       <div class="game-stack">
         <div class="game-card featured">
           <div class="game-shot-wrap">
-            <span class="game-hot-tag">🔥 12 月脆友爆推 #1</span>
             <img class="game-shot" src="game_55man.png" alt="55男 一人手搖飲生存模擬器 畫面" loading="lazy" />
           </div>
           <div class="game-info">
+            <span class="game-hot-tag">🔥 12 月脆友爆推 #1</span>
             <h3 class="game-name">55男 一人手搖飲生存模擬器</h3>
             <p class="game-desc">開局 33 位客人排隊，你一個人接單調甜度冰塊、手搖封膜，身後同事「阿哲」卻只顧滑手機出一張嘴，共 9 種爆笑結局！</p>
             <a class="play-btn" href="https://www.samaote.com/zh/game/55man/" target="_blank" rel="noopener">
@@ -2440,28 +2441,6 @@
         </figure>
       </div>
 
-      <div class="look-notes">
-        <div class="info-card">
-          <div class="info-kicker">📍 台北華山＆松菸 · 12/18 起</div>
-          <h3 class="info-title">吉伊卡哇診所快閃店＋動漫大展接力</h3>
-          <p class="info-body">吉伊卡哇診所（12/18–1/10，華山中 2 館免費入場）換上醫師白袍與藥袋周邊超洗版；同區還有《藥師少女的獨語》沉浸展（12/19 起）、《膽大黨》展（12/25 起）與松菸《排球少年！！》10 週年展（12/25 起）。</p>
-        </div>
-        <div class="info-card">
-          <div class="info-kicker">📍 台北信義 · 12/15–1/10</div>
-          <h3 class="info-title">全台首場《甄嬛傳》快閃店＋信義 80 處耶誕燈飾</h3>
-          <p class="info-body">新光三越信義 A8 3F 推出《甄嬛傳》「熹妃回宮」快閃店，搭上台灣人年末必刷甄嬛梗；逛完剛好順路拍信義空橋與 17 大百貨耶誕樹（點燈至 1/3）。</p>
-        </div>
-        <div class="info-card">
-          <div class="info-kicker">📍 台中＆台南 · 12/14 起</div>
-          <h3 class="info-title">台中綠川柳川耶誕嘉年華＆台南龍崎空山祭</h3>
-          <p class="info-body">台中舊火車站、綠川與柳川每晚點燈＋水舞秀至 1/3（中友百貨還有寶可夢 30 週年快閃店）；台南虎形山公園《龍崎空山祭》（12/19–2/14）則是南台灣最浪漫的夜間光影散步約會。</p>
-        </div>
-        <div class="info-card">
-          <div class="info-kicker">📍 高雄 · 12/18 起</div>
-          <h3 class="info-title">皮克斯世界巡迴展＋高雄聖誕黃金週免費開唱</h3>
-          <p class="info-body">皮克斯世界巡迴展 12/18 起在高雄展覽館站旁登場；高雄中央公園 12/19–12/27 連續 9 天舉辦聖誕黃金週，集結美秀集團、滅火器、宇宙人、Gummy B 等 32 組音樂人免費聽。</p>
-        </div>
-      </div>
 
       <div class="link-stack">
         <a class="ext-link" href="https://supertaste.tvbs.com.tw/travel/363015" target="_blank" rel="noopener">
@@ -2503,7 +2482,7 @@
 
       <div class="city-stack">
         <div class="city-card">
-          <div class="city-thumb"><img src="img/nye_taipei101.jpg" alt="台北 101 跨年煙火" loading="lazy" /></div>
+          <div class="city-thumb"><img src="img/nye_taipei_alin.jpg" alt="A-Lin，台北 2027 跨年獨家演出" loading="lazy" /></div>
           <div>
             <span class="city-pill ">台北 · 獨家專場級陣容</span>
             <h3 class="info-title">A-Lin 唯一跨年＋盧廣仲唱滿 50 分鐘</h3>
@@ -2511,7 +2490,7 @@
           </div>
         </div>
         <div class="city-card">
-          <div class="city-thumb"><img src="img/nye_taitung_kv.jpg" alt="2027 台東跨年晚會「東漂去旅行」官方主視覺" loading="lazy" /></div>
+          <div class="city-thumb"><img src="img/nye_taitung_lineup.jpg" alt="告五人，2027 台東跨年卡司" loading="lazy" /></div>
           <div>
             <span class="city-pill pink">台東 · 脆上公認最強免費音樂節</span>
             <h3 class="info-title">Full Band 40 分鐘起＋告五人 50 分鐘＋SJ 圭賢</h3>
@@ -2547,13 +2526,6 @@
           <div>
             看 2027 全台跨年卡司、煙火時間與直播總覽
             <span class="ext-link-sub">yololab.net · 北中南東各縣市卡司一次查</span>
-          </div>
-          <span class="ext-arrow">↗</span>
-        </a>
-        <a class="ext-link" href="https://www.cool-style.com.tw/wd2/archives/1371214-2027-%E5%85%A8%E5%8F%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E6%9C%83%E6%87%B6%E4%BA%BA%E5%8C%85%EF%BC%81%E5%8F%B0%E5%8C%97%E9%9B%86%E7%B5%90-a-lin%E3%80%81yena%E3%80%81%E5%AD%AB%E7%9B%9B%E5%B8%8C" target="_blank" rel="noopener">
-          <div>
-            看 2027 全台跨年完整卡司與直播總整理
-            <span class="ext-link-sub">COOL-STYLE · 台北、台中、台南、高雄、台東一次看</span>
           </div>
           <span class="ext-arrow">↗</span>
         </a>
@@ -2596,7 +2568,7 @@
       <div class="concert-group-title">🎤 2026 年 12 月熱唱中＆壓軸專場</div>
       <div class="poster-grid four">
         <div class="poster-card">
-          <div class="poster-frame fit"><img src="img/mando_hebe.jpg" class="pos-left" alt="田馥甄《要去什麼地方》台北小巨蛋演唱會主視覺" loading="lazy" /><span class="date-badge">12/12–20</span></div>
+          <div class="poster-frame"><img src="img/mando_hebe.jpg" alt="田馥甄《要去什麼地方》台北小巨蛋演唱會主視覺" loading="lazy" /><span class="date-badge">12/12–20</span></div>
           <div class="poster-cap">田馥甄 Hebe《要去什麼地方》</div>
         </div>
         <div class="poster-card">
@@ -2627,13 +2599,6 @@
       </div>
 
       <div class="link-stack">
-        <a class="ext-link" href="https://www.marieclaire.com.tw/entertainment/music/97190" target="_blank" rel="noopener">
-          <div>
-            看蔡依林大巨蛋 6 場完整懶人包（場次、實名制與票價）
-            <span class="ext-link-sub">marieclaire.com.tw · 農曆年前最火熱的全民搶票話題</span>
-          </div>
-          <span class="ext-arrow">↗</span>
-        </a>
         <a class="ext-link" href="https://www.nownews.com/news/6898869" target="_blank" rel="noopener">
           <div>
             看 2026 年 12 月台灣演唱會總整理（田馥甄、鼓鼓、獨立樂團）
@@ -2673,10 +2638,10 @@
         </div>
         <div class="poster-card">
           <div class="poster-frame"><img src="img/t8_kpop_bnd.jpg" alt="BOYNEXTDOOR 台北演唱會官方主視覺" loading="lazy" /><span class="date-badge pink">1/8–1/10</span></div>
-          <div class="poster-cap">BOYNEXTDOOR｜1/23 台北場</div>
+          <div class="poster-cap">BOYNEXTDOOR｜1/8–1/10 林口體育館</div>
         </div>
         <div class="poster-card">
-          <div class="poster-frame fit"><img src="img/kpop_jxj_dreaming.jpg" class="pos-right" alt="SEVENTEEN 淨漢 × JOSHUA《Journey into Dreaming》台北演唱會主視覺" loading="lazy" /><span class="date-badge pink">1/9–1/10</span></div>
+          <div class="poster-frame"><img src="img/kpop_jxj_dreaming.jpg" alt="SEVENTEEN 淨漢 × JOSHUA《Journey into Dreaming》台北演唱會主視覺" loading="lazy" /><span class="date-badge pink">1/9–1/10</span></div>
           <div class="poster-cap">SEVENTEEN 淨漢 × JOSHUA｜1/9–1/10 台北小巨蛋</div>
         </div>
         <div class="poster-card">

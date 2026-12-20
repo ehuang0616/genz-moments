@@ -697,9 +697,10 @@
 
   .game-hot-tag {
     display: block;
-    font-size: 12px;
+    white-space: nowrap;
+    font-size: 11px;
     font-weight: 700;
-    letter-spacing: 0.04em;
+    letter-spacing: 0;
     color: var(--saddle);
     margin-bottom: 6px;
     line-height: 1.35;
@@ -1555,6 +1556,11 @@
   .poster-grid.four { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 12px; margin: 0 0 22px; }
   .poster-grid.four .poster-card { border-radius: 16px; overflow: visible; border: 0; background: transparent; box-shadow: none; }
   .poster-grid.four .poster-card img { aspect-ratio: auto; }
+  /* Uniform 1:1 frames for side-by-side poster grids (Topics 09 & 10) */
+  .poster-grid.four .poster-frame { aspect-ratio: 1 / 1; overflow: hidden; }
+  .poster-grid.four .poster-frame img,
+  .poster-grid.four .poster-frame.fit img { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: center top; }
+  .city-thumb img.pos-top { object-position: center top; }
   .poster-grid.four .poster-cap { padding: 8px 2px 0; font-size: 14.5px; font-weight: 700; text-align: left; background: transparent; color: var(--ink); line-height: 1.42; }
 
   /* ===== 1.0 upgrade: ambient object motion on default cover ===== */
@@ -1884,8 +1890,8 @@
 <meta property="og:url" content="https://genz-moments.vercel.app/en/" />
 <meta property="og:title" content="Gen Z Moments 2026.DEC | Threads Radar" />
 <meta property="og:description" content="10 Cultural Moments Young Taiwan Is Talking About | Coach TW RT&D" />
-<meta property="og:image" content="https://genz-moments.vercel.app/img/og_cover_2026dec.jpg?v=2" />
-<meta property="og:image:secure_url" content="https://genz-moments.vercel.app/img/og_cover_2026dec.jpg?v=2" />
+<meta property="og:image" content="https://genz-moments.vercel.app/img/og_cover_2026dec.jpg?v=3" />
+<meta property="og:image:secure_url" content="https://genz-moments.vercel.app/img/og_cover_2026dec.jpg?v=3" />
 <meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -1893,7 +1899,7 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Gen Z Moments 2026.DEC | Threads Radar" />
 <meta name="twitter:description" content="10 Cultural Moments Young Taiwan Is Talking About | Coach TW RT&D" />
-<meta name="twitter:image" content="https://genz-moments.vercel.app/img/og_cover_2026dec.jpg?v=2" />
+<meta name="twitter:image" content="https://genz-moments.vercel.app/img/og_cover_2026dec.jpg?v=3" />
 <script>(function(){try{var d=document.documentElement;var p=new URLSearchParams(location.search);var t=p.get('theme');if(t==='default'){d.removeAttribute('data-theme');}else if(t&&['butter-pop','matcha-peach','sky-candy','berry-latte','nyc-taxi','coach-butter','lemon-cobalt','honey-forest'].indexOf(t)>-1){d.setAttribute('data-theme',t);}var h=p.get('hero');if(h==='classic'){d.removeAttribute('data-hero');}else if(h==='sticker'){d.setAttribute('data-hero','sticker');}}catch(e){}})();</script>
 </head>
 <body>
@@ -1955,6 +1961,7 @@
 #gz-cover #heart{animation:gz-beat 2.2s ease-in-out infinite}
 #gz-cover .gz-s{fill:#FF4D94;animation:gz-twinkle 2.6s ease-in-out infinite}
 #gz-cover .gz-b{animation-delay:-.9s}#gz-cover .gz-c{animation-delay:-1.7s}
+#gz-cover #kicker text{font-family:"DM Sans","Outfit","Noto Sans TC",sans-serif;font-weight:800}
 #gz-cover text{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-weight:900}
 @keyframes gz-sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
 @keyframes gz-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
@@ -1985,10 +1992,11 @@
 <path fill="url(#gz-win)" d="M582 326H624V412H582ZM630 274H670V412H630ZM678 308H720V412H678Z"/><path fill="#ccc" d="M577 314h52v7h-52zM623 258h54v7h-54zM671 292h49v7h-49z"/></g>
 </g>
 <g id="crosswalk"><path fill="#111" d="M0 404H720V480H0Z"/><path fill="#fff" d="M-63 412h18L-670 480h-64zM-17 412h18L-552 480h-64zM29 412h18L-434 480h-64zM75 412h18L-316 480h-64zM121 412h18L-198 480h-64zM167 412h18L-80 480h-64zM213 412h18L38 480h-64zM259 412h18L156 480h-64zM305 412h18L274 480h-64zM351 412h18L392 480h-64zM397 412h18L510 480h-64zM443 412h18L628 480h-64zM489 412h18L746 480h-64zM535 412h18L864 480h-64zM581 412h18L982 480h-64zM627 412h18L1100 480h-64zM673 412h18L1218 480h-64zM719 412h18L1336 480h-64zM765 412h18L1454 480h-64z"/></g>
-<g id="title" fill="#111"><path d="M276 64H257Q257 60 254 57Q250 55 245 55Q238 55 234 59Q231 62 231 69V75Q231 82 234 86Q238 90 245 90Q250 90 254 88Q257 85 257 82H243V69H276V104H266L264 98Q255 105 241 105Q226 105 218 97Q210 89 210 72Q210 56 219 48Q228 40 244 40Q253 40 261 42Q268 45 272 50Q276 56 276 64ZM287 41H342V56H307V65H337V79H307V89H342V104H287ZM397 104 370 73V104H352V41H369L396 72V41H414V104ZM481 89H512V104H450V98L480 56H452V41H511V47Z"/><path d="M155 208V185Q155 181 155 176Q156 172 156 169Q156 166 156 165H156L144 208H129L117 165H116Q116 166 117 169Q117 172 118 176Q118 181 118 185V208H99V145H128L138 181H138L148 145H175V208ZM260 176Q260 192 251 201Q242 209 226 209Q210 209 201 201Q192 192 192 176Q192 160 201 152Q210 144 226 144Q242 144 251 152Q260 160 260 176ZM213 173V179Q213 186 216 190Q220 194 226 194Q232 194 236 190Q239 186 239 179V173Q239 167 236 163Q232 159 226 159Q220 159 216 163Q213 167 213 173ZM332 208V185Q332 181 333 176Q333 172 334 169Q334 166 334 165H334L322 208H306L294 165H294Q294 166 294 169Q295 172 295 176Q296 181 296 185V208H277V145H306L315 181H316L325 145H353V208ZM363 145H418V160H383V169H413V183H383V193H418V208H363ZM473 208 446 177V208H427V145H445L472 176V145H490V208ZM538 161V208H518V161H497V145H559V161ZM621 163V164H602V164Q602 161 600 159Q598 157 594 157Q590 157 588 159Q586 160 586 162Q586 164 588 165Q591 166 598 168Q606 169 610 171Q615 173 619 176Q623 180 623 187Q623 198 615 204Q608 209 595 209Q580 209 572 204Q564 199 564 187H583Q583 191 585 193Q588 195 593 195Q597 195 600 194Q602 193 602 190Q602 188 599 187Q596 186 590 184Q582 183 577 181Q572 179 568 175Q565 171 565 164Q565 153 573 148Q581 144 593 144Q605 144 613 148Q621 153 621 163Z"/></g>
-<g id="headphones"><path fill="none" stroke="#111" stroke-width="15" d="M185 176V151C185 115 267 115 267 151V176"/><path fill="none" stroke="#fff" stroke-width="10" d="M185 176V151C185 115 267 115 267 151V176"/><rect x="176" y="157" width="18" height="38" rx="9" fill="url(#gz-cup)" stroke="#111" stroke-width="2.5"/><rect x="185" y="164" width="5" height="24" rx="2.5" fill="#111"/><rect x="258" y="157" width="18" height="38" rx="9" fill="url(#gz-cup)" stroke="#111" stroke-width="2.5"/><rect x="262" y="164" width="5" height="24" rx="2.5" fill="#111"/></g>
-<g id="tagline"><rect x="143" y="221" width="434" height="38" rx="19" fill="#111"/><g fill="#fff" font-size="22"><text x="167" y="248">Threads Radar</text><text x="370" y="248">Cultural Fluency</text></g><path fill="#FF4D94" d="M 348 229 C 349 238 350 239 359 240 350 241 349 242 348 251 347 242 346 241 337 240 346 239 347 238 348 229 Z"/></g>
-<g id="phone"><g transform="translate(300 306) rotate(-7)"><rect x="-6" y="-6" width="150" height="290" rx="28" fill="#fff"/><rect width="138" height="278" rx="23" fill="#111"/><rect x="7" y="7" width="124" height="264" rx="17" fill="url(#gz-scr)"/><rect x="47" y="13" width="44" height="11" rx="5.5" fill="#111"/>
+<g id="kicker"><text x="360" y="40" text-anchor="middle" font-family="'DM Sans','Outfit','Noto Sans TC',sans-serif" font-size="17" font-weight="800" letter-spacing="0.18em" fill="#111111" style="font-weight:800">COACH TW RT&amp;D</text></g>
+<g id="title" transform="translate(21.600 22) scale(0.94)" fill="#111"><path d="M276 64H257Q257 60 254 57Q250 55 245 55Q238 55 234 59Q231 62 231 69V75Q231 82 234 86Q238 90 245 90Q250 90 254 88Q257 85 257 82H243V69H276V104H266L264 98Q255 105 241 105Q226 105 218 97Q210 89 210 72Q210 56 219 48Q228 40 244 40Q253 40 261 42Q268 45 272 50Q276 56 276 64ZM287 41H342V56H307V65H337V79H307V89H342V104H287ZM397 104 370 73V104H352V41H369L396 72V41H414V104ZM481 89H512V104H450V98L480 56H452V41H511V47Z"/><path d="M155 208V185Q155 181 155 176Q156 172 156 169Q156 166 156 165H156L144 208H129L117 165H116Q116 166 117 169Q117 172 118 176Q118 181 118 185V208H99V145H128L138 181H138L148 145H175V208ZM260 176Q260 192 251 201Q242 209 226 209Q210 209 201 201Q192 192 192 176Q192 160 201 152Q210 144 226 144Q242 144 251 152Q260 160 260 176ZM213 173V179Q213 186 216 190Q220 194 226 194Q232 194 236 190Q239 186 239 179V173Q239 167 236 163Q232 159 226 159Q220 159 216 163Q213 167 213 173ZM332 208V185Q332 181 333 176Q333 172 334 169Q334 166 334 165H334L322 208H306L294 165H294Q294 166 294 169Q295 172 295 176Q296 181 296 185V208H277V145H306L315 181H316L325 145H353V208ZM363 145H418V160H383V169H413V183H383V193H418V208H363ZM473 208 446 177V208H427V145H445L472 176V145H490V208ZM538 161V208H518V161H497V145H559V161ZM621 163V164H602V164Q602 161 600 159Q598 157 594 157Q590 157 588 159Q586 160 586 162Q586 164 588 165Q591 166 598 168Q606 169 610 171Q615 173 619 176Q623 180 623 187Q623 198 615 204Q608 209 595 209Q580 209 572 204Q564 199 564 187H583Q583 191 585 193Q588 195 593 195Q597 195 600 194Q602 193 602 190Q602 188 599 187Q596 186 590 184Q582 183 577 181Q572 179 568 175Q565 171 565 164Q565 153 573 148Q581 144 593 144Q605 144 613 148Q621 153 621 163Z"/></g>
+<g id="headphones" transform="translate(21.600 22) scale(0.94)"><path fill="none" stroke="#111" stroke-width="15" d="M185 176V151C185 115 267 115 267 151V176"/><path fill="none" stroke="#fff" stroke-width="10" d="M185 176V151C185 115 267 115 267 151V176"/><rect x="176" y="157" width="18" height="38" rx="9" fill="url(#gz-cup)" stroke="#111" stroke-width="2.5"/><rect x="185" y="164" width="5" height="24" rx="2.5" fill="#111"/><rect x="258" y="157" width="18" height="38" rx="9" fill="url(#gz-cup)" stroke="#111" stroke-width="2.5"/><rect x="262" y="164" width="5" height="24" rx="2.5" fill="#111"/></g>
+<g id="tagline" transform="translate(0 10)"><rect x="143" y="221" width="434" height="38" rx="19" fill="#111"/><g fill="#fff" font-size="22"><text x="167" y="248">Threads Radar</text><text x="370" y="248">Cultural Fluency</text></g><path fill="#FF4D94" d="M 348 229 C 349 238 350 239 359 240 350 241 349 242 348 251 347 242 346 241 337 240 346 239 347 238 348 229 Z"/></g>
+<g id="phone"><g transform="translate(300 314) rotate(-7)"><rect x="-6" y="-6" width="150" height="290" rx="28" fill="#fff"/><rect width="138" height="278" rx="23" fill="#111"/><rect x="7" y="7" width="124" height="264" rx="17" fill="url(#gz-scr)"/><rect x="47" y="13" width="44" height="11" rx="5.5" fill="#111"/>
 <path fill="#fff" d="M26 34H88a10 10 0 0 1 10 10V66a10 10 0 0 1-10 10H40L27 87V76H26A10 10 0 0 1 16 66V44A10 10 0 0 1 26 34Z"/><path fill="#111" d="M48 94H114a10 10 0 0 1 10 10V126a10 10 0 0 1-10 10V147L101 136H48A10 10 0 0 1 38 126V104A10 10 0 0 1 48 94Z"/>
 <g font-size="26"><text x="23" y="64" fill="#111">ㄒㄕ？</text><text x="45" y="124" fill="#FFD200">香水！</text></g></g></g>
 <g id="heart"><g transform="translate(652 66) rotate(12)"><path fill="#FF4D94" stroke="#fff" stroke-width="14" stroke-linejoin="round" paint-order="stroke" d="M0 30C-40 2-44-30-21-37-9-40-2-32 0-25 2-32 9-40 21-37 44-30 40 2 0 30Z"/><path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" d="M-21-25q-8 7-3 17"/></g></g>
@@ -2146,13 +2154,6 @@
           <div>
             Follow the Official Little Blanket Threads Account (@fangyi_0923)
             <span class="ext-link-sub">threads.com/@fangyi_0923 · Daily photo log from Day 1 to Day 1,000+</span>
-          </div>
-          <span class="ext-arrow">↗</span>
-        </a>
-        <a class="ext-link" href="https://news.tvbs.com.tw/life/4064685" target="_blank" rel="noopener">
-          <div>
-            TVBS News: Blanket Survives 1,000 Days, @threads Replies in Chinese
-            <span class="ext-link-sub">news.tvbs.com.tw · Photos &amp; official comment recap (ZH)</span>
           </div>
           <span class="ext-arrow">↗</span>
         </a>
@@ -2467,28 +2468,6 @@
         </figure>
       </div>
 
-      <div class="look-notes">
-        <div class="info-card">
-          <div class="info-kicker">📍 TAIPEI HUASHAN &amp; SONGSHAN · FROM DEC 18</div>
-          <h3 class="info-title">Chiikawa Clinic Pop-Up + Major Anime Exhibitions</h3>
-          <p class="info-body">Chiikawa Clinic (Dec 18–Jan 10, free entry at Huashan) is trending for its doctor-coat plushies &amp; medicine-bag merch; nearby exhibitions include <em>The Apothecary Diaries</em> (Dec 19), <em>Dandadan</em> (Dec 25), and <em>Haikyu!!</em> 10th Anniversary at Songshan (Dec 25).</p>
-        </div>
-        <div class="info-card">
-          <div class="info-kicker">📍 TAIPEI XINYI · DEC 15–JAN 10</div>
-          <h3 class="info-title">Taiwan's First 《Empresses in the Palace》 Pop-Up + 80 Xinyi Light Spots</h3>
-          <p class="info-body">Shin Kong Mitsukoshi Xinyi A8 3F hosts Taiwan's first-ever <em>Empresses in the Palace</em> (甄嬛傳) pop-up—tapping into Taiwan's iconic year-end rewatch meme—right next to Xinyi's 17 department-store Christmas trees (lit through Jan 3).</p>
-        </div>
-        <div class="info-card">
-          <div class="info-kicker">📍 TAICHUNG &amp; TAINAN · FROM DEC 14</div>
-          <h3 class="info-title">Taichung Waterfront Lights &amp; Tainan Longci Light Festival</h3>
-          <p class="info-body">Taichung's Luchuan &amp; Liuchuan canals light up nightly through Jan 3 (plus Pokémon 30th Anniversary pop-up at Chungyo); Tainan's Longci Light Festival (Dec 19–Feb 14) is southern Taiwan's most romantic night-walk art trail.</p>
-        </div>
-        <div class="info-card">
-          <div class="info-kicker">📍 KAOHSIUNG · FROM DEC 18</div>
-          <h3 class="info-title">Mundo Pixar Experience + 9-Night Free Christmas Music Week</h3>
-          <p class="info-body"><em>Mundo Pixar</em> opens Dec 18 by Kaohsiung Exhibition Center; Kaohsiung Central Park hosts 9 straight nights of free live music (Dec 19–27) featuring Amazing Show, Fire EX., Cosmos People, and Gummy B.</p>
-        </div>
-      </div>
 
       <div class="link-stack">
         <a class="ext-link" href="https://supertaste.tvbs.com.tw/travel/363015" target="_blank" rel="noopener">
@@ -2530,7 +2509,7 @@
 
       <div class="city-stack">
         <div class="city-card">
-          <div class="city-thumb"><img src="../img/nye_taipei101.jpg" alt="Taipei 101 New Year fireworks" loading="lazy" /></div>
+          <div class="city-thumb"><img src="../img/nye_taipei_alin.jpg" alt="A-Lin, Taipei 2027 NYE headliner" loading="lazy" /></div>
           <div>
             <span class="city-pill ">TAIPEI · EXCLUSIVE HEADLINERS</span>
             <h3 class="info-title">A-Lin's Only NYE Show + Crowd Lu's 50-Min Set</h3>
@@ -2538,7 +2517,7 @@
           </div>
         </div>
         <div class="city-card">
-          <div class="city-thumb"><img src="../img/nye_taitung_kv.jpg" alt="2027 Taitung NYE "Go Traveling East" official key visual" loading="lazy" /></div>
+          <div class="city-thumb"><img src="../img/nye_taitung_lineup.jpg" alt="Accusefive, 2027 Taitung NYE lineup" loading="lazy" /></div>
           <div>
             <span class="city-pill pink">TAITUNG · THREADS' #1 FREE MUSIC FESTIVAL</span>
             <h3 class="info-title">Full-Band 40+ Min Sets + Accusefive + SJ Kyuhyun</h3>
@@ -2574,13 +2553,6 @@
           <div>
             2027 Taiwan NYE Lineups, Fireworks &amp; Livestream Guide
             <span class="ext-link-sub">yololab.net · Island-wide schedule at a glance (ZH)</span>
-          </div>
-          <span class="ext-arrow">↗</span>
-        </a>
-        <a class="ext-link" href="https://www.cool-style.com.tw/wd2/archives/1371214-2027-%E5%85%A8%E5%8F%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E6%9C%83%E6%87%B6%E4%BA%BA%E5%8C%85%EF%BC%81%E5%8F%B0%E5%8C%97%E9%9B%86%E7%B5%90-a-lin%E3%80%81yena%E3%80%81%E5%AD%AB%E7%9B%9B%E5%B8%8C" target="_blank" rel="noopener">
-          <div>
-            COOL-STYLE: Complete 2027 NYE Concert Lineup Comparison
-            <span class="ext-link-sub">cool-style.com.tw · Taipei, Taichung, Tainan, Kaohsiung &amp; Taitung</span>
           </div>
           <span class="ext-arrow">↗</span>
         </a>
@@ -2623,7 +2595,7 @@
       <div class="concert-group-title">🎤 December 2026 Live Shows</div>
       <div class="poster-grid four">
         <div class="poster-card">
-          <div class="poster-frame fit"><img src="../img/mando_hebe.jpg" class="pos-left" alt="Hebe Tien "Where to Go" Taipei Arena concert visual" loading="lazy" /><span class="date-badge">12/12–20</span></div>
+          <div class="poster-frame"><img src="../img/mando_hebe.jpg" alt="Hebe Tien "Where to Go" Taipei Arena concert visual" loading="lazy" /><span class="date-badge">12/12–20</span></div>
           <div class="poster-cap">Hebe Tien (田馥甄)</div>
         </div>
         <div class="poster-card">
@@ -2654,13 +2626,6 @@
       </div>
 
       <div class="link-stack">
-        <a class="ext-link" href="https://www.marieclaire.com.tw/entertainment/music/97190" target="_blank" rel="noopener">
-          <div>
-            Marie Claire: Jolin Tsai Taipei Dome 6-Night Ticket Guide
-            <span class="ext-link-sub">marieclaire.com.tw · Pre-Lunar New Year's hottest concert topic</span>
-          </div>
-          <span class="ext-arrow">↗</span>
-        </a>
         <a class="ext-link" href="https://www.nownews.com/news/6898869" target="_blank" rel="noopener">
           <div>
             NOWnews: December 2026 Taiwan Concert Calendar
@@ -2703,7 +2668,7 @@
           <div class="poster-cap">BOYNEXTDOOR｜Jan 8–10 Linkou</div>
         </div>
         <div class="poster-card">
-          <div class="poster-frame fit"><img src="../img/kpop_jxj_dreaming.jpg" class="pos-right" alt="SEVENTEEN Jeonghan × Joshua "Journey into Dreaming" Taipei poster" loading="lazy" /><span class="date-badge pink">1/9–10</span></div>
+          <div class="poster-frame"><img src="../img/kpop_jxj_dreaming.jpg" alt="SEVENTEEN Jeonghan × Joshua "Journey into Dreaming" Taipei poster" loading="lazy" /><span class="date-badge pink">1/9–10</span></div>
           <div class="poster-cap">SEVENTEEN Jeonghan × Joshua｜Jan 9–10 Taipei Arena</div>
         </div>
         <div class="poster-card">
