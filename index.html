@@ -1429,8 +1429,199 @@
       color: #fff;
       box-shadow: 0 1px 4px rgba(0, 0, 0, 0.16);
     }
-  </style>
+  
+  /* ===== 1.0 upgrade: magazine topics 07–10 (Pop-Zine styling) ===== */
+  .lookbook { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 12px; margin: 0 0 22px; }
+  .lookbook figure { margin: 0; }
+  .lookbook .lb-pill { margin: 0 0 8px 2px; }
+  .poster-frame { position: relative; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: #fff; box-shadow: 0 6px 16px rgba(45, 34, 24, 0.08); }
+  .poster-frame img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+  .poster-frame.fit img { aspect-ratio: auto; height: auto; object-fit: contain; }
+  .poster-frame img.pos-left { object-position: left center; }
+  .poster-frame img.pos-right { object-position: 80% center; }
+  .poster-frame .date-badge { position: absolute; left: 8px; bottom: 8px; }
+  .lookbook .lb-title { margin-top: 9px; font-size: 16.5px; font-weight: 900; line-height: 1.38; color: var(--ink); }
+  .lookbook .lb-sub { margin-top: 3px; font-size: 13.5px; line-height: 1.45; color: var(--ink-3); font-weight: 600; }
+  .city-pill {
+    display: inline-block; padding: 4px 11px 5px; border-radius: var(--radius-pill);
+    background: var(--ink); color: #FFFDF8; font-size: 13px; font-weight: 800; letter-spacing: 0.02em; line-height: 1.3;
+    margin-bottom: 8px; box-shadow: 0 2px 6px rgba(30, 24, 20, 0.12);
+  }
+  .city-pill.pink { background: #E0407F; color: #fff; }
+  .city-pill.terra { background: #C2542F; color: #fff; }
+  .city-pill.marigold { background: #FFD84D; color: #1A1715; }
+  .date-badge {
+    display: inline-block; padding: 4px 10px 5px; border-radius: var(--radius-pill);
+    background: #FFD84D; color: #1A1715; font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 800; line-height: 1.3;
+    box-shadow: 0 2px 6px rgba(30, 24, 20, 0.16);
+  }
+  .date-badge.pink { background: #E0407F; color: #fff; }
+  .look-notes { display: flex; flex-direction: column; gap: 10px; margin: 0 0 22px; }
+  .look-notes .info-card { padding: 14px 16px; }
+  .look-notes .info-title { font-size: 18.5px; }
+  .look-notes .info-body { font-size: 15.5px; }
+  .v3-hero-photo { margin: 0 0 22px; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: #fff; box-shadow: 0 6px 18px rgba(45, 34, 24, 0.07); }
+  .v3-hero-photo img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 40%; }
+  .v3-hero-photo figcaption, .v3-cap { padding: 10px 13px; font-size: 13.5px; line-height: 1.5; color: var(--ink-3); font-weight: 600; background: var(--card-soft); border-top: 1px solid var(--line); }
+  .v3-cap { margin: -10px 0 22px; padding: 0 2px; background: transparent; border-top: 0; }
+  .city-stack { display: flex; flex-direction: column; gap: 12px; margin: 0 0 22px; }
+  .city-card {
+    display: grid; grid-template-columns: 108px 1fr; gap: 13px; align-items: start;
+    padding: 12px; background: var(--paper); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow-sm);
+  }
+  .city-card.stack { grid-template-columns: 1fr; }
+  .city-thumb { position: relative; border-radius: 13px; overflow: hidden; }
+  .city-thumb img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+  .city-card .info-title { font-size: 18.5px; }
+  .city-card .info-body { font-size: 15.5px; }
+  .city-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 12px; }
+  .city-duo figure { margin: 0; }
+  .city-duo img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 13px; }
+  .city-duo figcaption { margin-top: 6px; font-size: 13.5px; line-height: 1.4; color: var(--ink-3); font-weight: 700; }
+  .feature-split {
+    display: grid; grid-template-columns: 116px 1fr; gap: 14px; align-items: start;
+    padding: 12px; margin: 0 0 22px; background: var(--paper); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow-sm);
+  }
+  .feature-split img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 30% center; border-radius: 13px; }
+  .feature-split .concert-date { display: inline-block; font-size: 20px; line-height: 1.2; margin: 4px 0 6px; }
+  .poster-grid.four { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 12px; margin: 0 0 22px; }
+  .poster-grid.four .poster-card { border-radius: 16px; overflow: visible; border: 0; background: transparent; box-shadow: none; }
+  .poster-grid.four .poster-card img { aspect-ratio: auto; }
+  .poster-grid.four .poster-cap { padding: 8px 2px 0; font-size: 14.5px; font-weight: 700; text-align: left; background: transparent; color: var(--ink); line-height: 1.42; }
+
+  /* ===== 1.0 upgrade: ambient object motion on default cover ===== */
+  .kv-motion { display: none; }
+  .kv-motion .kv-base, .kv-motion .kv-obj { position: absolute; display: block; }
+  .kv-motion .kv-base { inset: 0; width: 100%; height: 100%; }
+  .kv-motion .kv-obj { height: auto; transform-origin: 50% 60%; will-change: transform; }
+  html.kv-live .kv-motion { display: block; position: absolute; inset: 0; z-index: 1; }
+  html.kv-live .cover-kv-slot .cover-bg { opacity: 0; }
+  html.kv-live .kv-motion .kv-base { animation: kvBreathe 9s ease-in-out infinite alternate; transform-origin: 50% 50%; }
+  html.kv-live .kv-hp { animation: kvBob 5.2s ease-in-out infinite; }
+  html.kv-live .kv-hd { animation: kvSway 4.6s ease-in-out infinite; }
+  html.kv-live .kv-hpk { animation: kvBeat 2.8s ease-in-out infinite; }
+  html.kv-live .kv-b1 { animation: kvBang 2.6s ease-in-out infinite; }
+  html.kv-live .kv-b2 { animation: kvBang 2.6s ease-in-out infinite 0.18s; }
+  html.kv-live .kv-b3 { animation: kvBang 2.6s ease-in-out infinite 0.36s; }
+  html.kv-live .kv-s1 { animation: kvTwinkle 3.1s ease-in-out infinite; }
+  html.kv-live .kv-s2 { animation: kvTwinkle 3.1s ease-in-out infinite 1.2s; }
+  @keyframes kvBreathe { from { transform: scale(1); } to { transform: scale(1.018); } }
+  @keyframes kvBob { 0%,100% { transform: translateY(0) rotate(-1.2deg); } 50% { transform: translateY(-2.6%) rotate(1.6deg); } }
+  @keyframes kvSway { 0%,100% { transform: rotate(-6deg) translateY(0); } 50% { transform: rotate(7deg) translateY(-6%); } }
+  @keyframes kvBeat { 0%,100% { transform: scale(1); } 14% { transform: scale(1.09); } 28% { transform: scale(1); } 42% { transform: scale(1.06); } 56% { transform: scale(1); } }
+  @keyframes kvBang { 0%,100% { transform: scale(1) rotate(0deg); opacity: 1; } 50% { transform: scale(1.14) rotate(-4deg); opacity: 0.82; } }
+  @keyframes kvTwinkle { 0%,100% { transform: scale(1) rotate(0deg); opacity: 1; } 50% { transform: scale(0.72) rotate(18deg); opacity: 0.55; } }
+
+  /* ===== 1.0 upgrade: color palettes (?theme=) ===== */
+  html[data-theme="butter-pop"] {
+    --bg-outer: #FFF3C4; --paper: #FFFBEA; --card: #FFFFFF; --card-soft: #FFF6D6;
+    --ink: #221A12; --ink-2: #4A3D2E; --ink-3: #75644C;
+    --accent: #D6266F; --accent-soft: #FDE4EF; --saddle: #8A5A00; --gold: #E0A100; --gold-soft: #FFF0B3;
+    --sage: #3B6B4A; --sage-soft: #E6F2E4; --cobalt: #2A5688; --cobalt-soft: #E4EEF9; --plum: #8A3470; --plum-soft: #F8E6F1;
+    --line: rgba(60, 44, 10, 0.11); --line-strong: rgba(60, 44, 10, 0.2);
+  }
+  html[data-theme="matcha-peach"] {
+    --bg-outer: #EEF3DF; --paper: #FBFCF3; --card: #FFFFFF; --card-soft: #F1F5E4;
+    --ink: #1D211A; --ink-2: #414A3B; --ink-3: #66705E;
+    --accent: #BE4A2C; --accent-soft: #FDE9E0; --saddle: #5E7340; --gold: #C9A24A; --gold-soft: #F6EFD6;
+    --sage: #4C7A3C; --sage-soft: #E4F0DC; --cobalt: #2F5C7A; --cobalt-soft: #E3EEF4; --plum: #7A4A6A; --plum-soft: #F3E8F0;
+    --line: rgba(40, 56, 30, 0.11); --line-strong: rgba(40, 56, 30, 0.2);
+  }
+  html[data-theme="sky-candy"] {
+    --bg-outer: #E6F1FB; --paper: #F8FBFE; --card: #FFFFFF; --card-soft: #EDF5FC;
+    --ink: #17202B; --ink-2: #3B4858; --ink-3: #60707F;
+    --accent: #D93A7E; --accent-soft: #FCE4EF; --saddle: #2F6294; --gold: #D9A62E; --gold-soft: #FBF1D4;
+    --sage: #2F7A68; --sage-soft: #E0F1EC; --cobalt: #2563A6; --cobalt-soft: #E1EDF9; --plum: #6A4A9A; --plum-soft: #EEE8F8;
+    --line: rgba(20, 44, 74, 0.11); --line-strong: rgba(20, 44, 74, 0.2);
+  }
+  html[data-theme="berry-latte"] {
+    --bg-outer: #F4E9E4; --paper: #FDF8F5; --card: #FFFFFF; --card-soft: #F7EEE9;
+    --ink: #241A1C; --ink-2: #4C3C3F; --ink-3: #776568;
+    --accent: #A8325E; --accent-soft: #F8E3EB; --saddle: #7A4E3C; --gold: #B98A4E; --gold-soft: #F5EADA;
+    --sage: #4A6B55; --sage-soft: #E6EFE8; --cobalt: #3C5480; --cobalt-soft: #E7EBF4; --plum: #7B3560; --plum-soft: #F4E6EF;
+    --line: rgba(60, 30, 38, 0.11); --line-strong: rgba(60, 30, 38, 0.2);
+  }
+  html[data-theme] body {
+    background:
+      radial-gradient(circle at 15% 10%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 38%),
+      radial-gradient(circle at 85% 90%, color-mix(in srgb, var(--gold) 12%, transparent), transparent 38%),
+      var(--bg-outer);
+  }
+  html[data-theme] .topbar { background: color-mix(in srgb, var(--paper) 94%, transparent); }
+  html[data-theme] .photo-cap, html[data-theme] .poster-cap { background: var(--card-soft); }
+  html[data-theme] .info-card.highlight-coach { background: linear-gradient(135deg, var(--gold-soft) 0%, var(--accent-soft) 100%); }
+  html[data-theme] .closing { background: linear-gradient(135deg, var(--card) 0%, var(--card-soft) 100%); }
+
+  /* ===== 1.0 upgrade: Pop-Zine vector sticker hero (?hero=sticker) ===== */
+  .sticker-hero { display: none; }
+  html[data-hero="sticker"] .sticker-hero { display: block; position: absolute; inset: 0; z-index: 3; overflow: hidden; background: #FFD84D; container-type: inline-size; }
+  html[data-hero="sticker"] .cover-kv-slot .cover-bg,
+  html[data-hero="sticker"] .kv-motion,
+  html[data-hero="sticker"] .cover-overlay-text { display: none !important; }
+  .sh-bg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .sh-title {
+    position: absolute; left: 12%; right: 12%; top: 7%; bottom: 17%;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+    font-family: 'Outfit', 'DM Sans', sans-serif; color: #111;
+  }
+  .sh-kicker { font-family: 'DM Sans', sans-serif; font-weight: 800; letter-spacing: 0.16em; font-size: 2.5cqw; margin-bottom: 1.2cqw; color: #1A1715; }
+  .sh-line {
+    display: block; font-weight: 900; font-size: 12.2cqw; line-height: 1.04; letter-spacing: 0.01em;
+    color: #111; -webkit-text-stroke: 0.25cqw #111;
+    text-shadow: 0.55cqw 0.55cqw 0 #FFFFFF, 0.8cqw 0.8cqw 0 rgba(255, 77, 141, 0.55);
+  }
+  .sh-o { position: relative; display: inline-block; }
+  .sh-phones { position: absolute; left: 50%; top: 50%; width: 92%; height: auto; transform: translate(-50%, -50%) rotate(-8deg); filter: drop-shadow(0.3cqw 0.4cqw 0 rgba(17,17,17,0.25)); }
+  .sh-sub {
+    margin-top: 3cqw; display: inline-block; padding: 0.9cqw 3.2cqw 1.1cqw; border-radius: 999px;
+    background: #111; color: #FFF7D6; font-family: 'Noto Sans TC', sans-serif; font-weight: 900; font-size: 3.7cqw; letter-spacing: 0.06em; white-space: nowrap;
+    box-shadow: 0.4cqw 0.4cqw 0 #FF4D8D;
+  }
+  .sh-sticker { position: absolute; will-change: transform; filter: drop-shadow(0 1.2cqw 1.4cqw rgba(60, 30, 10, 0.22)); }
+  .sh-sticker svg { display: block; width: 100%; height: auto; }
+  .sh-phone { left: 1.2%; bottom: 11.5%; width: 12.5%; transform: rotate(-12deg); }
+  .sh-phone .sh-bubble { position: absolute; width: 46%; right: -30%; top: -8%; }
+  .sh-heart { right: 3%; bottom: 12%; width: 12.5%; transform: rotate(10deg); }
+  .sh-spark { width: 6.5%; }
+  .sh-spark-1 { left: 26.5%; top: 15%; width: 4.4%; }
+  .sh-spark-2 { right: 7%; top: 9%; width: 5%; }
+  .sh-spark-3 { right: 17.5%; bottom: 12.5%; width: 4.2%; }
+  .sh-spark-4 { left: 6%; top: 12%; width: 5.4%; }
+  html[data-hero="sticker"] .sh-phone { animation: shFloatPhone 4.8s ease-in-out infinite; }
+  html[data-hero="sticker"] .sh-phone .sh-bubble-a { animation: shBubble 3.2s ease-in-out infinite; transform-origin: 10% 100%; }
+  html[data-hero="sticker"] .sh-heart { animation: shHeart 2.6s ease-in-out infinite; }
+  html[data-hero="sticker"] .sh-spark-1 { animation: shSpark 2.8s ease-in-out infinite; }
+  html[data-hero="sticker"] .sh-spark-2 { animation: shSpark 3.3s ease-in-out infinite 0.6s; }
+  html[data-hero="sticker"] .sh-spark-3 { animation: shSpark 2.5s ease-in-out infinite 1.1s; }
+  html[data-hero="sticker"] .sh-spark-4 { animation: shSpark 3.6s ease-in-out infinite 0.3s; }
+  html[data-hero="sticker"] .sh-phones { animation: shPhones 5.4s ease-in-out infinite; }
+  @keyframes shFloatPhone { 0%,100% { transform: rotate(-12deg) translateY(0); } 50% { transform: rotate(-8deg) translateY(-5%); } }
+  @keyframes shBubble { 0%,100% { transform: scale(1) rotate(0deg); } 50% { transform: scale(1.12) rotate(6deg); } }
+  @keyframes shHeart { 0%,100% { transform: rotate(10deg) scale(1); } 15% { transform: rotate(10deg) scale(1.12); } 30% { transform: rotate(10deg) scale(1); } 45% { transform: rotate(12deg) scale(1.07); } 60% { transform: rotate(10deg) scale(1); } }
+  @keyframes shSpark { 0%,100% { transform: scale(1) rotate(0deg); opacity: 1; } 50% { transform: scale(0.6) rotate(30deg); opacity: 0.55; } }
+  @keyframes shPhones { 0%,100% { transform: translate(-50%, -50%) rotate(-8deg); } 50% { transform: translate(-50%, -55%) rotate(-3deg); } }
+
+  @media (prefers-reduced-motion: reduce) {
+    .kv-motion *, .kv-motion, .sh-sticker, .sh-sticker *, .sh-phones { animation: none !important; }
+  }
+</style>
 <script>if(new URLSearchParams(location.search).get('lang')==='en'){location.replace('/en/'+location.hash);}</script>
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Gen Z Moments · Coach TW RT&amp;D" />
+<meta property="og:url" content="https://genz-moments.vercel.app/" />
+<meta property="og:title" content="Gen Z Moments 2026.DEC｜海巡脆話題" />
+<meta property="og:description" content="10 個台灣年輕人正在聊的社群焦點｜Coach TW RT&D" />
+<meta property="og:image" content="https://genz-moments.vercel.app/img/og_cover_2026dec.jpg" />
+<meta property="og:image:secure_url" content="https://genz-moments.vercel.app/img/og_cover_2026dec.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Gen Z Moments 2026.DEC key visual" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Gen Z Moments 2026.DEC｜海巡脆話題" />
+<meta name="twitter:description" content="10 個台灣年輕人正在聊的社群焦點｜Coach TW RT&D" />
+<meta name="twitter:image" content="https://genz-moments.vercel.app/img/og_cover_2026dec.jpg" />
+<script>(function(){try{var p=new URLSearchParams(location.search);var t=p.get('theme');if(['butter-pop','matcha-peach','sky-candy','berry-latte'].indexOf(t)>-1){document.documentElement.setAttribute('data-theme',t);}if(p.get('hero')==='sticker'){document.documentElement.setAttribute('data-hero','sticker');}}catch(e){}})();</script>
 </head>
 <body>
 
@@ -1471,6 +1662,85 @@
       <!-- 主視覺雜誌封面（標題直接壓在主視覺上，保持畫面明亮通透） -->
       <div class="cover-kv-slot">
         <img class="cover-bg" src="cover_bg.png" alt="Gen Z Moments 海巡脆話題 2026.DEC 主視覺" />
+        <div class="kv-motion" aria-hidden="true">
+          <img class="kv-base" src="img/hero/cover_layers_bg.webp" alt="" decoding="async" />
+          <img class="kv-obj kv-hd" src="img/hero/heart_doodle.webp" alt="" decoding="async" style="left:75.778%;top:6.695%;width:5.443%" />
+          <img class="kv-obj kv-hp" src="img/hero/headphones.webp" alt="" decoding="async" style="left:79.665%;top:0.850%;width:19.378%" />
+          <img class="kv-obj kv-b1" src="img/hero/bang1.webp" alt="" decoding="async" style="left:14.294%;top:19.341%;width:1.974%" />
+          <img class="kv-obj kv-b2" src="img/hero/bang2.webp" alt="" decoding="async" style="left:16.029%;top:20.085%;width:3.828%" />
+          <img class="kv-obj kv-b3" src="img/hero/bang3.webp" alt="" decoding="async" style="left:17.285%;top:25.080%;width:4.246%" />
+          <img class="kv-obj kv-s1" src="img/hero/spark1.webp" alt="" decoding="async" style="left:89.892%;top:39.851%;width:3.529%" />
+          <img class="kv-obj kv-s2" src="img/hero/spark2.webp" alt="" decoding="async" style="left:87.500%;top:44.102%;width:3.469%" />
+          <img class="kv-obj kv-hpk" src="img/hero/heart_pink.webp" alt="" decoding="async" style="left:90.431%;top:82.040%;width:8.313%" />
+        </div>
+        <div class="sticker-hero" aria-hidden="true">
+          <svg class="sh-bg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="shDots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="3.4" fill="#111" fill-opacity="0.16"/></pattern>
+              <pattern id="shDotsPink" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="3" fill="#fff" fill-opacity="0.45"/></pattern>
+              <clipPath id="shClip"><rect width="1600" height="900"/></clipPath>
+            </defs>
+            <g clip-path="url(#shClip)">
+              <rect width="1600" height="900" fill="#FFD84D"/>
+              <rect width="1600" height="900" fill="url(#shDots)"/>
+              <!-- pink torn paper corners -->
+              <path d="M0 0 H330 L308 60 L340 104 L300 150 L328 206 L282 236 L312 300 L260 318 L286 392 L230 380 L210 470 L164 420 L150 520 L104 470 L84 570 L42 520 L28 640 L0 600 Z" fill="#FF4D8D"/>
+              <path d="M0 0 H330 L308 60 L340 104 L300 150 L328 206 L282 236 L312 300 L260 318 L286 392 L230 380 L210 470 L164 420 L150 520 L104 470 L84 570 L42 520 L28 640 L0 600 Z" fill="url(#shDotsPink)" opacity="0.5"/>
+                            <path d="M1180 900 L1230 820 L1290 846 L1330 760 L1400 790 L1450 700 L1520 730 L1560 640 L1600 660 V900 Z" fill="#FF4D8D"/>
+              <path d="M1180 900 L1230 820 L1290 846 L1330 760 L1400 790 L1450 700 L1520 730 L1560 640 L1600 660 V900 Z" fill="url(#shDotsPink)" opacity="0.45"/>
+              <!-- halftone bursts -->
+              <circle cx="300" cy="120" r="150" fill="url(#shDots)" opacity="0.9"/>
+              <circle cx="1340" cy="760" r="170" fill="url(#shDots)" opacity="0.7"/>
+              <!-- NYC skyline silhouettes -->
+              <g fill="#1A1715" opacity="0.88">
+                <rect x="0" y="690" width="70" height="120"/><rect x="76" y="640" width="54" height="170"/><rect x="136" y="700" width="60" height="110"/>
+                <rect x="150" y="560" width="46" height="150"/><rect x="166" y="520" width="14" height="44"/><rect x="171" y="486" width="4" height="36"/>
+                <rect x="204" y="660" width="50" height="150"/><rect x="262" y="610" width="40" height="200"/><rect x="310" y="716" width="56" height="94"/>
+                <rect x="1240" y="700" width="60" height="110"/><rect x="1306" y="640" width="46" height="170"/><rect x="1358" y="590" width="58" height="220"/><rect x="1380" y="556" width="12" height="36"/>
+                <rect x="1422" y="676" width="50" height="134"/><rect x="1478" y="620" width="44" height="190"/><rect x="1528" y="690" width="72" height="120"/>
+              </g>
+              <g fill="#FFD84D" opacity="0.9">
+                <rect x="160" y="580" width="6" height="10"/><rect x="180" y="580" width="6" height="10"/><rect x="160" y="604" width="6" height="10"/><rect x="180" y="604" width="6" height="10"/>
+                <rect x="1370" y="614" width="7" height="11"/><rect x="1394" y="614" width="7" height="11"/><rect x="1370" y="640" width="7" height="11"/><rect x="1394" y="640" width="7" height="11"/>
+              </g>
+              <!-- crosswalk stripes -->
+              <g transform="translate(0 806)">
+                <rect x="0" y="0" width="1600" height="94" fill="#1A1715"/>
+                <g fill="#FFFFFF">
+                  <polygon points="20,94 70,0 140,0 90,94"/><polygon points="190,94 240,0 310,0 260,94"/><polygon points="360,94 410,0 480,0 430,94"/><polygon points="530,94 580,0 650,0 600,94"/><polygon points="700,94 750,0 820,0 770,94"/><polygon points="870,94 920,0 990,0 940,94"/><polygon points="1040,94 1090,0 1160,0 1110,94"/><polygon points="1210,94 1260,0 1330,0 1280,94"/><polygon points="1380,94 1430,0 1500,0 1450,94"/><polygon points="1550,94 1600,0 1600,94"/>
+                </g>
+              </g>
+            </g>
+          </svg>
+          <div class="sh-title">
+            <span class="sh-kicker">COACH TW RT&amp;D · 2026.DEC</span>
+            <span class="sh-line">GEN Z</span>
+            <span class="sh-line">M<span class="sh-o">O<svg class="sh-phones" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><path d="M18 66 V56 a42 42 0 0 1 84 0 v10" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/><rect x="6" y="58" width="26" height="44" rx="12" fill="#FFFFFF" stroke="#1A1715" stroke-width="5"/><rect x="88" y="58" width="26" height="44" rx="12" fill="#FFFFFF" stroke="#1A1715" stroke-width="5"/></svg></span>MENTS</span>
+            <span class="sh-sub">海巡脆話題 ✦ 打造文化共鳴力</span>
+          </div>
+          <!-- floating stickers -->
+          <div class="sh-sticker sh-phone">
+            <svg viewBox="0 0 150 250" xmlns="http://www.w3.org/2000/svg">
+              <defs><linearGradient id="shPhoneGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB3D1"/><stop offset="0.55" stop-color="#FF7FB0"/><stop offset="1" stop-color="#B9A6FF"/></linearGradient></defs>
+              <rect x="6" y="6" width="138" height="238" rx="30" fill="#FFFFFF"/>
+              <rect x="14" y="14" width="122" height="222" rx="24" fill="#1A1715"/>
+              <rect x="20" y="20" width="110" height="210" rx="19" fill="url(#shPhoneGrad)"/>
+              <rect x="56" y="24" width="38" height="11" rx="5.5" fill="#1A1715"/>
+              <rect x="32" y="70" width="66" height="40" rx="16" fill="#FFFFFF"/>
+              <circle cx="50" cy="90" r="5" fill="#FF4D8D"/><circle cx="65" cy="90" r="5" fill="#FF4D8D"/><circle cx="80" cy="90" r="5" fill="#FF4D8D"/>
+              <rect x="56" y="124" width="62" height="38" rx="15" fill="#FFF4C2"/>
+              <path d="M70 143 l10 10 l18 -20" fill="none" stroke="#1A1715" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <svg class="sh-bubble sh-bubble-a" viewBox="0 0 80 64" xmlns="http://www.w3.org/2000/svg"><path d="M14 4 h52 a12 12 0 0 1 12 12 v24 a12 12 0 0 1 -12 12 H36 L20 62 l4 -10 h-10 A12 12 0 0 1 2 40 V16 A12 12 0 0 1 14 4 Z" fill="#FFFFFF" stroke="#1A1715" stroke-width="4"/><circle cx="26" cy="28" r="4.5" fill="#1A1715"/><circle cx="40" cy="28" r="4.5" fill="#1A1715"/><circle cx="54" cy="28" r="4.5" fill="#1A1715"/></svg>
+          </div>
+          <div class="sh-sticker sh-heart">
+            <svg viewBox="0 0 120 110" xmlns="http://www.w3.org/2000/svg"><path d="M60 100 C20 74 6 52 10 32 C14 12 40 6 60 28 C80 6 106 12 110 32 C114 52 100 74 60 100 Z" fill="#FF4D8D" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round"/><path d="M60 100 C20 74 6 52 10 32 C14 12 40 6 60 28 C80 6 106 12 110 32 C114 52 100 74 60 100 Z" fill="none" stroke="#1A1715" stroke-width="3" stroke-linejoin="round" transform="translate(0 0)" opacity="0"/><path d="M28 34 c2 -8 10 -12 16 -8" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.85"/></svg>
+          </div>
+          <svg class="sh-sticker sh-spark sh-spark-1" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><path d="M30 2 C33 20 40 27 58 30 C40 33 33 40 30 58 C27 40 20 33 2 30 C20 27 27 20 30 2 Z" fill="#FF4D8D" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/></svg>
+          <svg class="sh-sticker sh-spark sh-spark-2" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><path d="M30 2 C33 20 40 27 58 30 C40 33 33 40 30 58 C27 40 20 33 2 30 C20 27 27 20 30 2 Z" fill="#FF4D8D" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/></svg>
+          <svg class="sh-sticker sh-spark sh-spark-3" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><path d="M30 2 C33 20 40 27 58 30 C40 33 33 40 30 58 C27 40 20 33 2 30 C20 27 27 20 30 2 Z" fill="#FFFFFF" stroke="#FF4D8D" stroke-width="4" stroke-linejoin="round"/></svg>
+          <svg class="sh-sticker sh-spark sh-spark-4" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><path d="M30 2 C33 20 40 27 58 30 C40 33 33 40 30 58 C27 40 20 33 2 30 C20 27 27 20 30 2 Z" fill="#FF4D8D" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/></svg>
+        </div>
         <div class="cover-overlay-text">
           <span class="cover-overlay-kicker">COACH TW RT&amp;D</span>
           <h1 class="cover-overlay-title">
@@ -1952,48 +2222,53 @@
         <button class="audio-btn" type="button" data-audio="audio/slide_12_year_end_dates.mp3" data-title="07 年末約會必逛">
           <span>▶</span> 語音導讀
         </button>
+
       </div>
       <h2 class="topic-title">年末約會必逛</h2>
       <p class="topic-lead">聖誕一路玩到元旦連假！北中南剛開幕就洗版的熱門快閃店、沉浸大展與夜間點燈，幫你一次收齊最容易接話的約會景點。</p>
 
 
-      <div class="item-stack">
+      <div class="lookbook pz">
+        <figure>
+          <span class="city-pill pink lb-pill">台北華山＆松菸 · 12/18 起</span><div class="poster-frame"><img src="img/t10_chiikawa_clinic.jpg" alt="吉伊卡哇診所快閃店 台北華山" loading="lazy" /></div>
+          <div class="lb-title">吉伊卡哇診所快閃店＋動漫大展接力</div>
+          <div class="lb-sub">台北華山中 2 館｜吉伊卡哇診所快閃店官方主視覺（12/18–1/10 免費入場）</div>
+        </figure>
+        <figure>
+          <span class="city-pill terra lb-pill">台北信義 · 12/15–1/10</span><div class="poster-frame"><img src="img/t10_zhenhuan_xinyi.jpg" alt="新光三越信義 A8 甄嬛傳快閃店" loading="lazy" /></div>
+          <div class="lb-title">全台首場《甄嬛傳》快閃店＋信義 80 處耶誕燈飾</div>
+          <div class="lb-sub">台北信義 A8 3F｜全台首場《甄嬛傳》「熹妃回宮」快閃店實景</div>
+        </figure>
+        <figure>
+          <span class="city-pill  lb-pill">台中＆台南 · 12/14 起</span><div class="poster-frame"><img src="img/t10_taichung_xmas.jpg" alt="2026 台中耶誕嘉年華舊火車站主燈" loading="lazy" /></div>
+          <div class="lb-title">台中綠川柳川耶誕嘉年華＆台南龍崎空山祭</div>
+          <div class="lb-sub">台中舊火車站｜2026 耶誕嘉年華 17 公尺白兔主燈實景</div>
+        </figure>
+        <figure>
+          <span class="city-pill marigold lb-pill">高雄 · 12/18 起</span><div class="poster-frame"><img src="img/t10_pixar_kh.jpg" alt="高雄 MUNDO PIXAR 皮克斯世界巡迴展" loading="lazy" /></div>
+          <div class="lb-title">皮克斯世界巡迴展＋高雄聖誕黃金週免費開唱</div>
+          <div class="lb-sub">高雄展覽館站旁｜《MUNDO PIXAR 皮克斯世界巡迴展》官方主視覺</div>
+        </figure>
+      </div>
+
+      <div class="look-notes">
         <div class="info-card">
           <div class="info-kicker">📍 台北華山＆松菸 · 12/18 起</div>
-          <figure class="photo-card" style="margin:10px 0 10px;">
-            <img src="img/t10_chiikawa_clinic.jpg" alt="吉伊卡哇診所快閃店 台北華山" loading="lazy" />
-            <figcaption class="photo-cap">台北華山中 2 館｜吉伊卡哇診所快閃店官方主視覺（12/18–1/10 免費入場）</figcaption>
-          </figure>
           <h3 class="info-title">吉伊卡哇診所快閃店＋動漫大展接力</h3>
           <p class="info-body">吉伊卡哇診所（12/18–1/10，華山中 2 館免費入場）換上醫師白袍與藥袋周邊超洗版；同區還有《藥師少女的獨語》沉浸展（12/19 起）、《膽大黨》展（12/25 起）與松菸《排球少年！！》10 週年展（12/25 起）。</p>
         </div>
-
         <div class="info-card">
           <div class="info-kicker">📍 台北信義 · 12/15–1/10</div>
-          <figure class="photo-card" style="margin:10px 0 10px;">
-            <img src="img/t10_zhenhuan_xinyi.jpg" alt="新光三越信義 A8 甄嬛傳快閃店" loading="lazy" />
-            <figcaption class="photo-cap">台北信義 A8 3F｜全台首場《甄嬛傳》「熹妃回宮」快閃店實景</figcaption>
-          </figure>
           <h3 class="info-title">全台首場《甄嬛傳》快閃店＋信義 80 處耶誕燈飾</h3>
           <p class="info-body">新光三越信義 A8 3F 推出《甄嬛傳》「熹妃回宮」快閃店，搭上台灣人年末必刷甄嬛梗；逛完剛好順路拍信義空橋與 17 大百貨耶誕樹（點燈至 1/3）。</p>
         </div>
-
         <div class="info-card">
           <div class="info-kicker">📍 台中＆台南 · 12/14 起</div>
-          <figure class="photo-card" style="margin:10px 0 10px;">
-            <img src="img/t10_taichung_xmas.jpg" alt="2026 台中耶誕嘉年華舊火車站主燈" loading="lazy" />
-            <figcaption class="photo-cap">台中舊火車站｜2026 耶誕嘉年華 17 公尺白兔主燈實景</figcaption>
-          </figure>
           <h3 class="info-title">台中綠川柳川耶誕嘉年華＆台南龍崎空山祭</h3>
           <p class="info-body">台中舊火車站、綠川與柳川每晚點燈＋水舞秀至 1/3（中友百貨還有寶可夢 30 週年快閃店）；台南虎形山公園《龍崎空山祭》（12/19–2/14）則是南台灣最浪漫的夜間光影散步約會。</p>
         </div>
-
         <div class="info-card">
           <div class="info-kicker">📍 高雄 · 12/18 起</div>
-          <figure class="photo-card" style="margin:10px 0 10px;">
-            <img src="img/t10_pixar_kh.jpg" alt="高雄 MUNDO PIXAR 皮克斯世界巡迴展" loading="lazy" />
-            <figcaption class="photo-cap">高雄展覽館站旁｜《MUNDO PIXAR 皮克斯世界巡迴展》官方主視覺</figcaption>
-          </figure>
           <h3 class="info-title">皮克斯世界巡迴展＋高雄聖誕黃金週免費開唱</h3>
           <p class="info-body">皮克斯世界巡迴展 12/18 起在高雄展覽館站旁登場；高雄中央公園 12/19–12/27 連續 9 天舉辦聖誕黃金週，集結美秀集團、滅火器、宇宙人、Gummy B 等 32 組音樂人免費聽。</p>
         </div>
@@ -2027,41 +2302,56 @@
         <button class="audio-btn" type="button" data-audio="audio/slide_08.mp3" data-title="08 2027 台灣跨年卡司大比拚">
           <span>▶</span> 語音導讀
         </button>
+
       </div>
       <h2 class="topic-title">2027 台灣跨年卡司大比拚</h2>
       <p class="topic-lead">元旦連假 3 天準備去哪倒數？今年脆上討論最熱的「全台獨家卡司」與不熬夜煙火攻略，一次幫你整理好！</p>
 
-      <figure class="photo-card">
-        <img src="img/t7_nye_ebc.jpg" alt="閃耀新北 1314 跨河煙火實景照片" loading="lazy" />
-        <figcaption class="photo-cap">閃耀新北 1314 跨河煙火實景（圖／東森新聞）</figcaption>
+      <figure class="v3-hero-photo">
+        <img src="img/nye_taipei101.jpg" alt="台北 101 跨年煙火" loading="lazy" />
+        <figcaption>台北 101 跨年煙火實景（圖／今周刊）</figcaption>
       </figure>
 
-      <div class="item-stack">
-        <div class="info-card">
-          <div class="info-kicker">📍 台北 · 獨家專場級陣容</div>
-          <h3 class="info-title">A-Lin 唯一跨年＋盧廣仲唱滿 50 分鐘</h3>
-          <p class="info-body">A-Lin 把今年唯一一場跨年留在台北並擔任 101 煙火音樂總顧問；倒數後盧廣仲獨家唱滿 50 分鐘、孫盛希 × Gummy B 跨界合體、5566 睽違 10 年回歸，101 年度影片更由蔡康永接棒小 S 獻聲旁白。</p>
+      <div class="city-stack">
+        <div class="city-card">
+          <div class="city-thumb"><img src="img/nye_taipei101.jpg" alt="台北 101 跨年煙火" loading="lazy" /></div>
+          <div>
+            <span class="city-pill ">台北 · 獨家專場級陣容</span>
+            <h3 class="info-title">A-Lin 唯一跨年＋盧廣仲唱滿 50 分鐘</h3>
+            <p class="info-body">A-Lin 把今年唯一一場跨年留在台北並擔任 101 煙火音樂總顧問；倒數後盧廣仲獨家唱滿 50 分鐘、孫盛希 × Gummy B 跨界合體、5566 睽違 10 年回歸，101 年度影片更由蔡康永接棒小 S 獻聲旁白。</p>
+          </div>
         </div>
-
-        <div class="info-card">
-          <div class="info-kicker">📍 台東 · 脆上公認最強免費音樂節</div>
-          <h3 class="info-title">Full Band 40 分鐘起＋告五人 50 分鐘＋SJ 圭賢</h3>
-          <p class="info-body">不走拼盤趕場路線！徐佳瑩、蔡健雅、彭佳慧、韋禮安全員完整樂團編制唱滿 40 分鐘以上，告五人獨家唱滿 50 分鐘，再由 SUPER JUNIOR 圭賢壓軸，在脆上被網友狂推陣容最頂。</p>
+        <div class="city-card">
+          <div class="city-thumb"><img src="img/nye_taitung_kv.jpg" alt="2027 台東跨年晚會「東漂去旅行」官方主視覺" loading="lazy" /></div>
+          <div>
+            <span class="city-pill pink">台東 · 脆上公認最強免費音樂節</span>
+            <h3 class="info-title">Full Band 40 分鐘起＋告五人 50 分鐘＋SJ 圭賢</h3>
+            <p class="info-body">不走拼盤趕場路線！徐佳瑩、蔡健雅、彭佳慧、韋禮安全員完整樂團編制唱滿 40 分鐘以上，告五人獨家唱滿 50 分鐘，再由 SUPER JUNIOR 圭賢壓軸，在脆上被網友狂推陣容最頂。</p>
+          </div>
         </div>
-
-        <div class="info-card">
-          <div class="info-kicker">📍 中南部 · 限定合體超吸睛</div>
-          <h3 class="info-title">台中周湯豪×美秀<br>高雄 FLOW×TRASH 合體</h3>
-          <p class="info-body">台中水湳由理想混蛋開場、周湯豪倒數前壓軸、美秀集團倒數後接棒；台南由 MAMAMOO 頌樂領軍 14 組開唱；高雄夢時代更端出日本樂團 FLOW 與 TRASH 限定合作舞台。</p>
+        <div class="city-card stack">
+          <div>
+            <span class="city-pill marigold">中南部 · 限定合體超吸睛</span>
+            <h3 class="info-title">台中周湯豪×美秀<br>高雄 FLOW×TRASH 合體</h3>
+            <p class="info-body">台中水湳由理想混蛋開場、周湯豪倒數前壓軸、美秀集團倒數後接棒；台南由 MAMAMOO 頌樂領軍 14 組開唱；高雄夢時代更端出日本樂團 FLOW 與 TRASH 限定合作舞台。</p>
+            <div class="city-duo">
+              <figure><img src="img/nye_taichung_nickthereal.jpg" alt="周湯豪，台中 2027 跨年壓軸" loading="lazy" /><figcaption>台中 · 周湯豪</figcaption></figure>
+              <figure><img src="img/nye_kaohsiung_flow.jpg" alt="FLOW × TRASH，高雄 2027 跨年" loading="lazy" /><figcaption>高雄 · FLOW × TRASH</figcaption></figure>
+            </div>
+          </div>
         </div>
-
-        <div class="info-card">
-          <div class="info-kicker">📍 新北淡水 · 20:27 不熬夜首選</div>
-          <h3 class="info-title">淡江大橋通車後首場 1314 跨河煙火</h3>
-          <p class="info-body">晚上 8 點 27 分全台最早開炸、長達 13 分 14 秒、橫跨超過 2 公里，不用吹風熬到半夜，看完還能從容吃宵夜或回家休息。</p>
+        <div class="city-card stack">
+          <div>
+            <span class="city-pill terra">新北淡水 · 20:27 不熬夜首選</span>
+            <figure class="photo-card" style="margin:4px 0 10px;">
+              <img src="img/t7_nye_ebc.jpg" alt="閃耀新北 1314 跨河煙火實景照片" loading="lazy" />
+              <figcaption class="photo-cap">閃耀新北 1314 跨河煙火實景（圖／東森新聞）</figcaption>
+            </figure>
+            <h3 class="info-title">淡江大橋通車後首場 1314 跨河煙火</h3>
+            <p class="info-body">晚上 8 點 27 分全台最早開炸、長達 13 分 14 秒、橫跨超過 2 公里，不用吹風熬到半夜，看完還能從容吃宵夜或回家休息。</p>
+          </div>
         </div>
       </div>
-
 
       <div class="link-stack">
         <a class="ext-link" href="https://yololab.net/archives/taiwan-new-year-eve-2027-countdown-guide" target="_blank" rel="noopener">
@@ -2098,25 +2388,33 @@
         <button class="audio-btn" type="button" data-audio="audio/slide_09b.mp3" data-title="09 華語歌手開唱焦點">
           <span>▶</span> 語音導讀
         </button>
+
       </div>
       <h2 class="topic-title">華語歌手開唱焦點</h2>
       <p class="topic-lead">華語天后與人氣樂團接力攻蛋！蔡依林大巨蛋 6 場剛開賣就引爆全網哀嚎搶票潮，不分年齡層的客人都超有共鳴。</p>
 
-      <figure class="photo-card">
-        <img src="img/t9_jolin_mc.jpg" alt="蔡依林 JOLIN PLEASURE 世界巡迴演唱會臺北大巨蛋主視覺" loading="lazy" />
-        <figcaption class="photo-cap">蔡依林 JOLIN《PLEASURE》世界巡迴演唱會｜2027/1 月臺北大巨蛋連唱 6 場（圖／凌時差音樂）</figcaption>
-      </figure>
-
       <div class="concert-group-title">🔥 2027 年 1 月巨蛋超級焦點</div>
-      <div class="concert-row" style="margin-bottom: 18px;">
-        <div class="concert-date">1/22–24<br/>1/29–31</div>
+      <div class="feature-split">
+        <img src="img/t9_jolin_mc.jpg" alt="蔡依林 JOLIN PLEASURE 世界巡迴演唱會臺北大巨蛋主視覺" loading="lazy" />
         <div>
+          <div class="concert-date">1/22–24<br/>1/29–31</div>
           <div class="concert-artist">蔡依林 JOLIN《PLEASURE》</div>
           <div class="concert-venue">📍 臺北大巨蛋 · 連唱 6 場（12/14 已開賣、全場實名制、24 萬人搶票）</div>
         </div>
       </div>
+      <p class="v3-cap" style="margin:-16px 0 24px;">蔡依林 JOLIN《PLEASURE》世界巡迴演唱會｜2027/1 月臺北大巨蛋連唱 6 場（圖／凌時差音樂）</p>
 
       <div class="concert-group-title">🎤 2026 年 12 月熱唱中＆壓軸專場</div>
+      <div class="poster-grid four">
+        <div class="poster-card">
+          <div class="poster-frame fit"><img src="img/mando_hebe.jpg" class="pos-left" alt="田馥甄《要去什麼地方》台北小巨蛋演唱會主視覺" loading="lazy" /><span class="date-badge">12/12–20</span></div>
+          <div class="poster-cap">田馥甄 Hebe《要去什麼地方》</div>
+        </div>
+        <div class="poster-card">
+          <div class="poster-frame"><img src="img/mando_gboystwag.jpg" alt="鼓鼓 呂思緯 台北流行音樂中心演唱會主視覺" loading="lazy" /><span class="date-badge pink">12/26</span></div>
+          <div class="poster-cap">鼓鼓 呂思緯</div>
+        </div>
+      </div>
       <div class="concert-row">
         <div class="concert-date">12/12–20</div>
         <div>
@@ -2174,18 +2472,27 @@
         <button class="audio-btn" type="button" data-audio="audio/slide_09.mp3" data-title="10 韓團來台必追場次">
           <span>▶</span> 語音導讀
         </button>
+
       </div>
       <h2 class="topic-title">韓團來台必追場次</h2>
       <p class="topic-lead">追星族的行事曆，就是最容易拉近距離的聊天題材！看到客人包包上掛著偶像娃娃、小卡或應援吊飾，瞄一眼就知道能聊哪一場。</p>
 
-      <div class="poster-grid">
+      <div class="poster-grid four">
         <div class="poster-card">
-          <img src="img/t8_kpop_yam.jpg" alt="NCT 127 台北小巨蛋演唱會官方海報" loading="lazy" />
+          <div class="poster-frame"><img src="img/t8_kpop_yam.jpg" alt="NCT 127 台北小巨蛋演唱會官方海報" loading="lazy" /><span class="date-badge ">1/2</span></div>
           <div class="poster-cap">NCT 127｜1/2 台北小巨蛋</div>
         </div>
         <div class="poster-card">
-          <img src="img/t8_kpop_bnd.jpg" alt="BOYNEXTDOOR 台北演唱會官方主視覺" loading="lazy" />
+          <div class="poster-frame"><img src="img/t8_kpop_bnd.jpg" alt="BOYNEXTDOOR 台北演唱會官方主視覺" loading="lazy" /><span class="date-badge pink">1/8–1/10</span></div>
           <div class="poster-cap">BOYNEXTDOOR｜1/23 台北場</div>
+        </div>
+        <div class="poster-card">
+          <div class="poster-frame fit"><img src="img/kpop_jxj_dreaming.jpg" class="pos-right" alt="SEVENTEEN 淨漢 × JOSHUA《Journey into Dreaming》台北演唱會主視覺" loading="lazy" /><span class="date-badge pink">1/9–1/10</span></div>
+          <div class="poster-cap">SEVENTEEN 淨漢 × JOSHUA｜1/9–1/10 台北小巨蛋</div>
+        </div>
+        <div class="poster-card">
+          <div class="poster-frame"><img src="img/kpop_nctwish.jpg" alt="NCT WISH 演唱會形象照" loading="lazy" /><span class="date-badge ">1/23</span></div>
+          <div class="poster-cap">NCT WISH｜1/23 高雄巨蛋</div>
         </div>
       </div>
 
@@ -2464,6 +2771,35 @@
   }, { rootMargin: '-120px 0px -65% 0px', threshold: 0.05 });
 
   sections.forEach(s => observer.observe(s));
+})();
+</script>
+<script>
+/* 1.0 upgrade: keep ?theme= / ?hero= when switching 中/EN; enable cover object motion once layers load */
+(function(){
+  try{
+    var p=new URLSearchParams(location.search);
+    var keep=[];
+    if(p.get('theme')) keep.push('theme='+encodeURIComponent(p.get('theme')));
+    if(p.get('hero')) keep.push('hero='+encodeURIComponent(p.get('hero')));
+    if(keep.length){
+      document.querySelectorAll('.lang-switch a').forEach(function(a){
+        var h=a.getAttribute('href')||'';
+        var hash=''; var i=h.indexOf('#'); if(i>-1){hash=h.slice(i); h=h.slice(0,i);}
+        a.setAttribute('href', h+(h.indexOf('?')>-1?'&':'?')+keep.join('&')+hash);
+      });
+    }
+  }catch(e){}
+  var root=document.documentElement;
+  if(root.getAttribute('data-hero')==='sticker') return;
+  var box=document.querySelector('.kv-motion');
+  if(!box) return;
+  var imgs=[].slice.call(box.querySelectorAll('img'));
+  var pending=imgs.length, failed=false;
+  function done(ok){ if(!ok) failed=true; if(--pending===0 && !failed) root.classList.add('kv-live'); }
+  imgs.forEach(function(im){
+    if(im.complete){ done(im.naturalWidth>0); }
+    else { im.addEventListener('load',function(){done(true);}); im.addEventListener('error',function(){done(false);}); }
+  });
 })();
 </script>
 </body>
